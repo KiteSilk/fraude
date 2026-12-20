@@ -1,0 +1,698 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": {
+    "name": "ClaudeMail",
+    "tagline": {
+      "en": "An open, verifiable inbox of primary-source filings, official policy announcements, and community reports on Anthropic.",
+      "zh": "面向 Anthropic 争议事件的公开、可核查仿 Gmail 证据收件箱：收录一手原件、官方公告与社区/个人真实反馈。"
+    },
+    "repoOwner": "edison-land"
+  },
+  "threads": [
+    {
+      "id": "exhibit-01-court-order-steal",
+      "exhibitNumber": "EX-001",
+      "category": "Primary Source",
+      "topic": "Piracy & Copyright",
+      "starred": true,
+      "unread": true,
+      "date": "2025-06-23",
+      "from": {
+        "name": "Hon. William Alsup (N.D. Cal.)",
+        "handle": "Bartz v. Anthropic PBC",
+        "email": "chambers@cand.uscourts.gov"
+      },
+      "to": {
+        "en": "Public Docket · Case No. 3:24-cv-05417-WHA",
+        "zh": "公开法院卷宗 · 案号 3:24-cv-05417-WHA"
+      },
+      "subject": {
+        "en": "Order on Fair Use (p. 2): Anthropic \"preferred to steal them\" to avoid \"legal/practice/business slog\"",
+        "zh": "联邦法院合理使用裁定书（第 2 页）：法官直指 Anthropic “宁愿偷窃（preferred to steal them）”"
+      },
+      "snippet": {
+        "en": "U.S. District Judge William Alsup wrote that Anthropic co-founder Dario Amodei and team preferred to steal books rather than go through the legal/practice/business slog of licensing.",
+        "zh": "美国联邦地区法官 William Alsup 在裁定书第 2 页第 25–28 行明确写出：面对版权授权流程，Anthropic 宁愿“偷窃（steal）”书籍。"
+      },
+      "body": {
+        "en": [
+          "In the U.S. District Court for the Northern District of California (Bartz v. Anthropic PBC), Judge William Alsup issued the Order on Fair Use documenting how Anthropic built its central training library.",
+          "On page 2, lines 25–28, the court record explicitly highlights Dario Amodei and Anthropic's approach to acquiring copyrighted books: rather than navigating the \"legal/practice/business slog\" of licensing, Anthropic \"preferred to steal them.\"",
+          "The attached high-resolution excerpt preserves the original court line numbers, formatting, and surrounding context with verbatim highlights."
+        ],
+        "zh": [
+          "在美国加州北区联邦地区法院审理的 Bartz v. Anthropic PBC 案中，主审法官 William Alsup 在合理使用裁定书（Order on Fair Use）中还原了 Anthropic 搭建语料库的过程。",
+          "在裁定书第 2 页第 25–28 行，法院记录直接点名 Dario Amodei，指出面对版权采购与合规流程（“legal/practice/business slog”），Anthropic 宁愿选择偷窃（“preferred to steal them”）。",
+          "所附高清截图保留法院原文排版、行号与上下文，仅使用半透明荧光笔标注关键原文，未对原文作任何修改。"
+        ]
+      },
+      "quotes": [
+        "preferred to steal them",
+        "legal/practice/business slog",
+        "Dario Amodei"
+      ],
+      "attachments": [
+        {
+          "path": "evidence/legal/1_court_order_p2.png",
+          "label": {
+            "en": "Order on Fair Use — Page 2 (Lines 14–28, highlighted)",
+            "zh": "法院合理使用裁定书 — 第 2 页（第 14–28 行标黄原件）"
+          },
+          "type": "image"
+        },
+        {
+          "path": "evidence/legal/Anthropic-ORDER-ON-FAIR-USE.pdf",
+          "label": {
+            "en": "Full Court Order PDF (Bartz v. Anthropic PBC)",
+            "zh": "法院合理使用裁定书完整原件 PDF"
+          },
+          "type": "pdf"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "Court Order on Fair Use (Original PDF)",
+            "zh": "法院合理使用裁定书原件 PDF"
+          },
+          "url": "https://ipmanagement.harnessip.com/wp-content/uploads/2025/09/Anthropic-ORDER-ON-FAIR-USE.pdf"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-02-seven-million-pirated-books",
+      "exhibitNumber": "EX-002",
+      "category": "Primary Source",
+      "topic": "Piracy & Copyright",
+      "starred": true,
+      "unread": true,
+      "date": "2025-06-23",
+      "from": {
+        "name": "Hon. William Alsup (N.D. Cal.)",
+        "handle": "Bartz v. Anthropic PBC",
+        "email": "chambers@cand.uscourts.gov"
+      },
+      "to": {
+        "en": "Public Docket · Order on Fair Use (p. 3)",
+        "zh": "公开法院卷宗 · 合理使用裁定书第 3 页"
+      },
+      "subject": {
+        "en": "Order on Fair Use (p. 3): Over 7 million pirated book copies downloaded from Books3, LibGen & PiLiMi",
+        "zh": "联邦法院裁定书（第 3 页）：Anthropic 从 Books3、LibGen 与 PiLiMi 下载超 700 万份盗版书籍"
+      },
+      "snippet": {
+        "en": "Court findings detail 196,640 books from Books3, at least five million copies from LibGen (June 2021), and at least two million copies from PiLiMi (July 2022) — over seven million copies in total.",
+        "zh": "裁定书第 3 页第 1–15 行记录：196,640 本来自 Books3，2021 年 6 月从 LibGen 下载至少 500 万份，2022 年 7 月从 PiLiMi 下载至少 200 万份，总计超过 700 万份。"
+      },
+      "body": {
+        "en": [
+          "Page 3, lines 1–15 of Judge William Alsup's Order on Fair Use enumerates the scale and timeline of Anthropic's pirated book downloads:",
+          "• 196,640 books obtained from the Books3 dataset.",
+          "• At least five million copies downloaded from Library Genesis (LibGen) in June 2021.",
+          "• At least two million copies downloaded from the Pirate Library Mirror (PiLiMi) in July 2022.",
+          "• In total, Anthropic amassed over seven million copies of books from shadow libraries."
+        ],
+        "zh": [
+          "合理使用裁定书第 3 页第 1–15 行逐项列明了 Anthropic 下载盗版书籍的来源、数量与时间线：",
+          "• 从 Books3 数据集获取 196,640 本书籍。",
+          "• 2021 年 6 月从影子图书馆 LibGen 下载至少 500 万份书籍副本（at least five million copies）。",
+          "• 2022 年 7 月从盗版镜像站 PiLiMi 下载至少 200 万份书籍副本（at least two million copies）。",
+          "• 合计下载超过 700 万份盗版书籍副本（over seven million copies of books）。"
+        ]
+      },
+      "quotes": [
+        "196,640 books",
+        "at least five million copies",
+        "at least two million copies",
+        "over seven million copies of books"
+      ],
+      "attachments": [
+        {
+          "path": "evidence/legal/2_court_order_p3.png",
+          "label": {
+            "en": "Order on Fair Use — Page 3 (Lines 1–15, highlighted)",
+            "zh": "法院合理使用裁定书 — 第 3 页（第 1–15 行标黄原件）"
+          },
+          "type": "image"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "Court Order on Fair Use (Original PDF)",
+            "zh": "法院合理使用裁定书原件 PDF"
+          },
+          "url": "https://ipmanagement.harnessip.com/wp-content/uploads/2025/09/Anthropic-ORDER-ON-FAIR-USE.pdf"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-03-settlement-1-5-billion",
+      "exhibitNumber": "EX-003",
+      "category": "Primary Source",
+      "topic": "Piracy & Copyright",
+      "starred": true,
+      "unread": true,
+      "date": "2026-01-27",
+      "from": {
+        "name": "Anthropic Copyright Settlement Administrator",
+        "handle": "Bartz v. Anthropic PBC",
+        "email": "notice@anthropiccopyrightsettlement.com"
+      },
+      "to": {
+        "en": "Class Members & Rightsholders",
+        "zh": "集体诉讼成员与版权方"
+      },
+      "subject": {
+        "en": "Official Court-Approved Notice: $1.5 Billion Copyright Class Action Settlement (Bartz v. Anthropic PBC)",
+        "zh": "法院批准正式和解通知：Bartz v. Anthropic PBC 案 15 亿美元版权和解"
+      },
+      "snippet": {
+        "en": "Court-approved Long-Form Notice hosted on anthropiccopyrightsettlement.com confirming the $1.5 Billion settlement fund in Bartz v. Anthropic PBC.",
+        "zh": "官方和解网站挂载的法院批准正式长版通知（Long-Form Notice）第 1 页，明确载明 Bartz v. Anthropic PBC 案 15 亿美元（$1.5 Billion）和解金额。"
+      },
+      "body": {
+        "en": [
+          "Following the copyright litigation in Bartz v. Anthropic PBC, the official settlement portal (anthropiccopyrightsettlement.com) published the court-approved Long-Form Notice.",
+          "Page 1 of the official notice explicitly specifies the $1.5 Billion ($1.5 billion) settlement fund established to resolve claims arising from Anthropic's pirated book downloads."
+        ],
+        "zh": [
+          "在 Bartz v. Anthropic PBC 版权集体诉讼案中，官方和解网站（anthropiccopyrightsettlement.com）在 Important Documents 栏目发布了经法院批准的正式长版通知（Long-Form Notice）。",
+          "该正式通知第 1 页清晰列明案件名称 Bartz v. Anthropic PBC 与 15 亿美元（$1.5 Billion / $1.5 billion）和解基金。"
+        ]
+      },
+      "quotes": [
+        "$1.5 Billion",
+        "$1.5 billion",
+        "Bartz v. Anthropic PBC"
+      ],
+      "attachments": [
+        {
+          "path": "evidence/legal/3_settlement_1_5b.png",
+          "label": {
+            "en": "Official Court-Approved Long-Form Notice — Page 1",
+            "zh": "法院批准正式和解通知 PDF — 第 1 页标黄截图"
+          },
+          "type": "image"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "Official Settlement Portal",
+            "zh": "官方版权和解网站"
+          },
+          "url": "https://www.anthropiccopyrightsettlement.com/"
+        },
+        {
+          "label": {
+            "en": "Court-Approved Long-Form Notice PDF",
+            "zh": "法院批准正式和解通知原件 PDF"
+          },
+          "url": "https://assets-us-01.kc-usercontent.com/1eeb16db-4934-006e-40a6-38fa91285ebb/34a80bf3-70fc-414a-8a4c-daa81b5a0caf/ANT%20-%20Long-Form%20Notice_DeadlinesSecondUpdate%201.27.26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-04-expanding-safeguards-double-standard",
+      "exhibitNumber": "EX-004",
+      "category": "Primary Source",
+      "topic": "Research Restrictions",
+      "starred": true,
+      "unread": true,
+      "date": "2026-12-18",
+      "from": {
+        "name": "Anthropic Newsroom",
+        "handle": "anthropic.com",
+        "email": "news@anthropic.com"
+      },
+      "to": {
+        "en": "External Developers & AI Researchers",
+        "zh": "外部开发者与 AI 研究人员"
+      },
+      "subject": {
+        "en": "Official Policy: \"we will block research on pretraining\" — while \"Our internal research models do not have these limits\"",
+        "zh": "Anthropic 官方公告：限制外部大模型预训练研究，但“我们内部研究模型不受这些限制”"
+      },
+      "snippet": {
+        "en": "Anthropic announced it will block external users from conducting LLM pretraining research on upcoming Opus models, while explicitly exempting its own internal research models.",
+        "zh": "Anthropic 发布官方公告宣布封锁外部用户的预训练研究（we will block research on pretraining），同时明文写明内部研究模型不受此限制。"
+      },
+      "body": {
+        "en": [
+          "On December 18, 2026, Anthropic published \"Expanding safeguards for AI research\" on anthropic.com.",
+          "The announcement states that starting with its next Opus model, \"we will block research on pretraining\" for external users — covering data, tokenizers, architectures, optimizers, and scaling.",
+          "Further down the same official post, Anthropic explicitly confirms the asymmetry: \"Our internal research models do not have these limits.\""
+        ],
+        "zh": [
+          "2026 年 12 月 18 日，Anthropic 在官网发布《Expanding safeguards for AI research》官方公告。",
+          "公告宣称，从下一代 Opus 模型开始，将对外部用户封锁大模型预训练研究（\"we will block research on pretraining\"），涵盖数据、分词器、模型架构、优化器与扩展定律等领域。",
+          "而在同一篇官方公告后文中，Anthropic 直接写明双重标准：\"Our internal research models do not have these limits.\"（我们内部的研究模型没有这些限制）。"
+        ]
+      },
+      "quotes": [
+        "we will block research on pretraining",
+        "Our internal research models do not have these limits"
+      ],
+      "attachments": [
+        {
+          "path": "evidence/legal/4_anthropic_safeguards.png",
+          "label": {
+            "en": "Anthropic Official Announcement Screenshot (highlighted)",
+            "zh": "Anthropic 官网公告原文标黄截图"
+          },
+          "type": "image"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "Anthropic Official Announcement",
+            "zh": "Anthropic 官方公告原文"
+          },
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-05-math-research-blocked-tim-sweeney",
+      "exhibitNumber": "EX-005",
+      "category": "Community Report",
+      "topic": "Account Bans",
+      "starred": true,
+      "unread": true,
+      "date": "2026-12-19",
+      "from": {
+        "name": "Tim Sweeney (Epic Games CEO)",
+        "handle": "@TimSweeneyEpic",
+        "email": "timsweeneyepic@x.com"
+      },
+      "to": {
+        "en": "Anthropic & AI Community",
+        "zh": "Anthropic 与数学/AI 社区"
+      },
+      "subject": {
+        "en": "Math & Set Theory Research Blocked: Company account flagged for 'distillation' & number theory restrictions",
+        "zh": "数学与集合论研究被封锁：企业账号做数学研究被误判“蒸馏”拦截，数论研究亦受限"
+      },
+      "snippet": {
+        "en": "Tim Sweeney reported Claude blocked his set theory work on a company account (accusing him of distillation), and blasted Anthropic for blocking Claude from AI development and fields of mathematics.",
+        "zh": "Epic CEO Tim Sweeney 披露自己用企业账号做集合论研究时被 Claude 以“蒸馏”为由拦截；此外 Anthropic 内部数学家 Levent Alpoge 亦被曝屡遭密码学护栏拦截。"
+      },
+      "body": {
+        "en": [
+          "Multiple reports from mathematicians and technical founders highlight how Anthropic's overbroad automated filters and safeguards disrupt legitimate mathematical research:",
+          "• Nov 25, 2026 — Tim Sweeney (@TimSweeneyEpic): \"It's garbage and blocked some set theory work I was doing, accusing me of distillation. This was with 1-2 hours a day of promoting on a company account. Anthropic can't keep sabotaging customers' work like this.\"",
+          "• Dec 13, 2026 — Tim Sweeney: \"This is a ban on fundamental work in key fields of mathematics including number theory. Disgraceful move by Anthropic.\"",
+          "• Dec 19, 2026 — Tim Sweeney: \"Imagine if Epic banned using Unreal Engine to develop products that compete with ours. That's exactly what Anthropic is doing by blocking Claude from AI development and some fields of mathematics. Totally unhinged business practice.\"",
+          "• Dec 19, 2026 — Polymarket also highlighted that even Anthropic's own mathematician Levent Alpoge revealed Claude's cryptography safeguards repeatedly blocked work on his mathematical breakthroughs."
+        ],
+        "zh": [
+          "多位数学研究者与技术创始人公开反映，Anthropic 的自动风控与“安全护栏”频繁误伤正当的数学研究：",
+          "• 2026 年 11 月 25 日 — Tim Sweeney（@TimSweeneyEpic）披露：自己在企业账号上每天仅使用 1–2 小时研究集合论（set theory），却被反蒸馏风控直接拦截并指控为“蒸馏”，痛斥“Anthropic 不能这样持续破坏客户的工作”。",
+          "• 2026 年 12 月 13 日 — Tim Sweeney 批评 Anthropic 的限制等同于封杀包括数论在内的基础数学研究。",
+          "• 2026 年 12 月 19 日 — Tim Sweeney 直言：如果 Epic 禁止用虚幻引擎开发竞品，行业会炸锅，而 Anthropic 正是通过禁止 Claude 用于 AI 研发与部分数学领域来做同样荒谬的事。",
+          "• 2026 年 12 月 19 日 — Polymarket 报道指出，连 Anthropic 自己的数学家 Levent Alpoge 也透露，Claude 的密码学安全护栏屡次阻断他的数学突破研究。"
+        ]
+      },
+      "quotes": [
+        "blocked some set theory work I was doing, accusing me of distillation",
+        "blocking Claude from AI development and some fields of mathematics. Totally unhinged business practice."
+      ],
+      "attachments": [
+        {
+          "path": "evidence/industry/2_tim_sweeney.jpg",
+          "label": {
+            "en": "Tim Sweeney Original X Post Card (Dec 19, 2026)",
+            "zh": "Tim Sweeney 原帖卡片（2026-12-19）"
+          },
+          "type": "image"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "Tim Sweeney on AI & Math Ban (Dec 19, 2026)",
+            "zh": "Tim Sweeney 原帖：痛批封锁 AI 与数学研究（2026-12-19）"
+          },
+          "url": "https://x.com/TimSweeneyEpic/status/2134425356446601227"
+        },
+        {
+          "label": {
+            "en": "Tim Sweeney on Set Theory Blocked (Nov 25, 2026)",
+            "zh": "Tim Sweeney 原帖：集合论研究被误判蒸馏拦截（2026-11-25）"
+          },
+          "url": "https://x.com/TimSweeneyEpic/status/2125513144353411115"
+        },
+        {
+          "label": {
+            "en": "Tim Sweeney on Number Theory Ban (Dec 13, 2026)",
+            "zh": "Tim Sweeney 原帖：反对封锁数论研究（2026-12-13）"
+          },
+          "url": "https://x.com/TimSweeneyEpic/status/2131960602813747691"
+        },
+        {
+          "label": {
+            "en": "Polymarket Report on Mathematician Levent Alpoge (Dec 19, 2026)",
+            "zh": "Polymarket 报道：数学家 Levent Alpoge 屡遭护栏拦截"
+          },
+          "url": "https://x.com/Polymarket/status/2134137509152182606"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-06-elon-musk-blast-radius",
+      "exhibitNumber": "EX-006",
+      "category": "Community Report",
+      "topic": "Industry Pushback",
+      "starred": false,
+      "unread": true,
+      "date": "2026-12-19",
+      "from": {
+        "name": "Elon Musk",
+        "handle": "@elonmusk",
+        "email": "elonmusk@x.com"
+      },
+      "to": {
+        "en": "Sam McCandlish (Anthropic Co-founder)",
+        "zh": "Sam McCandlish（Anthropic 联合创始人）"
+      },
+      "subject": {
+        "en": "Elon Musk: Blast radius of Anthropic \"safeguards\" is way too large — even suspending math research",
+        "zh": "马斯克回应 Anthropic 联创：“安全护栏”杀伤半径过大，连做数学研究的账号都被封"
+      },
+      "snippet": {
+        "en": "Replying to @Sam_McCandlish, Elon Musk warned that Anthropic's \"safeguards\" hit non-competitive work and cited @TimSweeneyEpic getting suspended for math research.",
+        "zh": "马斯克在回复 @Sam_McCandlish 时指出，Anthropic 所谓“安全护栏”的误伤范围太大，并点名 @TimSweeneyEpic 做数学研究遭封号一事。"
+      },
+      "body": {
+        "en": [
+          "Replying directly to Anthropic co-founder Sam McCandlish (@Sam_McCandlish) on December 19, 2026, Elon Musk wrote:",
+          "\"In the past, the blast radius of these “safeguards” has been way too large, creating issues even for AI or other work that is not directly competitive with Anthropic. For example, @TimSweeneyEpic got his account suspended for doing math research!\"",
+          "\"Pretty much anything in the future that uses software will also use AI, so this policy risks negatively affecting anyone doing technology development if not carefully managed.\""
+        ],
+        "zh": [
+          "2026 年 12 月 19 日，马斯克直接回复 Anthropic 联合创始人 Sam McCandlish（@Sam_McCandlish）：",
+          "「过去这些所谓“安全护栏”的波及范围一直大得离谱，甚至连与 Anthropic 没有直接竞争关系的 AI 或其他工作都受影响。比如 @TimSweeneyEpic 就因为做数学研究被封了账号！」",
+          "「未来几乎所有用到软件的领域都会用到 AI，如果管理不慎，这项政策会波及每一个从事技术开发的人。」"
+        ]
+      },
+      "quotes": [
+        "the blast radius of these “safeguards” has been way too large",
+        "@TimSweeneyEpic got his account suspended for doing math research!"
+      ],
+      "attachments": [
+        {
+          "path": "evidence/industry/1_elon_musk.jpg",
+          "label": {
+            "en": "Elon Musk Original X Post Card (Dec 19, 2026)",
+            "zh": "马斯克原帖卡片（2026-12-19）"
+          },
+          "type": "image"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "Elon Musk X Post",
+            "zh": "马斯克 X 原帖链接"
+          },
+          "url": "https://x.com/elonmusk/status/2134151355094782252"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-07-david-sacks-monopoly-safety",
+      "exhibitNumber": "EX-007",
+      "category": "Community Report",
+      "topic": "Industry Pushback",
+      "starred": false,
+      "unread": false,
+      "date": "2026-12-19",
+      "from": {
+        "name": "David Sacks",
+        "handle": "@DavidSacks",
+        "email": "davidsacks@x.com"
+      },
+      "to": {
+        "en": "Public Thread on X",
+        "zh": "X 公开讨论"
+      },
+      "subject": {
+        "en": "David Sacks: \"defining competition ('racing') as a core safety problem\" turns monopoly into safety",
+        "zh": "David Sacks：把“竞争”包装成“核心安全问题”，让一切反竞争手段都成了安全措施"
+      },
+      "snippet": {
+        "en": "Once competition is framed as a safety problem, every anti-competitive move becomes a safety measure by definition: \"Their monopoly is necessary for your protection.\"",
+        "zh": "David Sacks 尖锐指出：Anthropic 最高明的套路，是把竞争定义为安全问题，于是“他们的垄断就成了保护你的必要条件”。"
+      },
+      "body": {
+        "en": [
+          "On December 19, 2026, David Sacks (@DavidSacks) summarized the core criticism of Anthropic's regulatory and product-restriction strategy:",
+          "\"The greatest trick Anthropic pulled was defining competition (“racing”) as a core safety problem. Once that frame is locked in, every anti-competitive move becomes a safety measure by definition. Their monopoly is necessary for your protection.\""
+        ],
+        "zh": [
+          "2026 年 12 月 19 日，David Sacks（@DavidSacks）在 X 上一针见血地总结了外界对 Anthropic 策略的质疑：",
+          "「Anthropic 玩得最高明的一招，就是把竞争（“racing”）定义成核心安全问题。一旦这个叙事框架被锁死，每一个反竞争动作在定义上都变成了安全措施——他们的垄断，成了为了保护你。」"
+        ]
+      },
+      "quotes": [
+        "The greatest trick Anthropic pulled was defining competition (“racing”) as a core safety problem.",
+        "Their monopoly is necessary for your protection."
+      ],
+      "attachments": [
+        {
+          "path": "evidence/industry/3_david_sacks.jpg",
+          "label": {
+            "en": "David Sacks Original X Post Card (Dec 19, 2026)",
+            "zh": "David Sacks 原帖卡片（2026-12-19）"
+          },
+          "type": "image"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "David Sacks X Post",
+            "zh": "David Sacks X 原帖链接"
+          },
+          "url": "https://x.com/DavidSacks/status/2134348402674766170"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-08-mit-no-claude-opensource-revolt",
+      "exhibitNumber": "EX-008",
+      "category": "Community Report",
+      "topic": "Open Source",
+      "starred": true,
+      "unread": true,
+      "date": "2026-12-20",
+      "from": {
+        "name": "Open-Source Maintainers (MITNC-1.0 & llm.asm)",
+        "handle": "the-shop/mitnc",
+        "email": "maintainers@github.com"
+      },
+      "to": {
+        "en": "Anthropic, PBC & ClaudeBot Crawlers",
+        "zh": "Anthropic, PBC 与 ClaudeBot 爬虫"
+      },
+      "subject": {
+        "en": "Open-Source Revolt: \"MIT + NO CLAUDE\" (MITNC-1.0) surges on GitHub as llm.asm (~9k stars) switches license",
+        "zh": "开源社区反击：“MIT + NO CLAUDE”（MITNC-1.0）协议引爆 GitHub，近 9 千星项目 llm.asm 带头换协议"
+      },
+      "snippet": {
+        "en": "Within 24 hours of Anthropic's pretraining ban, developers created MITNC-1.0 — permissive MIT terms for everyone except Anthropic, PBC — with major repos like llm.asm adopting it.",
+        "zh": "Anthropic 宣布限制外部预训练研究不到 24 小时，开发者推出 MITNC-1.0（除 Anthropic 外全员免费 MIT 授权），llm.asm 等高星开源项目迅速切换协议。"
+      },
+      "body": {
+        "en": [
+          "Less than 24 hours after Anthropic's December 18 pretraining restriction announcement, open-source developers launched the MIT + NO CLAUDE License (MITNC-1.0) at github.com/the-shop/mitnc.",
+          "MITNC-1.0 grants standard MIT permissive rights to independent developers, researchers, and every other company, while explicitly carving out Anthropic, PBC, its affiliates, ClaudeBot crawlers, and internal training/research models.",
+          "High-profile open-source maintainers including Alexey (llm.asm, ~9,000 stars) publicly switched their repositories to MITNC-1.0, sparking thousands of stars and rapid adoption across GitHub within a single weekend."
+        ],
+        "zh": [
+          "在 Anthropic 于 12 月 18 日发布预训练研究限制公告后不到 24 小时，开源开发者在 GitHub 推出了 MIT + NO CLAUDE 许可证（MITNC-1.0，仓库 github.com/the-shop/mitnc）。",
+          "MITNC-1.0 保留了 MIT 协议对全世界独立开发者、研究者和其他所有公司的宽松授权，唯独将 Anthropic, PBC 及其关联方、ClaudeBot 爬虫与内部训练/研究模型明确排除在外。",
+          "包括近 9,000 星的裸金属 AI 项目 llm.asm 在内的知名开源作者公开宣布切换至 MITNC-1.0，在单个周末内引发数千星标和上千仓库跟进。"
+        ]
+      },
+      "quotes": [
+        "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+      ],
+      "attachments": [
+        {
+          "path": "evidence/opensource/final_1_brian_mitnc_grok_translation.jpg",
+          "label": {
+            "en": "MITNC-1.0 Launch Post",
+            "zh": "MITNC-1.0 发起原帖截图"
+          },
+          "type": "image"
+        },
+        {
+          "path": "evidence/opensource/final_2_alexey_switch_mitnc_translated.jpg",
+          "label": {
+            "en": "llm.asm Maintainer Switching to MITNC-1.0",
+            "zh": "llm.asm 作者宣布切换 MITNC-1.0 原帖"
+          },
+          "type": "image"
+        },
+        {
+          "path": "evidence/opensource/final_3_alexey_timeline_with_counts.jpg",
+          "label": {
+            "en": "Adoption Timeline & Repository Counts",
+            "zh": "社区跟进时间线与仓库数量截图"
+          },
+          "type": "image"
+        },
+        {
+          "path": "evidence/opensource/final_4_mitnc_license_no_claude_clause.jpg",
+          "label": {
+            "en": "MITNC-1.0 License Clause Excluding Anthropic",
+            "zh": "MITNC-1.0 协议排除 Anthropic 条款原文"
+          },
+          "type": "image"
+        }
+      ],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "the-shop/mitnc on GitHub",
+            "zh": "GitHub 仓库：the-shop/mitnc"
+          },
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
+          "label": {
+            "en": "Community Summary on X",
+            "zh": "X 社区报道汇总"
+          },
+          "url": "https://x.com/alanchen/status/2134636686160400640"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-09-anshulkundaje-done-with-anthropic",
+      "exhibitNumber": "EX-009",
+      "category": "Community Report",
+      "topic": "Research Restrictions",
+      "starred": false,
+      "unread": false,
+      "date": "2026-12-19",
+      "from": {
+        "name": "Anshul Kundaje (Stanford Professor)",
+        "handle": "@anshulkundaje",
+        "email": "anshulkundaje@x.com"
+      },
+      "to": {
+        "en": "Academic & Biotech Research Community",
+        "zh": "学术界与生物计算研究社区"
+      },
+      "subject": {
+        "en": "\"Yeah I'm officially done with Anthropic.\" — Academic researcher protests crippled public models",
+        "zh": "斯坦福教授 @anshulkundaje 公开与 Anthropic 决裂：抗议借“安全”之名阉割科研模型"
+      },
+      "snippet": {
+        "en": "Stanford professor Anshul Kundaje declared he is \"officially done with Anthropic\" after protesting Anthropic crippling public models for biological applications in the name of \"safety\".",
+        "zh": "斯坦福教授 Anshul Kundaje 公开宣布“正式和 Anthropic 彻底拜拜”，并曾直指其以“安全”为名阉割公开版生物科研模型。"
+      },
+      "body": {
+        "en": [
+          "On December 19, 2026, Stanford computational genomics professor Anshul Kundaje (@anshulkundaje) posted a blunt public breakup with Anthropic (3,760+ likes):",
+          "\"Yeah I'm officially done with Anthropic. Don't want to have anything to do with them. Will actively work with competitors to make sure they do not get the upper hand. The company has only one goal in mind & it is not empowerment of humans.\"",
+          "Two days earlier (Dec 17, 2026), he had directly called out CEO Dario Amodei: \"You should first stop crippling your public models for biological applications in the name of 'safety'. We are more than capable for making our own discoveries using AI rather than serving your Claude God.\""
+        ],
+        "zh": [
+          "2026 年 12 月 19 日，斯坦福大学计算基因组学教授 Anshul Kundaje（@anshulkundaje）公开发帖宣布与 Anthropic 彻底决裂（获 3,760+ 点赞）：",
+          "「没错，我和 Anthropic 正式一刀两断了。不想和他们有任何瓜葛，还会积极与竞争对手合作，确保他们占不到上风。这家公司眼里只有一个目标，而且绝不是赋能人类。」",
+          "此前两天（12 月 17 日），他曾直接点名 Dario Amodei：「你先别借“安全”之名继续阉割公开版模型的生物科研能力了。我们完全有能力用 AI 自己做科学发现，而不是去伺候你们的 Claude 之神。」"
+        ]
+      },
+      "quotes": [
+        "Yeah I'm officially done with Anthropic.",
+        "stop crippling your public models for biological applications in the name of \"safety\""
+      ],
+      "attachments": [],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "Anshul Kundaje X Post (Dec 19, 2026)",
+            "zh": "Anshul Kundaje 决裂原帖（2026-12-19）"
+          },
+          "url": "https://x.com/anshulkundaje/status/2134144597828018411"
+        },
+        {
+          "label": {
+            "en": "Anshul Kundaje Reply to Dario Amodei (Dec 17, 2026)",
+            "zh": "Anshul Kundaje 回复 Dario Amodei 原帖（2026-12-17）"
+          },
+          "url": "https://x.com/anshulkundaje/status/2133680815460782248"
+        }
+      ]
+    },
+    {
+      "id": "exhibit-10-yann-lecun-medieval-obscurantism",
+      "exhibitNumber": "EX-010",
+      "category": "Community Report",
+      "topic": "Industry Pushback",
+      "starred": false,
+      "unread": false,
+      "date": "2026-12-19",
+      "from": {
+        "name": "Yann LeCun",
+        "handle": "@ylecun",
+        "email": "ylecun@x.com"
+      },
+      "to": {
+        "en": "AI Research Community",
+        "zh": "AI 学术与开源研究社区"
+      },
+      "subject": {
+        "en": "Yann LeCun: \"Medieval obscurantism.\" — Calling out Anthropic's safety-driven gatekeeping since GPT-2",
+        "zh": "杨立昆（Yann LeCun）痛批“中世纪蒙昧主义（Medieval obscurantism）”：直指借安全之名行垄断之实"
+      },
+      "snippet": {
+        "en": "Turing Award laureate Yann LeCun dismissed Anthropic's pretraining restrictions as \"Medieval obscurantism.\" and reiterated his critique of Dario Amodei's gatekeeping playbook.",
+        "zh": "图灵奖得主杨立昆用“Medieval obscurantism（中世纪蒙昧主义）”定性 Anthropic 限制预训练研究，并重申 Dario 自 GPT-2 以来一直在夸大风险以图垄断控制权。"
+      },
+      "body": {
+        "en": [
+          "On December 19, 2026, Turing Award laureate Yann LeCun (@ylecun) reacted to Anthropic's pretraining research restrictions in two words: \"Medieval obscurantism.\"",
+          "This echoed his viral November 22, 2026 critique (23,000+ likes): \"Dario's spiel since GPT-2 has always been about hyping the dangers so that open models would be made illegal and *he* would stay in control. He left OpenAI because he wasn't going to have control. It's like the Ottoman Empire banning the printing press for Arabic so they would keep in control of the dogma.\""
+        ],
+        "zh": [
+          "2026 年 12 月 19 日，图灵奖得主杨立昆（@ylecun）针对 Anthropic 限制外部大模型预训练研究，直接给出两个词的定性：\"Medieval obscurantism.\"（中世纪蒙昧主义）。",
+          "这与他 2026 年 11 月 22 日获超 2.3 万点赞的长评一脉相承：他指出 Dario Amodei 自 GPT-2 以来一直通过渲染危险来推动封禁开源模型，好让自己掌握控制权，就像奥斯曼帝国当年禁止印刷术一样。"
+        ]
+      },
+      "quotes": [
+        "Medieval obscurantism.",
+        "Dario's spiel since GPT-2 has always been about hyping the dangers so that open models would be made illegal and *he* would stay in control."
+      ],
+      "attachments": [],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "Yann LeCun: \"Medieval obscurantism.\" (Dec 19, 2026)",
+            "zh": "杨立昆原帖：\"Medieval obscurantism.\"（2026-12-19）"
+          },
+          "url": "https://x.com/ylecun/status/2134343874734702717"
+        },
+        {
+          "label": {
+            "en": "Yann LeCun on Dario's Gatekeeping (Nov 22, 2026)",
+            "zh": "杨立昆原帖：评 Dario 自 GPT-2 以来的控制叙事（2026-11-22）"
+          },
+          "url": "https://x.com/ylecun/status/2124550037912920090"
+        },
+        {
+          "label": {
+            "en": "Yann LeCun: \"Medieval obscurantism shrouded behind delusions\" (Nov 30, 2026)",
+            "zh": "杨立昆原帖（2026-11-30）"
+          },
+          "url": "https://x.com/ylecun/status/2127510872025100400"
+        }
+      ]
+    }
+  ]
+}

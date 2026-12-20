@@ -1,0 +1,44 @@
+name: Submit a community report
+description: Share a public personal experience, account ban, research block, or developer report.
+title: "[Community report] "
+labels: ["evidence", "community-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share only information you are comfortable making public. Maintainers review submissions and merge accepted additions through a pull request.
+  - type: input
+    id: report-title
+    attributes:
+      label: Short title
+      description: A concise title for the report.
+    validations:
+      required: true
+  - type: input
+    id: source-url
+    attributes:
+      label: Public source URL
+      description: Link to the public post, issue, repository, or other source.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: What happened?
+      description: Include dates, context, and the specific behavior being reported.
+    validations:
+      required: true
+  - type: textarea
+    id: supporting-material
+    attributes:
+      label: Supporting material
+      description: Add public screenshots or documents, and explain what each shows.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: This report is based on a public source or my own experience.
+          required: true
+        - label: I have removed private or sensitive information from attachments.
+          required: true

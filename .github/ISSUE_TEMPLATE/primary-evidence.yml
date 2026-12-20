@@ -1,0 +1,44 @@
+name: Submit primary evidence
+description: Add a court filing, official notice, policy page, or source document.
+title: "[Primary evidence] "
+labels: ["evidence", "primary-source"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Provide a public, verifiable source. Maintainers review submissions and merge accepted additions through a pull request.
+  - type: input
+    id: exhibit-title
+    attributes:
+      label: Short title
+      description: A concise title for the exhibit.
+    validations:
+      required: true
+  - type: input
+    id: source-url
+    attributes:
+      label: Original source URL
+      description: Must be an HTTPS URL to the primary source.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence-summary
+    attributes:
+      label: Evidence summary
+      description: Describe what the source says and where to find the relevant passage.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Attachments
+      description: List any public image or PDF files you are contributing.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I have included a public, verifiable source.
+          required: true
+        - label: I have permission to share the attached files.
+          required: true
