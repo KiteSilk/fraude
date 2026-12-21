@@ -18,10 +18,12 @@ import {
   Mail,
   Menu,
   MessageSquarePlus,
+  Moon,
   Search,
   Share2,
   ShieldCheck,
   Star,
+  Sun,
   Tag,
   Users,
   X,
@@ -61,6 +63,7 @@ const copy = {
     openGithub: 'Open GitHub', addNew: 'Anyone can submit primary evidence or a personal report.',
     addNewBody: 'Submit a GitHub Issue with source links or redacted materials. After review and PR merge, the site syncs automatically.',
     noAttachments: 'No attachments for this exhibit.', report: 'Report a correction or add a follow-up',
+    switchToDark: 'Switch to dark mode', switchToLight: 'Switch to light mode',
   },
   zh: {
     inbox: '收件箱', starred: '重点条目', primary: '一手原件', community: '个人与社区反馈',
@@ -77,12 +80,29 @@ const copy = {
     openGithub: '打开 GitHub', addNew: '任何人都可以提交一手原件或个人反馈。',
     addNewBody: '请通过 GitHub Issue 提交来源链接或脱敏材料。审核并合并 PR 后，网站会自动同步。',
     noAttachments: '该展品没有附件。', report: '报告更正或补充后续信息',
+    switchToDark: '切换到黑夜模式', switchToLight: '切换到白天模式',
   },
 } as const
 
 type Copy = { [Key in keyof typeof copy.en]: string }
 
 type View = 'inbox' | 'starred' | 'primary' | 'community'
+type ThemeMode = 'light' | 'dark'
+type ThemePreference = ThemeMode | 'system'
+
+const themeStorageKey = 'fraude:theme'
+
+function getSystemTheme(): ThemeMode {
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+}
+
+function getInitialThemePreference(): ThemePreference {
+  try {
+    const stored = window.localStorage.getItem(themeStorageKey)
+    if (stored === 'light' || stored === 'dark') return stored
+  } catch { /* Private browsing can disable storage. */ }
+  return 'system'
+}
 
 function getInitialLocale(): Locale {
   const query = new URLSearchParams(window.location.search).get('lang')
@@ -109,6 +129,8 @@ function categoryClass(category: Thread['category']) {
 
 function App() {
   const [locale, setLocale] = useState<Locale>(getInitialLocale)
+  const [themePref, setThemePref] = useState<ThemePreference>(getInitialThemePreference)
+  const [systemTheme, setSystemTheme] = useState<ThemeMode>(getSystemTheme)
   const [view, setView] = useState<View>('inbox')
   const [topic, setTopic] = useState('All')
   const [sender, setSender] = useState('All')
@@ -145,6 +167,31 @@ function App() {
       return matchesView && matchesTopic && matchesSender && (!normalizedQuery || haystack.includes(normalizedQuery))
     })
   }, [query, sender, topic, view])
+
+  const resolvedTheme: ThemeMode = themePref === 'system' ? systemTheme : themePref
+
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: dark)')
+    const onChange = (event: MediaQueryListEvent) => setSystemTheme(event.matches ? 'dark' : 'light')
+    media.addEventListener('change', onChange)
+    const onStorage = (event: StorageEvent) => {
+      if (event.key !== themeStorageKey) return
+      setThemePref(event.newValue === 'dark' || event.newValue === 'light' ? event.newValue : 'system')
+    }
+    window.addEventListener('storage', onStorage)
+    return () => {
+      media.removeEventListener('change', onChange)
+      window.removeEventListener('storage', onStorage)
+    }
+  }, [])
+
+  useEffect(() => {
+    const scheme = themePref === 'system' ? 'light dark' : themePref
+    document.querySelector('meta[name="color-scheme"]')?.setAttribute('content', scheme)
+    document.documentElement.dataset.theme = resolvedTheme
+    document.documentElement.classList.toggle('dark', resolvedTheme === 'dark')
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', resolvedTheme === 'dark' ? '#0d1014' : '#f7f8fa')
+  }, [resolvedTheme, themePref])
 
   useEffect(() => {
     try { window.localStorage.setItem('fraude:lang', locale) } catch { /* URL still carries the language. */ }
@@ -212,6 +259,17 @@ function App() {
   }
   const openSubmit = () => { setMobileOpen(false); setSubmitOpen(true) }
   const chooseLocale = (nextLocale: Locale) => setLocale(nextLocale)
+  const toggleTheme = () => {
+    const target: ThemeMode = resolvedTheme === 'dark' ? 'light' : 'dark'
+    const currentSystem = getSystemTheme()
+    if (target === currentSystem) {
+      setThemePref('system')
+      try { window.localStorage.removeItem(themeStorageKey) } catch { /* ignore */ }
+    } else {
+      setThemePref(target)
+      try { window.localStorage.setItem(themeStorageKey, target) } catch { /* ignore */ }
+    }
+  }
 
   const handleCopy = async () => {
     if (!currentThread) return
@@ -243,6 +301,15 @@ function App() {
               <button className={`lang-button tone-focus ${locale === 'en' ? 'active' : ''}`} onClick={() => chooseLocale('en')} aria-pressed={locale === 'en'}>EN</button>
               <button className={`lang-button tone-focus ${locale === 'zh' ? 'active' : ''}`} onClick={() => chooseLocale('zh')} aria-pressed={locale === 'zh'}>中文</button>
             </div>
+            <button
+              type="button"
+              className="theme-toggle tone-focus"
+              onClick={toggleTheme}
+              aria-label={resolvedTheme === 'dark' ? t.switchToLight : t.switchToDark}
+              title={resolvedTheme === 'dark' ? t.switchToLight : t.switchToDark}
+            >
+              {resolvedTheme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
+            </button>
             <a className="github-link tone-focus" href={repoUrl} target="_blank" rel="noreferrer" aria-label={t.openGithub}><Github size={17} /><span>GitHub</span></a>
             <button className="primary-cta tone-focus" onClick={openSubmit}><MessageSquarePlus size={17} /><span>{t.submit}</span></button>
           </div>
