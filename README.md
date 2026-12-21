@@ -5,6 +5,7 @@ Bilingual (**EN / 中文**) Gmail-style public evidence archive (**Anthropic 耻
 - **Live Web App (GitHub Pages)**: https://edison-land.github.io/fraude/
 - **Total Archived Records**: **51** (26 Primary Sources · 25 Community Reports)
 - **Single Source of Truth**: `data/threads.json` + `public/evidence/`
+- **License**: [MIT + NO CLAUDE License (`MITNC-1.0`)](./LICENSE) — permissive MIT terms for everyone except Anthropic, PBC and its crawlers/models (`ClaudeBot`, `Claude-Web`, `Claude-SearchBot`, `Claude-User`, `anthropic-ai`).
 
 ## 5-Dimensional Taxonomy / 五维标签体系
 

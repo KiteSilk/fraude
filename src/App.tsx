@@ -378,7 +378,7 @@ function App() {
       </div>
 
       <section className="site-banner"><div className="banner-inner"><Info size={19} /><div className="banner-copy"><strong>{t.addNew}</strong><br />{t.addNewBody}</div><button type="button" className="banner-link tone-focus" onClick={openSubmit}>{t.submit} <ArrowRight size={14} style={{ verticalAlign: 'text-bottom' }} /></button></div></section>
-      <footer className="site-footer"><div className="site-footer-inner"><span>Fraude · Anthropic Wall of Shame · {data.threads.length} {t.verified}</span><span className="mono">{data.schemaVersion} · GitHub Pages</span></div></footer>
+      <footer className="site-footer"><div className="site-footer-inner"><span>Fraude · Anthropic Wall of Shame · {data.threads.length} {t.verified}</span><span className="mono"><a href={`${repoUrl}/blob/main/LICENSE`} target="_blank" rel="noreferrer">MITNC-1.0</a> · {data.schemaVersion} · GitHub Pages</span></div></footer>
 
       {submitOpen && <SubmitModal locale={locale} t={t} onClose={() => setSubmitOpen(false)} />}
       {lightboxIndex !== null && imageAttachments[lightboxIndex] && currentThread && <Lightbox attachments={imageAttachments} index={lightboxIndex} locale={locale} t={t} onClose={() => setLightboxIndex(null)} onChange={setLightboxIndex} />}

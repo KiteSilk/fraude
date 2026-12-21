@@ -2,6 +2,7 @@
   "name": "fraude",
   "private": true,
   "version": "1.0.0",
+  "license": "LicenseRef-MITNC-1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
