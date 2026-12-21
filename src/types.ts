@@ -19,12 +19,10 @@ export type Thread = {
   category: 'Primary Source' | 'Community Report'
   topic: Topic
   starred: boolean
-  unread: boolean
   date: string
   from: {
     name: string
     handle: string
-    email: string
   }
   to: Bilingual
   subject: Bilingual

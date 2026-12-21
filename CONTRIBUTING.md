@@ -9,7 +9,13 @@ Open one of the structured GitHub Issue templates:
 - **Primary evidence** for court filings, official notices, policy pages, and other original documents.
 - **Community report** for public personal experiences, account bans, research blocks, and developer feedback.
 
-Please include an HTTPS source URL, the relevant date, a short bilingual summary when possible, and only attachments that can be shared publicly. Do not include private information.
+Provide the date and a short summary. Include a public HTTPS original for primary evidence and a source link for secondhand reports. Firsthand reports can start with a redacted screenshot instead. Remove private information **before** uploading. Public Issues are intake only, not automatic publication.
+
+一手原件请附原始链接和定位，转述请附原帖。亲历反馈可先交脱敏截图。Issue 公开，上传前请先脱敏。提交不等于收录。
+
+For any addition via PR, reference the intake Issue or include equivalent source information in the PR. A maintainer should verify the source, consent to publication, date, and whether the proposed claim is supported. A public Issue containing a redacted firsthand account may serve as the community source if the contributor agrees. Do not treat it as independent confirmation. A screenshot alone is not a primary source URL.
+
+Keep stable IDs and exhibit numbers. The `starred` field marks editorial picks, not verification. Copy the updated dataset with `cp data/threads.json public/data/threads.json` before running checks.
 
 ## Review and sync
 

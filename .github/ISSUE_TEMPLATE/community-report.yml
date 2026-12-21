@@ -6,19 +6,12 @@ body:
   - type: markdown
     attributes:
       value: |
-        Share only information you are comfortable making public. Maintainers review submissions and merge accepted additions through a pull request.
-  - type: input
-    id: report-title
-    attributes:
-      label: Short title
-      description: A concise title for the report.
-    validations:
-      required: true
+        Public Issue. Redact names of private individuals, emails, account IDs, tokens and billing details before uploading. / 公开投稿，上传前请遮挡个人信息、账号、密钥和账单详情。Maintainers review submissions and merge accepted additions through a pull request.
   - type: dropdown
     id: topic
     attributes:
-      label: Primary label (5-dimensional taxonomy)
-      description: Choose the primary dimension for this record.
+      label: Topic / 主题
+      description: Choose the closest topic. / 选择最接近的主题。
       options:
         - Policy
         - Legal
@@ -30,28 +23,26 @@ body:
   - type: input
     id: source-url
     attributes:
-      label: Public source URL
-      description: Link to the public post, issue, repository, or other source.
-    validations:
-      required: true
+      label: Public source URL (optional for firsthand reports) / 来源链接（亲历可选）
+      description: Link others' reports. For your own experience, provide a link or redacted supporting material for review. / 转述请附原帖；亲历可附链接或脱敏材料。
   - type: textarea
     id: report
     attributes:
-      label: What happened?
-      description: Include dates, context, and the specific behavior being reported.
+      label: What happened? / 发生了什么？
+      description: Include dates, product, observed behavior, and the exhibit ID for corrections. / 请写明日期、产品和实际现象，纠错请保留条目编号。
     validations:
       required: true
   - type: textarea
     id: supporting-material
     attributes:
-      label: Supporting material
-      description: Add public screenshots or documents, and explain what each shows.
+      label: Supporting material / 补充材料
+      description: Paste redacted screenshots or documents here and describe what they show. / 可直接粘贴脱敏截图或文件并说明内容。
   - type: checkboxes
     id: checks
     attributes:
-      label: Submission checks
+      label: Submission checks / 提交确认
       options:
-        - label: This report is based on a public source or my own experience.
+        - label: I provided a public source or redacted material from my own experience. / 已提供公开来源或亲历的脱敏材料。
           required: true
-        - label: I have removed private or sensitive information from attachments.
+        - label: I have removed private or sensitive information from attachments. / 已去除附件中的隐私或敏感信息。
           required: true
