@@ -1,5 +1,7 @@
 export type Locale = 'en' | 'zh'
 
+export type Topic = 'Policy' | 'Legal' | 'Reliability' | 'Quality' | 'Safety'
+
 export type Bilingual = {
   en: string
   zh: string
@@ -15,7 +17,7 @@ export type Thread = {
   id: string
   exhibitNumber: string
   category: 'Primary Source' | 'Community Report'
-  topic: string
+  topic: Topic
   starred: boolean
   unread: boolean
   date: string
@@ -39,6 +41,7 @@ export type Dataset = {
     name: string
     tagline: Bilingual
     repoOwner: string
+    timeSpan?: string
   }
   threads: Thread[]
 }

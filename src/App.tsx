@@ -34,12 +34,13 @@ import dataset from '../data/threads.json'
 import type { Dataset, Locale, Thread } from './types'
 
 const data = dataset as Dataset
+const TOPIC_ORDER = ['Policy', 'Legal', 'Reliability', 'Quality', 'Safety'] as const
 const TOPIC_LABELS: Record<string, { en: string; zh: string }> = {
-  'Piracy & Copyright': { en: 'Piracy & Copyright', zh: '盗版与版权诉讼' },
-  'Research Restrictions': { en: 'Research Restrictions', zh: '研究限制与双标' },
-  'Account Bans': { en: 'Account Bans', zh: '封号与风控误伤' },
-  'Industry Pushback': { en: 'Industry Pushback', zh: '行业批评与反击' },
-  'Open Source': { en: 'Open Source', zh: '开源协议反击' },
+  Policy: { en: 'Policy', zh: '政策与收费' },
+  Legal: { en: 'Legal', zh: '法律与版权' },
+  Reliability: { en: 'Reliability', zh: '宕机与稳定' },
+  Quality: { en: 'Quality', zh: '降智与质量' },
+  Safety: { en: 'Safety', zh: '安全与护栏' },
 }
 const topicLabel = (name: string, lang: Locale) => TOPIC_LABELS[name]?.[lang] ?? name
 
@@ -127,8 +128,19 @@ function App() {
   })
   const t: Copy = copy[locale]
 
-  const topics = useMemo(() => ['All', ...Array.from(new Set(data.threads.map((thread) => thread.topic)))], [])
-  const senders = useMemo(() => Array.from(new Map(data.threads.map((thread) => [thread.from.handle, thread.from])).values()), [])
+  const topics = useMemo(() => ['All', ...TOPIC_ORDER], [])
+  const topicCounts = useMemo(() => Object.fromEntries(TOPIC_ORDER.map((k) => [k, data.threads.filter((th) => th.topic === k).length])), [])
+  const primaryCount = useMemo(() => data.threads.filter((th) => th.category === 'Primary Source').length, [])
+  const communityCount = useMemo(() => data.threads.filter((th) => th.category === 'Community Report').length, [])
+  const senders = useMemo(() => {
+    const counts = new Map<string, { person: Thread['from']; count: number }>()
+    for (const thread of data.threads) {
+      const prev = counts.get(thread.from.handle)
+      if (prev) prev.count += 1
+      else counts.set(thread.from.handle, { person: thread.from, count: 1 })
+    }
+    return Array.from(counts.values()).sort((a, b) => b.count - a.count).slice(0, 10).map((entry) => entry.person)
+  }, [])
   const currentThread = data.threads.find((thread) => thread.id === selectedId) ?? null
 
   const filteredThreads = useMemo(() => {
@@ -221,6 +233,35 @@ function App() {
         </div>
       </header>
 
+      <section className="stats-bar" aria-label={locale === 'zh' ? '归档统计' : 'Archive statistics'}>
+        <div className="stats-bar-inner">
+          <div className="stat-item">
+            <span className="stat-label">{locale === 'zh' ? '时间跨度' : 'Time span'}</span>
+            <strong className="stat-value mono">{data.project.timeSpan || '2023.10 – 2026.12'}</strong>
+          </div>
+          <button className={'stat-item stat-button tone-focus ' + (view === 'inbox' && topic === 'All' ? 'active' : '')} onClick={() => { chooseView('inbox'); setSelectedId(null); window.location.hash = '' }}>
+            <span className="stat-label">{locale === 'zh' ? '归档总数' : 'Total archived'}</span>
+            <strong className="stat-value mono">{data.threads.length}</strong>
+          </button>
+          <button className={'stat-item stat-button tone-focus ' + (view === 'primary' ? 'active' : '')} onClick={() => { chooseView('primary'); setSelectedId(null); window.location.hash = '' }}>
+            <span className="stat-label">{t.primary}</span>
+            <strong className="stat-value mono stat-primary">{primaryCount}</strong>
+          </button>
+          <button className={'stat-item stat-button tone-focus ' + (view === 'community' ? 'active' : '')} onClick={() => { chooseView('community'); setSelectedId(null); window.location.hash = '' }}>
+            <span className="stat-label">{t.community}</span>
+            <strong className="stat-value mono stat-community">{communityCount}</strong>
+          </button>
+          <div className="stat-topics">
+            {TOPIC_ORDER.map((item) => (
+              <button key={item} className={'stat-topic-pill tone-focus ' + (topic === item ? 'active' : '')} onClick={() => { setTopic(topic === item ? 'All' : item); setView('inbox'); setSelectedId(null); window.location.hash = '' }}>
+                <span>{topicLabel(item, locale)}</span>
+                <span className="mono">{topicCounts[item]}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <div className="workspace">
         <aside className={`sidebar ${mobileOpen ? 'open' : ''}`}>
           <button className="compose-button tone-focus" onClick={() => setSubmitOpen(true)}><MessageSquarePlus size={17} />{t.submit}</button>
@@ -233,7 +274,7 @@ function App() {
           </nav>
           <nav className="sidebar-section" aria-label={t.topics}>
             <span className="sidebar-heading">{t.topics}</span>
-            {topics.map((item) => <NavButton key={item} icon={<Tag size={15} />} label={item === 'All' ? (locale === 'zh' ? '全部主题' : 'All topics') : item} active={topic === item} onClick={() => { setTopic(item); setView('inbox'); setMobileOpen(false) }} />)}
+            {topics.map((item) => <NavButton key={item} icon={<Tag size={15} />} label={item === 'All' ? (locale === 'zh' ? '全部标签' : 'All labels') : topicLabel(item, locale)} count={item === 'All' ? data.threads.length : topicCounts[item]} active={topic === item} onClick={() => { setTopic(item); setView('inbox'); setSelectedId(null); window.location.hash = ''; setMobileOpen(false) }} />)}
           </nav>
           <div className="sidebar-section">
             <span className="sidebar-heading">{t.people}</span>
@@ -266,8 +307,8 @@ function NavButton({ icon, label, count, active, onClick }: { icon: React.ReactN
 }
 
 function InboxList({ threads, locale, t, selectedId, stars, view, topic, onStar, onOpen }: { threads: Thread[]; locale: Locale; t: Copy; selectedId: string | null; stars: string[]; view: View; topic: string; onStar: (event: React.MouseEvent, id: string) => void; onOpen: (thread: Thread) => void }) {
-  const viewLabel = view === 'starred' ? t.starred : view === 'primary' ? t.primary : view === 'community' ? t.community : topic !== 'All' ? topic : t.inbox
-  return <><div className="inbox-toolbar"><div className="toolbar-title"><h1>{viewLabel}</h1><span className="toolbar-count">{threads.length} {threads.length === 1 ? t.found : t.allEvidence}</span></div><div className="toolbar-meta"><BellRing size={15} />{t.allCaught}</div></div>{threads.length ? <div className="thread-list">{threads.map((thread) => <button key={thread.id} className={`thread-row tone-focus ${selectedId === thread.id ? 'selected' : ''} ${thread.unread ? 'unread' : ''}`} onClick={() => onOpen(thread)}><span><span className={`star-button ${stars.includes(thread.id) ? 'starred' : ''}`} role="button" tabIndex={0} onClick={(event) => onStar(event, thread.id)} onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onStar(event as unknown as React.MouseEvent, thread.id) } }} aria-label={`${stars.includes(thread.id) ? 'Unstar' : 'Star'} ${thread.exhibitNumber}`}><Star size={18} fill={stars.includes(thread.id) ? 'currentColor' : 'none'} /></span></span><span className="sender-block"><span className="sender-name">{thread.from.name}</span><span className="sender-handle">{thread.from.handle}</span></span><span className="subject-block"><span className="row-badges"><span className="badge exhibit">{thread.exhibitNumber}</span><span className={`badge ${categoryClass(thread.category)}`}>{locale === 'zh' ? thread.category === 'Primary Source' ? '一手原件' : '社区反馈' : thread.category}</span></span><span className="subject-line">{thread.subject[locale]}</span><span className="snippet-line">{thread.snippet[locale]}</span>{thread.attachments.length > 0 && <span className="attachment-chip"><Archive size={11} />{thread.attachments.length} {locale === 'zh' ? '个附件' : thread.attachments.length === 1 ? 'attachment' : 'attachments'}</span>}</span><span className="date-block">{formatDate(thread.date, locale)}</span></button>)}</div> : <div className="empty-state"><CircleHelp size={34} /><div><h2>{t.emptyTitle}</h2><p>{t.emptyBody}</p></div></div>}</>
+  const viewLabel = view === 'starred' ? t.starred : view === 'primary' ? t.primary : view === 'community' ? t.community : topic !== 'All' ? topicLabel(topic, locale) : t.inbox
+  return <><div className="inbox-toolbar"><div className="toolbar-title"><h1>{viewLabel}</h1><span className="toolbar-count">{threads.length} {threads.length === 1 ? t.found : t.allEvidence}</span></div><div className="toolbar-meta"><BellRing size={15} />{t.allCaught}</div></div>{threads.length ? <div className="thread-list">{threads.map((thread) => <button key={thread.id} className={`thread-row tone-focus ${selectedId === thread.id ? 'selected' : ''} ${thread.unread ? 'unread' : ''}`} onClick={() => onOpen(thread)}><span><span className={`star-button ${stars.includes(thread.id) ? 'starred' : ''}`} role="button" tabIndex={0} onClick={(event) => onStar(event, thread.id)} onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onStar(event as unknown as React.MouseEvent, thread.id) } }} aria-label={`${stars.includes(thread.id) ? 'Unstar' : 'Star'} ${thread.exhibitNumber}`}><Star size={18} fill={stars.includes(thread.id) ? 'currentColor' : 'none'} /></span></span><span className="sender-block"><span className="sender-name">{thread.from.name}</span><span className="sender-handle">{thread.from.handle}</span></span><span className="subject-block"><span className="row-badges"><span className="badge exhibit">{thread.exhibitNumber}</span><span className={`badge ${categoryClass(thread.category)}`}>{locale === 'zh' ? thread.category === 'Primary Source' ? '一手原件' : '社区反馈' : thread.category}</span><span className="badge">{topicLabel(thread.topic, locale)}</span></span><span className="subject-line">{thread.subject[locale]}</span><span className="snippet-line">{thread.snippet[locale]}</span>{thread.attachments.length > 0 && <span className="attachment-chip"><Archive size={11} />{thread.attachments.length} {locale === 'zh' ? '个附件' : thread.attachments.length === 1 ? 'attachment' : 'attachments'}</span>}</span><span className="date-block">{formatDate(thread.date, locale)}</span></button>)}</div> : <div className="empty-state"><CircleHelp size={34} /><div><h2>{t.emptyTitle}</h2><p>{t.emptyBody}</p></div></div>}</>
 }
 
 function ThreadDetail({ thread, locale, t, stars, onBack, onStar, onCopy, copied, onLightbox }: { thread: Thread; locale: Locale; t: Copy; stars: string[]; onBack: () => void; onStar: (event: React.MouseEvent) => void; onCopy: () => void; copied: boolean; onLightbox: (index: number) => void }) {
