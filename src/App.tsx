@@ -40,7 +40,7 @@ const TOPIC_LABELS: Record<string, { en: string; zh: string }> = {
 }
 const topicLabel = (name: string, lang: Locale) => TOPIC_LABELS[name]?.[lang] ?? name
 
-const repoUrl = 'https://github.com/edison-land/claude-mail'
+const repoUrl = 'https://github.com/edison-land/fraude'
 const primaryIssueUrl = `${repoUrl}/issues/new?template=primary-evidence.yml`
 const communityIssueUrl = `${repoUrl}/issues/new?template=community-report.yml`
 const featuredCount = data.threads.filter((thread) => thread.starred).length
@@ -88,7 +88,7 @@ function getInitialLocale(): Locale {
   const query = new URLSearchParams(window.location.search).get('lang')
   if (query === 'zh' || query === 'en') return query
   try {
-    const stored = window.localStorage.getItem('claudemail:lang')
+    const stored = window.localStorage.getItem('fraude:lang')
     if (stored === 'zh' || stored === 'en') return stored
   } catch { /* Private browsing can disable storage. */ }
   return navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en'
@@ -147,11 +147,12 @@ function App() {
   }, [query, sender, topic, view])
 
   useEffect(() => {
-    try { window.localStorage.setItem('claudemail:lang', locale) } catch { /* URL still carries the language. */ }
+    try { window.localStorage.setItem('fraude:lang', locale) } catch { /* URL still carries the language. */ }
     const url = new URL(window.location.href)
     url.searchParams.set('lang', locale)
     window.history.replaceState({}, '', url)
     document.documentElement.lang = locale === 'zh' ? 'zh-CN' : 'en'
+    document.title = locale === 'zh' ? 'Fraude · Anthropic 耻辱柱' : 'Fraude · Anthropic Wall of Shame'
   }, [locale])
 
   useEffect(() => {
@@ -228,9 +229,9 @@ function App() {
       <header className="topbar">
         <div className="topbar-inner">
           <button className="icon-button mobile-menu tone-focus" aria-label={t.menu} aria-expanded={mobileOpen} aria-controls="archive-sidebar" onClick={() => setMobileOpen((open) => !open)}><Menu size={20} /></button>
-          <a className="brand" href={`${import.meta.env.BASE_URL}?lang=${locale}`} aria-label="ClaudeMail home">
-            <span className="brand-mark"><Mail size={18} /></span>
-            <span><span className="brand-name">ClaudeMail</span><span className="brand-subtitle">evidence inbox</span></span>
+          <a className="brand" href={`${import.meta.env.BASE_URL}?lang=${locale}`} aria-label="Fraude — Anthropic Wall of Shame">
+            <span className="brand-mark" aria-hidden="true"><FraudeMark /></span>
+            <span className="brand-copy"><span className="brand-name">Fraude</span><span className="brand-subtitle">Anthropic Wall of Shame</span></span>
           </a>
           <div className="search-wrap">
             <Search className="search-icon" size={17} aria-hidden="true" />
@@ -310,11 +311,39 @@ function App() {
       </div>
 
       <section className="site-banner"><div className="banner-inner"><Info size={19} /><div className="banner-copy"><strong>{t.addNew}</strong><br />{t.addNewBody}</div><button type="button" className="banner-link tone-focus" onClick={openSubmit}>{t.submit} <ArrowRight size={14} style={{ verticalAlign: 'text-bottom' }} /></button></div></section>
-      <footer className="site-footer"><div className="site-footer-inner"><span>ClaudeMail · {data.threads.length} {t.verified}</span><span className="mono">{data.schemaVersion} · GitHub Pages</span></div></footer>
+      <footer className="site-footer"><div className="site-footer-inner"><span>Fraude · Anthropic Wall of Shame · {data.threads.length} {t.verified}</span><span className="mono">{data.schemaVersion} · GitHub Pages</span></div></footer>
 
       {submitOpen && <SubmitModal locale={locale} t={t} onClose={() => setSubmitOpen(false)} />}
       {lightboxIndex !== null && imageAttachments[lightboxIndex] && currentThread && <Lightbox attachments={imageAttachments} index={lightboxIndex} locale={locale} t={t} onClose={() => setLightboxIndex(null)} onChange={setLightboxIndex} />}
     </div>
+  )
+}
+
+function FraudeMark() {
+  return (
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+      <defs>
+        <clipPath id="brand-top">
+          <polygon points="0,0 32,0 0,32" />
+        </clipPath>
+        <clipPath id="brand-bot">
+          <polygon points="32,0 32,32 0,32" />
+        </clipPath>
+        <g id="brand-burst" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round">
+          <line x1="16" y1="5.2" x2="16" y2="26.8" />
+          <line x1="22.3" y1="7.3" x2="9.7" y2="24.7" />
+          <line x1="26.3" y1="12.7" x2="5.7" y2="19.3" />
+          <line x1="26.3" y1="19.3" x2="5.7" y2="12.7" />
+          <line x1="22.3" y1="24.7" x2="9.7" y2="7.3" />
+        </g>
+      </defs>
+      <g clipPath="url(#brand-top)" transform="translate(-1.1 -0.5)">
+        <use href="#brand-burst" />
+      </g>
+      <g clipPath="url(#brand-bot)" transform="translate(1.1 0.5)">
+        <use href="#brand-burst" />
+      </g>
+    </svg>
   )
 }
 

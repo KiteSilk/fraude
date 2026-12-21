@@ -1,10 +1,10 @@
 {
   "schemaVersion": "2.0.0",
   "project": {
-    "name": "ClaudeMail",
+    "name": "Fraude",
     "tagline": {
-      "en": "An open, verifiable Gmail-style archive of primary-source filings, official policy shifts, outages, and community reports on Anthropic (2023.10 – 2026.12).",
-      "zh": "公开可核查的 Anthropic 仿 Gmail 证据收件箱：收录 2023.10 – 2026.12 法院原件、官方公告、宕机复盘与社区真实反馈。"
+      "en": "Anthropic Wall of Shame — an open, verifiable archive of primary-source filings, official policy shifts, outages, and community reports on Anthropic (2023.10 – 2026.12).",
+      "zh": "Anthropic 耻辱柱 — 公开可核查的证据档案，收录 2023.10 – 2026.12 法院原件、官方公告、宕机复盘与社区真实反馈。"
     },
     "repoOwner": "edison-land",
     "timeSpan": "2023.10 – 2026.12"

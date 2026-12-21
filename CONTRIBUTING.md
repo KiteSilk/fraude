@@ -1,6 +1,6 @@
-# Contributing to ClaudeMail
+# Contributing to Fraude (Anthropic Wall of Shame)
 
-ClaudeMail is a bilingual, source-grounded evidence inbox. The repository keeps one canonical dataset at `data/threads.json`; the deployed app imports that file directly and mirrors it at `public/data/threads.json`.
+Fraude is a bilingual, source-grounded public evidence archive. The repository keeps one canonical dataset at `data/threads.json`; the deployed app imports that file directly and mirrors it at `public/data/threads.json`.
 
 ## Submit an item
 

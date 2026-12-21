@@ -1,8 +1,8 @@
-# ClaudeMail
+# Fraude — Anthropic Wall of Shame
 
-Bilingual (**EN / 中文**) Gmail-style archive of primary-source filings, official policy announcements, engineering postmortems, outages, and community reports on Anthropic (**2023.10 – 2026.12**).
+Bilingual (**EN / 中文**) Gmail-style public evidence archive (**Anthropic 耻辱柱**) of primary-source filings, official policy announcements, engineering postmortems, outages, and community reports on Anthropic (**2023.10 – 2026.12**).
 
-- **Live Web App (GitHub Pages)**: https://edison-land.github.io/claude-mail/
+- **Live Web App (GitHub Pages)**: https://edison-land.github.io/fraude/
 - **Total Archived Records**: **51** (26 Primary Sources · 25 Community Reports)
 - **Single Source of Truth**: `data/threads.json` + `public/evidence/`
 
@@ -16,7 +16,7 @@ Bilingual (**EN / 中文**) Gmail-style archive of primary-source filings, offic
 
 ## Contributing via Issues & PRs / 通过 Issue 与 PR 维护
 
-1. For intake, open a public GitHub Issue using [Primary Evidence](https://github.com/edison-land/claude-mail/issues/new?template=primary-evidence.yml) or [Community Report](https://github.com/edison-land/claude-mail/issues/new?template=community-report.yml).
+1. For intake, open a public GitHub Issue using [Primary Evidence](https://github.com/edison-land/fraude/issues/new?template=primary-evidence.yml) or [Community Report](https://github.com/edison-land/fraude/issues/new?template=community-report.yml).
 2. For PRs, follow [the review guidelines](CONTRIBUTING.md) and add the bilingual entry to `data/threads.json` (mirrored to `public/data/threads.json`) and any original attachments to `public/evidence/`.
 3. Run `npm run verify && npm run build`.
 4. Submit a Pull Request; merging to `main` automatically verifies and deploys to GitHub Pages.
