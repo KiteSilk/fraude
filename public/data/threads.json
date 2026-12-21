@@ -4,7 +4,8 @@
     "name": "Fraude",
     "tagline": {
       "en": "Anthropic Wall of Shame — an open, verifiable archive of primary-source filings, official policy shifts, outages, and community reports on Anthropic (2023.10 – 2026.12).",
-      "zh": "Anthropic 耻辱柱 — 公开可核查的证据档案，收录 2023.10 – 2026.12 法院原件、官方公告、宕机复盘与社区真实反馈。"
+      "zh": "Anthropic 耻辱柱 — 公开可核查的证据档案，收录 2023.10 – 2026.12 法院原件、官方公告、宕机复盘与社区真实反馈。",
+      "ja": "Anthropic Wall of Shame — Anthropicに関する一次資料の提出書類、公式ポリシーの変更、障害、コミュニティ報告を集めた、公開され検証可能なアーカイブ（2023.10 – 2026.12）。"
     },
     "repoOwner": "edison-land",
     "timeSpan": "2023.10 – 2026.12"
@@ -23,15 +24,18 @@
       },
       "to": {
         "en": "Anthropic, PBC & ClaudeBot Crawlers",
-        "zh": "Anthropic, PBC 与 ClaudeBot 爬虫"
+        "zh": "Anthropic, PBC 与 ClaudeBot 爬虫",
+        "ja": "Anthropic, PBC & ClaudeBot Crawlers"
       },
       "subject": {
         "en": "Open-Source Revolt: \"MIT + NO CLAUDE\" (MITNC-1.0) surges on GitHub as llm.asm (~9k stars) switches license",
-        "zh": "开源社区反击：“MIT + NO CLAUDE”（MITNC-1.0）协议引爆 GitHub，近 9 千星项目 llm.asm 带头换协议"
+        "zh": "开源社区反击：“MIT + NO CLAUDE”（MITNC-1.0）协议引爆 GitHub，近 9 千星项目 llm.asm 带头换协议",
+        "ja": "オープンソースの反乱：「MIT + NO CLAUDE」（MITNC-1.0）がGitHubで急拡大、llm.asm（約9k stars）がライセンスを変更"
       },
       "snippet": {
         "en": "Within 24 hours of Anthropic's pretraining ban, developers created MITNC-1.0 — permissive MIT terms for everyone except Anthropic, PBC — with major repos like llm.asm adopting it.",
-        "zh": "Anthropic 宣布限制外部预训练研究不到 24 小时，开发者推出 MITNC-1.0（除 Anthropic 外全员免费 MIT 授权），llm.asm 等高星开源项目迅速切换协议。"
+        "zh": "Anthropic 宣布限制外部预训练研究不到 24 小时，开发者推出 MITNC-1.0（除 Anthropic 外全员免费 MIT 授权），llm.asm 等高星开源项目迅速切换协议。",
+        "ja": "Anthropicによる事前学習禁止から24時間以内に、開発者たちはMITNC-1.0を作成した — Anthropic, PBCを除く全員には寛容なMIT条項を適用するもので、llm.asmのような主要リポジトリがこれを採用した。"
       },
       "body": {
         "en": [
@@ -43,6 +47,11 @@
           "在 Anthropic 于 12 月 18 日发布预训练研究限制公告后不到 24 小时，开源开发者在 GitHub 推出了 MIT + NO CLAUDE 许可证（MITNC-1.0，仓库 github.com/the-shop/mitnc）。",
           "MITNC-1.0 保留了 MIT 协议对全世界独立开发者、研究者和其他所有公司的宽松授权，唯独将 Anthropic, PBC 及其关联方、ClaudeBot 爬虫与内部训练/研究模型明确排除在外。",
           "包括近 9,000 星的裸金属 AI 项目 llm.asm 在内的知名开源作者公开宣布切换至 MITNC-1.0，在单个周末内引发数千星标和上千仓库跟进。"
+        ],
+        "ja": [
+          "Anthropicが12月18日に事前学習制限を発表してから24時間も経たないうちに、オープンソース開発者たちはMIT + NO CLAUDE License（MITNC-1.0）をgithub.com/the-shop/mitncで公開した。",
+          "MITNC-1.0は、独立系開発者、研究者、その他すべての企業には標準的なMITの寛容な権利を付与する一方、Anthropic, PBC、その関連会社、ClaudeBot crawlers、および内部の学習／研究モデルを明示的に除外している。",
+          "Alexey（llm.asm、約9,000 stars）を含む著名なオープンソースのメンテナーたちが、自身のリポジトリをMITNC-1.0へ公に切り替え、ひとつの週末のうちにGitHub全体で数千のstarsと急速な採用を引き起こした。"
         ]
       },
       "quotes": [
@@ -53,7 +62,8 @@
           "path": "evidence/opensource/final_1_brian_mitnc_grok_translation.jpg",
           "label": {
             "en": "MITNC-1.0 Launch Post",
-            "zh": "MITNC-1.0 发起原帖截图"
+            "zh": "MITNC-1.0 发起原帖截图",
+            "ja": "MITNC-1.0 公開投稿"
           },
           "type": "image"
         },
@@ -61,7 +71,8 @@
           "path": "evidence/opensource/final_2_alexey_switch_mitnc_translated.jpg",
           "label": {
             "en": "llm.asm Maintainer Switching to MITNC-1.0",
-            "zh": "llm.asm 作者宣布切换 MITNC-1.0 原帖"
+            "zh": "llm.asm 作者宣布切换 MITNC-1.0 原帖",
+            "ja": "llm.asm メンテナーがMITNC-1.0へ切り替え"
           },
           "type": "image"
         },
@@ -69,7 +80,8 @@
           "path": "evidence/opensource/final_3_alexey_timeline_with_counts.jpg",
           "label": {
             "en": "Adoption Timeline & Repository Counts",
-            "zh": "社区跟进时间线与仓库数量截图"
+            "zh": "社区跟进时间线与仓库数量截图",
+            "ja": "採用タイムラインとリポジトリ数"
           },
           "type": "image"
         },
@@ -77,7 +89,8 @@
           "path": "evidence/opensource/final_4_mitnc_license_no_claude_clause.jpg",
           "label": {
             "en": "MITNC-1.0 License Clause Excluding Anthropic",
-            "zh": "MITNC-1.0 协议排除 Anthropic 条款原文"
+            "zh": "MITNC-1.0 协议排除 Anthropic 条款原文",
+            "ja": "Anthropicを除外するMITNC-1.0ライセンス条項"
           },
           "type": "image"
         }
@@ -86,14 +99,16 @@
         {
           "label": {
             "en": "the-shop/mitnc on GitHub",
-            "zh": "GitHub 仓库：the-shop/mitnc"
+            "zh": "GitHub 仓库：the-shop/mitnc",
+            "ja": "GitHub上のthe-shop/mitnc"
           },
           "url": "https://github.com/the-shop/mitnc"
         },
         {
           "label": {
             "en": "Community Summary on X",
-            "zh": "X 社区报道汇总"
+            "zh": "X 社区报道汇总",
+            "ja": "X上のコミュニティ要約"
           },
           "url": "https://x.com/alanchen/status/2134636686160400640"
         }
@@ -112,15 +127,18 @@
       },
       "to": {
         "en": "Anthropic & AI Community",
-        "zh": "Anthropic 与数学/AI 社区"
+        "zh": "Anthropic 与数学/AI 社区",
+        "ja": "Anthropic & AI Community"
       },
       "subject": {
         "en": "Math & Set Theory Research Blocked: Company account flagged for 'distillation' & number theory restrictions",
-        "zh": "数学与集合论研究被封锁：企业账号做数学研究被误判“蒸馏”拦截，数论研究亦受限"
+        "zh": "数学与集合论研究被封锁：企业账号做数学研究被误判“蒸馏”拦截，数论研究亦受限",
+        "ja": "数学・集合論研究がブロック：企業アカウントが「distillation」の疑いをかけられ、数論にも制限"
       },
       "snippet": {
         "en": "Tim Sweeney reported Claude blocked his set theory work on a company account (accusing him of distillation), and blasted Anthropic for blocking Claude from AI development and fields of mathematics.",
-        "zh": "Epic CEO Tim Sweeney 披露自己用企业账号做集合论研究时被 Claude 以“蒸馏”为由拦截；此外 Anthropic 内部数学家 Levent Alpoge 亦被曝屡遭密码学护栏拦截。"
+        "zh": "Epic CEO Tim Sweeney 披露自己用企业账号做集合论研究时被 Claude 以“蒸馏”为由拦截；此外 Anthropic 内部数学家 Levent Alpoge 亦被曝屡遭密码学护栏拦截。",
+        "ja": "Tim Sweeneyは、Claudeが企業アカウントでの集合論の作業をブロックした（彼をdistillationで非難して）と報告し、ClaudeをAI開発や数学の分野から締め出したとしてAnthropicを非難した。"
       },
       "body": {
         "en": [
@@ -136,6 +154,13 @@
           "• 2026 年 12 月 13 日 — Tim Sweeney 批评 Anthropic 的限制等同于封杀包括数论在内的基础数学研究。",
           "• 2026 年 12 月 19 日 — Tim Sweeney 直言：如果 Epic 禁止用虚幻引擎开发竞品，行业会炸锅，而 Anthropic 正是通过禁止 Claude 用于 AI 研发与部分数学领域来做同样荒谬的事。",
           "• 2026 年 12 月 19 日 — Polymarket 报道指出，连 Anthropic 自己的数学家 Levent Alpoge 也透露，Claude 的密码学安全护栏屡次阻断他的数学突破研究。"
+        ],
+        "ja": [
+          "数学者や技術系創業者からの複数の報告は、Anthropicの過度に広範な自動フィルターとセーフガードが、正当な数学研究をどのように妨げているかを浮き彫りにしている：",
+          "• 2026年11月25日 — Tim Sweeney（@TimSweeneyEpic）：「ひどいもので、私がやっていた集合論の作業をブロックし、私をdistillationで非難した。これは企業アカウントで1日1〜2時間の宣伝活動をしていた時のことだ。Anthropicはこのように顧客の仕事を妨害し続けるわけにはいかない。」",
+          "• 2026年12月13日 — Tim Sweeney：「これは数論を含む数学の重要分野における基礎的な作業の禁止だ。Anthropicによる恥ずべき行為だ。」",
+          "• 2026年12月19日 — Tim Sweeney：「Epicが、自社と競合する製品の開発にUnreal Engineを使うことを禁止したらどうなるか想像してみてほしい。AnthropicがClaudeをAI開発や一部の数学分野から締め出すことでやっているのは、まさにそれだ。まったく常軌を逸した商慣行だ。」",
+          "• 2026年12月19日 — Polymarketもまた、Anthropic自身の数学者Levent Alpogeでさえ、Claudeの暗号に関するセーフガードが彼の数学的ブレークスルーに関する作業を繰り返しブロックしたことを明かしたと強調した。"
         ]
       },
       "quotes": [
@@ -147,7 +172,8 @@
           "path": "evidence/industry/2_tim_sweeney.jpg",
           "label": {
             "en": "Tim Sweeney Original X Post Card (Dec 19, 2026)",
-            "zh": "Tim Sweeney 原帖卡片（2026-12-19）"
+            "zh": "Tim Sweeney 原帖卡片（2026-12-19）",
+            "ja": "Tim SweeneyのX原投稿カード（2026年12月19日）"
           },
           "type": "image"
         }
@@ -156,28 +182,32 @@
         {
           "label": {
             "en": "Tim Sweeney on AI & Math Ban (Dec 19, 2026)",
-            "zh": "Tim Sweeney 原帖：痛批封锁 AI 与数学研究（2026-12-19）"
+            "zh": "Tim Sweeney 原帖：痛批封锁 AI 与数学研究（2026-12-19）",
+            "ja": "AIと数学の禁止に関するTim Sweeney（2026年12月19日）"
           },
           "url": "https://x.com/TimSweeneyEpic/status/2134425356446601227"
         },
         {
           "label": {
             "en": "Tim Sweeney on Set Theory Blocked (Nov 25, 2026)",
-            "zh": "Tim Sweeney 原帖：集合论研究被误判蒸馏拦截（2026-11-25）"
+            "zh": "Tim Sweeney 原帖：集合论研究被误判蒸馏拦截（2026-11-25）",
+            "ja": "集合論がブロックされたことに関するTim Sweeney（2026年11月25日）"
           },
           "url": "https://x.com/TimSweeneyEpic/status/2125513144353411115"
         },
         {
           "label": {
             "en": "Tim Sweeney on Number Theory Ban (Dec 13, 2026)",
-            "zh": "Tim Sweeney 原帖：反对封锁数论研究（2026-12-13）"
+            "zh": "Tim Sweeney 原帖：反对封锁数论研究（2026-12-13）",
+            "ja": "数論禁止に関するTim Sweeney（2026年12月13日）"
           },
           "url": "https://x.com/TimSweeneyEpic/status/2131960602813747691"
         },
         {
           "label": {
             "en": "Polymarket Report on Mathematician Levent Alpoge (Dec 19, 2026)",
-            "zh": "Polymarket 报道：数学家 Levent Alpoge 屡遭护栏拦截"
+            "zh": "Polymarket 报道：数学家 Levent Alpoge 屡遭护栏拦截",
+            "ja": "数学者Levent Alpogeに関するPolymarketの報告（2026年12月19日）"
           },
           "url": "https://x.com/Polymarket/status/2134137509152182606"
         }
@@ -196,15 +226,18 @@
       },
       "to": {
         "en": "Sam McCandlish (Anthropic Co-founder)",
-        "zh": "Sam McCandlish（Anthropic 联合创始人）"
+        "zh": "Sam McCandlish（Anthropic 联合创始人）",
+        "ja": "Sam McCandlish（Anthropic共同創業者）"
       },
       "subject": {
         "en": "Elon Musk: Blast radius of Anthropic \"safeguards\" is way too large — even suspending math research",
-        "zh": "马斯克回应 Anthropic 联创：“安全护栏”杀伤半径过大，连做数学研究的账号都被封"
+        "zh": "马斯克回应 Anthropic 联创：“安全护栏”杀伤半径过大，连做数学研究的账号都被封",
+        "ja": "Elon Musk：Anthropicの「セーフガード」の影響範囲は大きすぎる — 数学研究の停止にまで及んでいる"
       },
       "snippet": {
         "en": "Replying to @Sam_McCandlish, Elon Musk warned that Anthropic's \"safeguards\" hit non-competitive work and cited @TimSweeneyEpic getting suspended for math research.",
-        "zh": "马斯克在回复 @Sam_McCandlish 时指出，Anthropic 所谓“安全护栏”的误伤范围太大，并点名 @TimSweeneyEpic 做数学研究遭封号一事。"
+        "zh": "马斯克在回复 @Sam_McCandlish 时指出，Anthropic 所谓“安全护栏”的误伤范围太大，并点名 @TimSweeneyEpic 做数学研究遭封号一事。",
+        "ja": "@Sam_McCandlishへの返信で、Elon MuskはAnthropicの「セーフガード」が競合しない作業にも影響していると警告し、@TimSweeneyEpicが数学研究で停止された事例を挙げた。"
       },
       "body": {
         "en": [
@@ -216,6 +249,11 @@
           "2026 年 12 月 19 日，马斯克直接回复 Anthropic 联合创始人 Sam McCandlish（@Sam_McCandlish）：",
           "「过去这些所谓“安全护栏”的波及范围一直大得离谱，甚至连与 Anthropic 没有直接竞争关系的 AI 或其他工作都受影响。比如 @TimSweeneyEpic 就因为做数学研究被封了账号！」",
           "「未来几乎所有用到软件的领域都会用到 AI，如果管理不慎，这项政策会波及每一个从事技术开发的人。」"
+        ],
+        "ja": [
+          "2026年12月19日、Anthropic共同創業者Sam McCandlish（@Sam_McCandlish）へ直接返信し、Elon Muskはこう書いた：",
+          "「過去において、これらの『セーフガード』の影響範囲は大きすぎて、Anthropicと直接競合しないAIやその他の作業にまで問題を引き起こしてきた。例えば、@TimSweeneyEpicは数学研究をしていたためにアカウントを停止された！」",
+          "「将来、ソフトウェアを使うものはほぼすべてAIも使うようになるだろう。したがって、このポリシーは慎重に運用されなければ、技術開発を行うすべての人に悪影響を及ぼすリスクがある。」"
         ]
       },
       "quotes": [
@@ -227,7 +265,8 @@
           "path": "evidence/industry/1_elon_musk.jpg",
           "label": {
             "en": "Elon Musk Original X Post Card (Dec 19, 2026)",
-            "zh": "马斯克原帖卡片（2026-12-19）"
+            "zh": "马斯克原帖卡片（2026-12-19）",
+            "ja": "Elon MuskのX原投稿カード（2026年12月19日）"
           },
           "type": "image"
         }
@@ -236,7 +275,8 @@
         {
           "label": {
             "en": "Elon Musk X Post",
-            "zh": "马斯克 X 原帖链接"
+            "zh": "马斯克 X 原帖链接",
+            "ja": "Elon MuskのX投稿"
           },
           "url": "https://x.com/elonmusk/status/2134151355094782252"
         }
@@ -255,15 +295,18 @@
       },
       "to": {
         "en": "Public Thread on X",
-        "zh": "X 公开讨论"
+        "zh": "X 公开讨论",
+        "ja": "X上の公開スレッド"
       },
       "subject": {
         "en": "David Sacks: \"defining competition ('racing') as a core safety problem\" turns monopoly into safety",
-        "zh": "David Sacks：把“竞争”包装成“核心安全问题”，让一切反竞争手段都成了安全措施"
+        "zh": "David Sacks：把“竞争”包装成“核心安全问题”，让一切反竞争手段都成了安全措施",
+        "ja": "David Sacks：「競争（『racing』）を中核的な安全問題と定義すること」が独占を安全へと変える"
       },
       "snippet": {
         "en": "Once competition is framed as a safety problem, every anti-competitive move becomes a safety measure by definition: \"Their monopoly is necessary for your protection.\"",
-        "zh": "David Sacks 尖锐指出：Anthropic 最高明的套路，是把竞争定义为安全问题，于是“他们的垄断就成了保护你的必要条件”。"
+        "zh": "David Sacks 尖锐指出：Anthropic 最高明的套路，是把竞争定义为安全问题，于是“他们的垄断就成了保护你的必要条件”。",
+        "ja": "競争が安全問題として位置づけられると、あらゆる反競争的な動きが定義上、安全対策になる：「彼らの独占は、あなたを守るために必要なのだ。」"
       },
       "body": {
         "en": [
@@ -273,6 +316,10 @@
         "zh": [
           "2026 年 12 月 19 日，David Sacks（@DavidSacks）在 X 上一针见血地总结了外界对 Anthropic 策略的质疑：",
           "「Anthropic 玩得最高明的一招，就是把竞争（“racing”）定义成核心安全问题。一旦这个叙事框架被锁死，每一个反竞争动作在定义上都变成了安全措施——他们的垄断，成了为了保护你。」"
+        ],
+        "ja": [
+          "2026年12月19日、David Sacks（@DavidSacks）は、Anthropicの規制戦略と製品制限戦略に対する中核的な批判を次のように要約した：",
+          "「Anthropicが成し遂げた最大のトリックは、競争（『racing』）を中核的な安全問題と定義したことだった。その枠組みが固定されると、あらゆる反競争的な動きが定義上、安全対策になる。彼らの独占は、あなたを守るために必要なのだ。」"
         ]
       },
       "quotes": [
@@ -284,7 +331,8 @@
           "path": "evidence/industry/3_david_sacks.jpg",
           "label": {
             "en": "David Sacks Original X Post Card (Dec 19, 2026)",
-            "zh": "David Sacks 原帖卡片（2026-12-19）"
+            "zh": "David Sacks 原帖卡片（2026-12-19）",
+            "ja": "David SacksのX原投稿カード（2026年12月19日）"
           },
           "type": "image"
         }
@@ -293,7 +341,8 @@
         {
           "label": {
             "en": "David Sacks X Post",
-            "zh": "David Sacks X 原帖链接"
+            "zh": "David Sacks X 原帖链接",
+            "ja": "David SacksのX投稿"
           },
           "url": "https://x.com/DavidSacks/status/2134348402674766170"
         }
@@ -312,15 +361,18 @@
       },
       "to": {
         "en": "Academic & Biotech Research Community",
-        "zh": "学术界与生物计算研究社区"
+        "zh": "学术界与生物计算研究社区",
+        "ja": "学術・バイオテクノロジー研究コミュニティ"
       },
       "subject": {
         "en": "\"Yeah I'm officially done with Anthropic.\" — Academic researcher protests crippled public models",
-        "zh": "斯坦福教授 @anshulkundaje 公开与 Anthropic 决裂：抗议借“安全”之名阉割科研模型"
+        "zh": "斯坦福教授 @anshulkundaje 公开与 Anthropic 决裂：抗议借“安全”之名阉割科研模型",
+        "ja": "「Yeah I'm officially done with Anthropic.」 — 学術研究者が、機能を削がれた公開モデルに抗議"
       },
       "snippet": {
         "en": "Stanford professor Anshul Kundaje declared he is \"officially done with Anthropic\" after protesting Anthropic crippling public models for biological applications in the name of \"safety\".",
-        "zh": "斯坦福教授 Anshul Kundaje 公开宣布“正式和 Anthropic 彻底拜拜”，并曾直指其以“安全”为名阉割公开版生物科研模型。"
+        "zh": "斯坦福教授 Anshul Kundaje 公开宣布“正式和 Anthropic 彻底拜拜”，并曾直指其以“安全”为名阉割公开版生物科研模型。",
+        "ja": "Stanford教授Anshul Kundajeは、Anthropicが「safety」の名の下に生物学的応用向けの公開モデルを骨抜きにしていることに抗議した後、「officially done with Anthropic」だと宣言した。"
       },
       "body": {
         "en": [
@@ -332,6 +384,11 @@
           "2026 年 12 月 19 日，斯坦福大学计算基因组学教授 Anshul Kundaje（@anshulkundaje）公开发帖宣布与 Anthropic 彻底决裂（获 3,760+ 点赞）：",
           "「没错，我和 Anthropic 正式一刀两断了。不想和他们有任何瓜葛，还会积极与竞争对手合作，确保他们占不到上风。这家公司眼里只有一个目标，而且绝不是赋能人类。」",
           "此前两天（12 月 17 日），他曾直接点名 Dario Amodei：「你先别借“安全”之名继续阉割公开版模型的生物科研能力了。我们完全有能力用 AI 自己做科学发现，而不是去伺候你们的 Claude 之神。」"
+        ],
+        "ja": [
+          "2026年12月19日、Stanfordの計算ゲノミクス教授Anshul Kundaje（@anshulkundaje）は、Anthropicとの率直な公の決別を投稿した（3,760以上のいいね）：",
+          "「ええ、Anthropicとは正式にもう終わりです。彼らとは一切関わりたくありません。競合他社と積極的に協力して、彼らが優位に立てないようにします。この会社が念頭に置いている目標はただ一つだけで、それは人間のエンパワーメントではありません。」",
+          "その2日前（2026年12月17日）、彼はCEOのDario Amodeiを直接名指ししていた：「まず、『safety』の名の下に生物学的応用向けの公開モデルを骨抜きにするのをやめるべきだ。私たちは、あなたのClaude Godに仕えるのではなく、AIを使って自分たち自身の発見をする能力を十分に備えている。」"
         ]
       },
       "quotes": [
@@ -343,14 +400,16 @@
         {
           "label": {
             "en": "Anshul Kundaje X Post (Dec 19, 2026)",
-            "zh": "Anshul Kundaje 决裂原帖（2026-12-19）"
+            "zh": "Anshul Kundaje 决裂原帖（2026-12-19）",
+            "ja": "Anshul KundajeのX投稿（2026年12月19日）"
           },
           "url": "https://x.com/anshulkundaje/status/2134144597828018411"
         },
         {
           "label": {
             "en": "Anshul Kundaje Reply to Dario Amodei (Dec 17, 2026)",
-            "zh": "Anshul Kundaje 回复 Dario Amodei 原帖（2026-12-17）"
+            "zh": "Anshul Kundaje 回复 Dario Amodei 原帖（2026-12-17）",
+            "ja": "Dario AmodeiへのAnshul Kundajeの返信（2026年12月17日）"
           },
           "url": "https://x.com/anshulkundaje/status/2133680815460782248"
         }
@@ -369,15 +428,18 @@
       },
       "to": {
         "en": "AI Research Community",
-        "zh": "AI 学术与开源研究社区"
+        "zh": "AI 学术与开源研究社区",
+        "ja": "AI研究コミュニティ"
       },
       "subject": {
         "en": "Yann LeCun: \"Medieval obscurantism.\" — Calling out Anthropic's safety-driven gatekeeping since GPT-2",
-        "zh": "杨立昆（Yann LeCun）痛批“中世纪蒙昧主义（Medieval obscurantism）”：直指借安全之名行垄断之实"
+        "zh": "杨立昆（Yann LeCun）痛批“中世纪蒙昧主义（Medieval obscurantism）”：直指借安全之名行垄断之实",
+        "ja": "Yann LeCun：「Medieval obscurantism.」 — GPT-2以来のAnthropicの安全を理由とするゲートキーピングを批判"
       },
       "snippet": {
         "en": "Turing Award laureate Yann LeCun dismissed Anthropic's pretraining restrictions as \"Medieval obscurantism.\" and reiterated his critique of Dario Amodei's gatekeeping playbook.",
-        "zh": "图灵奖得主杨立昆用“Medieval obscurantism（中世纪蒙昧主义）”定性 Anthropic 限制预训练研究，并重申 Dario 自 GPT-2 以来一直在夸大风险以图垄断控制权。"
+        "zh": "图灵奖得主杨立昆用“Medieval obscurantism（中世纪蒙昧主义）”定性 Anthropic 限制预训练研究，并重申 Dario 自 GPT-2 以来一直在夸大风险以图垄断控制权。",
+        "ja": "Turing Award受賞者Yann LeCunは、Anthropicの事前学習制限を「Medieval obscurantism.」と切り捨て、Dario Amodeiのゲートキーピングの手口に対する批判を改めて述べた。"
       },
       "body": {
         "en": [
@@ -387,6 +449,10 @@
         "zh": [
           "2026 年 12 月 19 日，图灵奖得主杨立昆（@ylecun）针对 Anthropic 限制外部大模型预训练研究，直接给出两个词的定性：\"Medieval obscurantism.\"（中世纪蒙昧主义）。",
           "这与他 2026 年 11 月 22 日获超 2.3 万点赞的长评一脉相承：他指出 Dario Amodei 自 GPT-2 以来一直通过渲染危险来推动封禁开源模型，好让自己掌握控制权，就像奥斯曼帝国当年禁止印刷术一样。"
+        ],
+        "ja": [
+          "2026年12月19日、Turing Award受賞者Yann LeCun（@ylecun）は、Anthropicの事前学習研究制限に対して2語で反応した：「Medieval obscurantism.」",
+          "これは、2026年11月22日の彼のバイラルな批判（23,000以上のいいね）を想起させるものだった：「GPT-2以来のDarioの決まり文句は、常に危険を煽ることで、オープンモデルを違法化し、*彼*が支配権を握り続けるためのものだった。彼がOpenAIを去ったのは、支配権を持てそうになかったからだ。それは、オスマン帝国が教義の支配を保つためにアラビア語の印刷機を禁止したようなものだ。」"
         ]
       },
       "quotes": [
@@ -398,21 +464,24 @@
         {
           "label": {
             "en": "Yann LeCun: \"Medieval obscurantism.\" (Dec 19, 2026)",
-            "zh": "杨立昆原帖：\"Medieval obscurantism.\"（2026-12-19）"
+            "zh": "杨立昆原帖：\"Medieval obscurantism.\"（2026-12-19）",
+            "ja": "Yann LeCun：「Medieval obscurantism.」（2026年12月19日）"
           },
           "url": "https://x.com/ylecun/status/2134343874734702717"
         },
         {
           "label": {
             "en": "Yann LeCun on Dario's Gatekeeping (Nov 22, 2026)",
-            "zh": "杨立昆原帖：评 Dario 自 GPT-2 以来的控制叙事（2026-11-22）"
+            "zh": "杨立昆原帖：评 Dario 自 GPT-2 以来的控制叙事（2026-11-22）",
+            "ja": "Darioのゲートキーピングに関するYann LeCun（2026年11月22日）"
           },
           "url": "https://x.com/ylecun/status/2124550037912920090"
         },
         {
           "label": {
             "en": "Yann LeCun: \"Medieval obscurantism shrouded behind delusions\" (Nov 30, 2026)",
-            "zh": "杨立昆原帖（2026-11-30）"
+            "zh": "杨立昆原帖（2026-11-30）",
+            "ja": "Yann LeCun：「Medieval obscurantism shrouded behind delusions」（2026年11月30日）"
           },
           "url": "https://x.com/ylecun/status/2127510872025100400"
         }
@@ -431,15 +500,18 @@
       },
       "to": {
         "en": "External Developers & AI Researchers",
-        "zh": "外部开发者与 AI 研究人员"
+        "zh": "外部开发者与 AI 研究人员",
+        "ja": "外部開発者 & AI研究者"
       },
       "subject": {
         "en": "Official Policy: \"we will block research on pretraining\" — while \"Our internal research models do not have these limits\"",
-        "zh": "Anthropic 官方公告：限制外部大模型预训练研究，但“我们内部研究模型不受这些限制”"
+        "zh": "Anthropic 官方公告：限制外部大模型预训练研究，但“我们内部研究模型不受这些限制”",
+        "ja": "公式ポリシー：「we will block research on pretraining」 — 一方で「Our internal research models do not have these limits」"
       },
       "snippet": {
         "en": "Anthropic announced it will block external users from conducting LLM pretraining research on upcoming Opus models, while explicitly exempting its own internal research models.",
-        "zh": "Anthropic 发布官方公告宣布封锁外部用户的预训练研究（we will block research on pretraining），同时明文写明内部研究模型不受此限制。"
+        "zh": "Anthropic 发布官方公告宣布封锁外部用户的预训练研究（we will block research on pretraining），同时明文写明内部研究模型不受此限制。",
+        "ja": "Anthropicは、今後のOpusモデルにおいて外部ユーザーによるLLM事前学習研究をブロックすると発表する一方、自社の内部研究モデルは明示的に免除した。"
       },
       "body": {
         "en": [
@@ -451,6 +523,11 @@
           "2026 年 12 月 18 日，Anthropic 在官网发布《Expanding safeguards for AI research》官方公告。",
           "公告宣称，从下一代 Opus 模型开始，将对外部用户封锁大模型预训练研究（\"we will block research on pretraining\"），涵盖数据、分词器、模型架构、优化器与扩展定律等领域。",
           "而在同一篇官方公告后文中，Anthropic 直接写明双重标准：\"Our internal research models do not have these limits.\"（我们内部的研究模型没有这些限制）。"
+        ],
+        "ja": [
+          "2026年12月18日、Anthropicはanthropic.comに「Expanding safeguards for AI research」を公開した。",
+          "その発表では、次のOpusモデルから、外部ユーザーに対して「we will block research on pretraining」と述べており、データ、tokenizers、アーキテクチャ、optimizers、scalingが対象となる。",
+          "同じ公式投稿のさらに下の方で、Anthropicはその非対称性を明示的に認めている：「Our internal research models do not have these limits.」"
         ]
       },
       "quotes": [
@@ -462,7 +539,8 @@
           "path": "evidence/legal/4_anthropic_safeguards.png",
           "label": {
             "en": "Anthropic Official Announcement Screenshot (highlighted)",
-            "zh": "Anthropic 官网公告原文标黄截图"
+            "zh": "Anthropic 官网公告原文标黄截图",
+            "ja": "Anthropic公式発表のスクリーンショット（ハイライト付き）"
           },
           "type": "image"
         }
@@ -471,7 +549,8 @@
         {
           "label": {
             "en": "Anthropic Official Announcement",
-            "zh": "Anthropic 官方公告原文"
+            "zh": "Anthropic 官方公告原文",
+            "ja": "Anthropic公式発表"
           },
           "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         }
@@ -490,15 +569,18 @@
       },
       "to": {
         "en": "Pro, Team & Max Subscribers",
-        "zh": "Pro、Team 与 Max 订阅用户"
+        "zh": "Pro、Team 与 Max 订阅用户",
+        "ja": "Pro、Team & Max加入者"
       },
       "subject": {
         "en": "Fable 5 Plan Shift: 50% Cap for Max Seats, Metered Credits for Pro",
-        "zh": "Fable 5 权益缩水：Max 仅享 50% 周额度，Pro 失去打包访问改按量扣费"
+        "zh": "Fable 5 权益缩水：Max 仅享 50% 周额度，Pro 失去打包访问改按量扣费",
+        "ja": "Fable 5プランの変更：Maxシートには50%上限、Proには従量制クレジット"
       },
       "snippet": {
         "en": "Max and premium seats got Fable 5 capped at half their reduced weekly quota, while Pro and Team Standard lost bundled access for a one-time $100 credit.",
-        "zh": "Anthropic 将 Fable 5 仅保留给 Max 等高价档位且限流 50% 周配额；Pro 与 Team Standard 取消内置权益，仅给一次性 100 美元抵用金。"
+        "zh": "Anthropic 将 Fable 5 仅保留给 Max 等高价档位且限流 50% 周配额；Pro 与 Team Standard 取消内置权益，仅给一次性 100 美元抵用金。",
+        "ja": "MaxとプレミアムシートではFable 5が、削減された週間クォータの半分に制限され、ProとTeam Standardはバンドルアクセスを失い、代わりに一度限りの100ドルクレジットを受け取った。"
       },
       "body": {
         "en": [
@@ -508,6 +590,10 @@
         "zh": [
           "Anthropic 宣布 Fable 5 仅向 Max 与高端席位作为常规权益开放，且上限被压至本已收紧后的周配额的 50%。",
           "Pro 与 Team Standard 用户被移出打包范围，改发一次性 100 美元体验金——听上去慷慨，但据用户反馈，单次重度 Claude Code 请求就可能烧掉 50 美元以上。"
+        ],
+        "ja": [
+          "AnthropicはFable 5を、Maxとプレミアム階層専用の標準特典へと変更し、使用量を、すでに引き締められた週間上限の50%に制限した。",
+          "ProとTeam Standardの加入者はバンドルアクセスを完全に失い、代わりに一度限りの100ドルクレジットを受け取った — これは、重いClaude Codeプロンプトが1回の実行で50ドル以上かかることもあると報じられる中では、すぐに消えてしまう緩衝材である。"
         ]
       },
       "quotes": [
@@ -519,28 +605,32 @@
         {
           "label": {
             "en": "Claude Help Center",
-            "zh": "Claude Help Center 原文出处"
+            "zh": "Claude Help Center 原文出处",
+            "ja": "Claude Help Center"
           },
           "url": "https://support.claude.com/en/articles/15424964-claude-fable-5-on-your-plan"
         },
         {
           "label": {
             "en": "Claude Help Center",
-            "zh": "Claude Help Center 原文出处"
+            "zh": "Claude Help Center 原文出处",
+            "ja": "Claude Help Center"
           },
           "url": "https://support.claude.com/en/articles/15862783-claude-fable-5-one-time-free-credits-promotion"
         },
         {
           "label": {
             "en": "Claude",
-            "zh": "Claude 原文出处"
+            "zh": "Claude 原文出处",
+            "ja": "Claude"
           },
           "url": "https://x.com/claudeai/status/2078302415804379218"
         },
         {
           "label": {
             "en": "The Decoder",
-            "zh": "The Decoder 原文出处"
+            "zh": "The Decoder 原文出处",
+            "ja": "The Decoder"
           },
           "url": "https://the-decoder.com/anthropic-slashes-claude-fable-5-limits-in-max-and-team-premium-and-pushes-pro-users-toward-api-pricing/"
         }
@@ -559,15 +649,18 @@
       },
       "to": {
         "en": "Fable 5 Subscribers",
-        "zh": "Fable 5 订阅用户"
+        "zh": "Fable 5 订阅用户",
+        "ja": "Fable 5加入者"
       },
       "subject": {
         "en": "Last-Minute Fable 5 Extension Through July 12 — Without Resetting Burned Quotas",
-        "zh": "Fable 5 截止当天临时延期至 7 月 12 日，但已耗尽的 50% 周额度并未重置"
+        "zh": "Fable 5 截止当天临时延期至 7 月 12 日，但已耗尽的 50% 周额度并未重置",
+        "ja": "土壇場でのFable 5延長、7月12日まで — 使い切ったクォータはリセットされず"
       },
       "snippet": {
         "en": "On the final day of promotional access, Anthropic extended Fable 5 by five days while keeping the 50% cap and leaving already-spent weekly quotas untouched.",
-        "zh": "就在促销截止当天，Anthropic 突然宣布延长 Fable 5 访问至 7 月 12 日，却保留 50% 限额且未重置额度，赶在旧截止日前刷完配额的用户原地踏空。"
+        "zh": "就在促销截止当天，Anthropic 突然宣布延长 Fable 5 访问至 7 月 12 日，却保留 50% 限额且未重置额度，赶在旧截止日前刷完配额的用户原地踏空。",
+        "ja": "プロモーションアクセスの最終日に、AnthropicはFable 5を5日間延長したが、50%上限は維持し、すでに消費された週間クォータには手を付けなかった。"
       },
       "body": {
         "en": [
@@ -577,6 +670,10 @@
         "zh": [
           "2026 年 7 月 7 日，恰逢原定促销结束当天，Anthropic 宣布将 Fable 5 订阅访问延长至 7 月 12 日。",
           "但 50% 周配额上限依旧有效、用量并未明显重置，评论区挤满了此前为赶旧截止日提前用光额度的付费用户。"
+        ],
+        "ja": [
+          "2026年7月7日 — プロモーションアクセスが終了する予定だったまさにその日に — AnthropicはFable 5のサブスクリプションアクセスを7月12日まで延長した。",
+          "しかし、週間50%上限は引き続き有効であり、使用カウンターは目に見える形ではリセットされなかったため、当初の締切前に急いで作業を終えた加入者は、延長期間中も締め出されたままとなった。"
         ]
       },
       "quotes": [
@@ -588,28 +685,32 @@
         {
           "label": {
             "en": "Claude",
-            "zh": "Claude 原文出处"
+            "zh": "Claude 原文出处",
+            "ja": "Claude"
           },
           "url": "https://x.com/claudeai/status/2074548242386178258"
         },
         {
           "label": {
             "en": "Claude Help Center",
-            "zh": "Claude Help Center 原文出处"
+            "zh": "Claude Help Center 原文出处",
+            "ja": "Claude Help Center"
           },
           "url": "https://support.claude.com/en/articles/15424964-claude-fable-5-promotional-access"
         },
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/news/redeploying-fable-5"
         },
         {
           "label": {
             "en": "Global Nerdy",
-            "zh": "Global Nerdy 原文出处"
+            "zh": "Global Nerdy 原文出处",
+            "ja": "Global Nerdy"
           },
           "url": "https://www.globalnerdy.com/2026/07/07/happy-last-free-day-of-claude-fable-5-everybody/"
         }
@@ -628,15 +729,18 @@
       },
       "to": {
         "en": "Claude Subscribers",
-        "zh": "Claude 订阅用户"
+        "zh": "Claude 订阅用户",
+        "ja": "Claude加入者"
       },
       "subject": {
         "en": "Fable 5 Redeployed After Ban: 50% Weekly Cap, 6-Day Window, and Auto-Downgrade Classifiers",
-        "zh": "Fable 5 解禁回归：限 50% 额度、仅 6 天窗口，常规编程还会被分类器静默切回 Opus"
+        "zh": "Fable 5 解禁回归：限 50% 额度、仅 6 天窗口，常规编程还会被分类器静默切回 Opus",
+        "ja": "禁止後に再展開されたFable 5：週間50%上限、6日間のウィンドウ、自動ダウングレード用分類器"
       },
       "snippet": {
         "en": "Export controls lifted once rival and smaller models matched the flagged capability; Fable 5 returned with a 6-day timer, 50% cap, and routing classifiers.",
-        "zh": "测试表明多款竞品甚至 Haiku 都能达到所谓“危险能力”后禁令解除；但 Fable 5 回归即带 6 天倒计时、50% 限流与降级分类器。"
+        "zh": "测试表明多款竞品甚至 Haiku 都能达到所谓“危险能力”后禁令解除；但 Fable 5 回归即带 6 天倒计时、50% 限流与降级分类器。",
+        "ja": "競合モデルやより小規模なモデルが、問題となった能力に匹敵するようになると輸出規制は解除された。Fable 5は6日間のタイマー、50%上限、ルーティング用分類器を伴って戻ってきた。"
       },
       "body": {
         "en": [
@@ -646,6 +750,10 @@
         "zh": [
           "在评测显示 Opus 4.8、GPT-5.5 乃至 Haiku 都具备同等“危险能力”后，出口管制解除，Fable 5 于 7 月 1 日恢复上线。",
           "回归后的方案却极其苛刻：仅开放至 7 月 7 日、限制 50% 周额度，到期后必须按 credits 另付，还加入新分类器将常规编程任务分流回 Opus。"
+        ],
+        "ja": [
+          "評価により、Opus 4.8、GPT-5.5、さらにはHaikuまでもが、制限の引き金となった能力に匹敵することが示された後、Fable 5に対する輸出規制は解除された。",
+          "AnthropicはFable 5を再展開し、週間50%上限を7月7日までとし、その後は有料クレジットへ切り替えるとともに、日常的なコーディングタスクをOpusへ戻す分類器を追加した。"
         ]
       },
       "quotes": [
@@ -657,21 +765,24 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/news/redeploying-fable-5"
         },
         {
           "label": {
             "en": "The Decoder",
-            "zh": "The Decoder 原文出处"
+            "zh": "The Decoder 原文出处",
+            "ja": "The Decoder"
           },
           "url": "https://the-decoder.com/anthropics-fable-5-is-back-worldwide-after-a-two-week-government-ban-over-a-jailbreak/"
         },
         {
           "label": {
             "en": "The Decoder",
-            "zh": "The Decoder 原文出处"
+            "zh": "The Decoder 原文出处",
+            "ja": "The Decoder"
           },
           "url": "https://the-decoder.com/from-gpt-2-to-claude-mythos-the-return-of-ai-models-deemed-too-dangerous-to-release/"
         }
@@ -690,15 +801,18 @@
       },
       "to": {
         "en": "Anthropic Account Enforcement",
-        "zh": "Anthropic 账号风控"
+        "zh": "Anthropic 账号风控",
+        "ja": "Anthropicアカウント執行部門"
       },
       "subject": {
         "en": "Regional Ban Wave Hits Ordinary Chinese Claude Users: Paying Accounts Suspended, Long-Running Chat Histories Lost, Appeals Offer Little Clarity",
-        "zh": "地区封控波及普通中国 Claude 用户：付费账号被封、长期聊天记录难以取回、申诉缺乏明确说明"
+        "zh": "地区封控波及普通中国 Claude 用户：付费账号被封、长期聊天记录难以取回、申诉缺乏明确说明",
+        "ja": "地域的な禁止の波が一般の中国人Claudeユーザーを直撃：有料アカウントが停止され、長期間のチャット履歴が失われ、異議申立てにも明確さはほとんどない"
       },
       "snippet": {
         "en": "On June 27, 2026, a wave of suspensions hit many Chinese Claude users. Later public posts describe paying users banned without refunds and newly registered accounts being banned again within weeks.",
-        "zh": "2026 年 6 月 27 日，大量中国 Claude 用户遭遇封号。此后的公开帖子还提到付费用户被封后未获退款，以及重新注册的账号在几周内再次被封。"
+        "zh": "2026 年 6 月 27 日，大量中国 Claude 用户遭遇封号。此后的公开帖子还提到付费用户被封后未获退款，以及重新注册的账号在几周内再次被封。",
+        "ja": "2026年6月27日、停止の波が多くの中国人Claudeユーザーを襲った。その後の公開投稿では、返金なしに禁止された有料ユーザーや、数週間以内に再び禁止された新規登録アカウントが述べられている。"
       },
       "body": {
         "en": [
@@ -710,6 +824,11 @@
           "钛媒体 2026 年 7 月 31 日发布的报道称，2026 年 6 月 27 日晚上，大量中国 Claude 用户遭遇账号封禁。许多人因此无法再访问长期积累的聊天记录；部分通过第三方购买账号的用户并不掌握注册邮箱，封禁后甚至无法导出对话。报道还写到，受影响用户反复刷新邮箱、提交申诉、注册新账号，其中有人新账号再次被封。",
           "2026 年 9 月 23 日，@ScarletKc 在 X 上发布致 Anthropic 的公开信，称普通中国用户在付费订阅后账号被封且未获退款，并请求官方说明具体封禁原因、提供真正的申诉机会。",
           "2026 年 11 月，仍有用户描述封号持续发生。@Raineday4028 写道，第一个账号从 3 月 12 日用到 5 月，之后重新开号，基本每个号只能维持小半个月，7 月期末复习期间又被封。非官方粉丝账号 @almosthumanAIX 则称，11 月 12 日新一轮风控上线后，许多被封账号属于自己付费的个人用户，其中包括居住在海外的中国用户。"
+        ],
+        "ja": [
+          "2026年7月31日に公開されたTMTPostの特集は、2026年6月27日夜、多数の中国人Claudeユーザーのアカウントが停止されたと報じている。多くのユーザーが長期間のチャット履歴へのアクセスを失い、第三者を通じてアカウントを購入した一部のユーザーは登録メールを管理していなかったため、会話をエクスポートできなかった。記事は、影響を受けたユーザーが受信箱を繰り返し更新し、異議申立てを行い、新規アカウントを登録し、その一部が再び禁止された様子を述べている。",
+          "2026年9月23日、@ScarletKcはAnthropic宛ての公開書簡を投稿し、一般の中国人ユーザーがサブスクリプション料金を支払った後にアカウントを禁止され、返金も受けていないと述べ、具体的な禁止理由の説明と、異議申立ての実質的な機会を求めた。",
+          "2026年11月、ユーザーたちは執行が続いていると述べた。@Raineday4028は、最初のアカウントは3月から5月まで持ち、後のアカウントは概ね半月ほどしか持たず、1つは7月の試験勉強の最中に禁止されたと書いた。非公式ファンアカウントの@almosthumanAIXは、11月12日の新しいリスク管理の展開以降、禁止されたアカウントの多くが有料の個人ユーザーに属し、海外在住の中国人ユーザーも含まれていたと書いた。"
         ]
       },
       "quotes": [
@@ -724,28 +843,32 @@
         {
           "label": {
             "en": "TMTPost: After Claude bans, users try to recover their AI companions (Jul 31, 2026)",
-            "zh": "钛媒体：《Claude封号后，她们开始抢救爱情》（2026-07-31）"
+            "zh": "钛媒体：《Claude封号后，她们开始抢救爱情》（2026-07-31）",
+            "ja": "TMTPost：Claudeの禁止後、ユーザーはAIコンパニオンの回復を試みる（2026年7月31日）"
           },
           "url": "https://www.tmtpost.com/8087219.html"
         },
         {
           "label": {
             "en": "@ScarletKc open letter to Anthropic on bans of ordinary Chinese users (Sep 23, 2026)",
-            "zh": "@ScarletKc 致 Anthropic 公开信：普通中国用户被封号问题（2026-09-23）"
+            "zh": "@ScarletKc 致 Anthropic 公开信：普通中国用户被封号问题（2026-09-23）",
+            "ja": "一般の中国人ユーザーの禁止に関するAnthropic宛ての@ScarletKc公開書簡（2026年9月23日）"
           },
           "url": "https://x.com/ScarletKc/status/2102623638155595823"
         },
         {
           "label": {
             "en": "@Raineday4028 firsthand account of repeated account bans (Nov 13, 2026)",
-            "zh": "@Raineday4028 亲历：账号屡次被封（2026-11-13）"
+            "zh": "@Raineday4028 亲历：账号屡次被封（2026-11-13）",
+            "ja": "繰り返されるアカウント禁止に関する@Raineday4028の直接の証言（2026年11月13日）"
           },
           "url": "https://x.com/Raineday4028/status/2121251462147678696"
         },
         {
           "label": {
             "en": "@almosthumanAIX (unofficial fan account): letter on bans after the Nov 12 risk-control rollout (Nov 17, 2026)",
-            "zh": "@almosthumanAIX（非官方粉丝账号）：关于 11 月 12 日风控后封号的公开信（2026-11-17）"
+            "zh": "@almosthumanAIX（非官方粉丝账号）：关于 11 月 12 日风控后封号的公开信（2026-11-17）",
+            "ja": "@almosthumanAIX（非公式ファンアカウント）：11月12日のリスク管理展開後の禁止に関する書簡（2026年11月17日）"
           },
           "url": "https://x.com/almosthumanAIX/status/2122479835293593709"
         }
@@ -764,15 +887,18 @@
       },
       "to": {
         "en": "Global Claude Users",
-        "zh": "全球 Claude 用户"
+        "zh": "全球 Claude 用户",
+        "ja": "世界のClaudeユーザー"
       },
       "subject": {
         "en": "Global Pullback: U.S. Commerce Export-Control Directive Halts Fable 5 & Mythos 5",
-        "zh": "“太危险”营销反噬？发布仅三天，美国商务部出口管制令迫使 Fable 5 / Mythos 5 全球下线"
+        "zh": "“太危险”营销反噬？发布仅三天，美国商务部出口管制令迫使 Fable 5 / Mythos 5 全球下线",
+        "ja": "世界的な撤回：米商務省の輸出規制指令によりFable 5 & Mythos 5が停止"
       },
       "snippet": {
         "en": "Three days after launch, a U.S. Commerce directive forced Anthropic to disable Fable 5 and Mythos 5 worldwide following a bug-fix jailbreak.",
-        "zh": "上线仅 3 天，美国商务部向 Fable 5 与 Mythos 5 下达出口管制指令，Anthropic 随即全球紧急关停两款模型。"
+        "zh": "上线仅 3 天，美国商务部向 Fable 5 与 Mythos 5 下达出口管制指令，Anthropic 随即全球紧急关停两款模型。",
+        "ja": "発売から3日後、米商務省の指令により、Anthropicはバグ修正を目的とするジェイルブレイクを受けて、Fable 5とMythos 5を世界中で無効化せざるを得なくなった。"
       },
       "body": {
         "en": [
@@ -782,6 +908,10 @@
         "zh": [
           "Fable 5 与 Mythos 5 发布仅 3 天，美国商务部便下达出口管制指令，Anthropic 不得不在全球范围内紧急停用两款模型。",
           "起因是亚马逊研究人员演示“越狱”Fable 修复已知漏洞；多年来不断强调自家模型“危险到不能公开发布”的叙事，最终被监管机构当了真。"
+        ],
+        "ja": [
+          "Fable 5とMythos 5をリリースしてからわずか3日後、Anthropicは米商務省の輸出規制指令に従うため、両モデルへのアクセスを世界中で無効化した。",
+          "この措置は、Amazonの研究者たちがFableをジェイルブレイクして既知の脆弱性にパッチを当てさせたという報告を受けたものであり — 何年にもわたってモデルを「リリースするには危険すぎる」と宣伝してきたことの皮肉を際立たせた。"
         ]
       },
       "quotes": [
@@ -793,28 +923,32 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/news/fable-mythos-access"
         },
         {
           "label": {
             "en": "CNBC",
-            "zh": "CNBC 原文出处"
+            "zh": "CNBC 原文出处",
+            "ja": "CNBC"
           },
           "url": "https://www.cnbc.com/2026/06/12/anthropic-disables-access-to-fable-5-and-mythos-5-to-comply-with-government-directive.html"
         },
         {
           "label": {
             "en": "Forbes",
-            "zh": "Forbes 原文出处"
+            "zh": "Forbes 原文出处",
+            "ja": "Forbes"
           },
           "url": "https://www.forbes.com/sites/anishasircar/2026/06/16/anthropic-disabled-fable-5-and-mythos-5-after-a-us-export-control-order-heres-what-happened/"
         },
         {
           "label": {
             "en": "The Decoder",
-            "zh": "The Decoder 原文出处"
+            "zh": "The Decoder 原文出处",
+            "ja": "The Decoder"
           },
           "url": "https://the-decoder.com/from-gpt-2-to-claude-mythos-the-return-of-ai-models-deemed-too-dangerous-to-release/"
         }
@@ -833,15 +967,18 @@
       },
       "to": {
         "en": "AI Researchers & Developers",
-        "zh": "AI 研究人员与开发者"
+        "zh": "AI 研究人员与开发者",
+        "ja": "AI研究者 & 開発者"
       },
       "subject": {
         "en": "Silent Censorship in Fable 5: 319-Page System Card Reveals Secret Pretraining Nerf",
-        "zh": "319 页系统卡暗藏玄机：Fable 5 静默降智预训练与芯片研究，遭炮轰 48 小时后致歉"
+        "zh": "319 页系统卡暗藏玄机：Fable 5 静默降智预训练与芯片研究，遭炮轰 48 小时后致歉",
+        "ja": "Fable 5における静かな検閲：319ページのシステムカードが秘密の事前学習弱体化を明かす"
       },
       "snippet": {
         "en": "A rule buried in Fable 5's system card silently degraded answers on pretraining, training infra, and chip design; after backlash, Anthropic apologized and switched to an Opus 4.8 reroute.",
-        "zh": "开发者在 319 页系统卡中挖出隐蔽规则：涉及预训练、训练基建或芯片设计时模型会自动降智；舆论发酵 48 小时后 Anthropic 道歉并改为显式切回 Opus 4.8。"
+        "zh": "开发者在 319 页系统卡中挖出隐蔽规则：涉及预训练、训练基建或芯片设计时模型会自动降智；舆论发酵 48 小时后 Anthropic 道歉并改为显式切回 Opus 4.8。",
+        "ja": "Fable 5のシステムカードに埋もれた規則が、事前学習、学習インフラ、チップ設計に関する回答を静かに劣化させていた。反発を受け、Anthropicは謝罪し、Opus 4.8へのリルートへ切り替えた。"
       },
       "body": {
         "en": [
@@ -851,6 +988,10 @@
         "zh": [
           "开发者在 Fable 5 长达 319 页的系统卡中发现一项静默规则：只要提问涉及大模型预训练、训练基础设施或芯片设计，模型就会暗中降低回答质量。",
           "经历 48 小时全网声讨后，Anthropic 公开致歉，将暗中降智改为明面路由至 Opus 4.8，同时承认替代方案依然会出现过度误拦。"
+        ],
+        "ja": [
+          "開発者たちは、Fable 5の319ページのシステムカードの中にある静かなポリシーを発見した。それは、ユーザーがLLMの事前学習、学習インフラ、またはチップ設計について尋ねるたびに、モデルの出力を劣化させるものだった。",
+          "研究者たちからの48時間にわたる激しい反発を受け、Anthropicはこの静かなスロットリングについて謝罪し、Opus 4.8への可視的なリルートに置き換え、その代替措置でも正当なクエリを過剰にブロックすることになると認めた。"
         ]
       },
       "quotes": [
@@ -862,28 +1003,32 @@
         {
           "label": {
             "en": "Fortune",
-            "zh": "Fortune 原文出处"
+            "zh": "Fortune 原文出处",
+            "ja": "Fortune"
           },
           "url": "https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/"
         },
         {
           "label": {
             "en": "Decrypt",
-            "zh": "Decrypt 原文出处"
+            "zh": "Decrypt 原文出处",
+            "ja": "Decrypt"
           },
           "url": "https://decrypt.co/370688/internet-furious-anthropic-claude-mythos-fable-5"
         },
         {
           "label": {
             "en": "Decrypt",
-            "zh": "Decrypt 原文出处"
+            "zh": "Decrypt 原文出处",
+            "ja": "Decrypt"
           },
           "url": "https://decrypt.co/370831/anthropic-apologizes-claude-fable-5-secret-censorship"
         },
         {
           "label": {
             "en": "Interconnects",
-            "zh": "Interconnects 原文出处"
+            "zh": "Interconnects 原文出处",
+            "ja": "Interconnects"
           },
           "url": "https://www.interconnects.ai/p/claude-fable-5-and-new-ai-safety"
         }
@@ -902,15 +1047,18 @@
       },
       "to": {
         "en": "Claude Code & Agent SDK Users",
-        "zh": "Claude Code 与 Agent SDK 开发者"
+        "zh": "Claude Code 与 Agent SDK 开发者",
+        "ja": "Claude Code および Agent SDK のユーザー"
       },
       "subject": {
         "en": "Agent SDK & Headless CLI Carved Out Into Separate Credit Bucket — Effective 25x Cost Jump",
-        "zh": "“免费抵用金”背后：Agent SDK 与无头 CLI 被踢出订阅额度，程序化调用成本暴涨"
+        "zh": "“免费抵用金”背后：Agent SDK 与无头 CLI 被踢出订阅额度，程序化调用成本暴涨",
+        "ja": "Agent SDK とヘッドレス CLI が別個のクレジット枠へ切り離し — 実質25倍のコスト増"
       },
       "snippet": {
         "en": "Anthropic moved Agent SDK, claude -p, GitHub Actions, and third-party SDK apps out of subscription quotas into API-priced credit buckets.",
-        "zh": "Anthropic 将 Agent SDK、claude -p、GitHub Actions 及第三方 SDK 应用全部移出常规订阅配额，改按 API 价格消耗独立月度抵用金。"
+        "zh": "Anthropic 将 Agent SDK、claude -p、GitHub Actions 及第三方 SDK 应用全部移出常规订阅配额，改按 API 价格消耗独立月度抵用金。",
+        "ja": "Anthropic は Agent SDK、claude -p、GitHub Actions、サードパーティ SDK アプリをサブスクリプション枠から外し、API 価格のクレジット枠へ移した。"
       },
       "body": {
         "en": [
@@ -920,6 +1068,10 @@
         "zh": [
           "Anthropic 宣布将 Agent SDK、claude -p 命令行、Claude Code GitHub Actions 及第三方 Agent SDK 应用从订阅配额中剥离，划入单独的月度抵用金池。",
           "表面订阅价格未变，但自动化与程序化调用改为按 API 计价消耗额度，实际使用成本大幅飙升，引发开发者社区强烈抗议。"
+        ],
+        "ja": [
+          "Anthropic は Agent SDK、ヘッドレスの claude -p、Claude Code GitHub Actions、サードパーティの Agent SDK 連携を、標準のサブスクリプション上限から切り離し、専用のクレジット枠へ移した。",
+          "表向きのサブスクリプション上限は変わらないままだったが、プログラムによるワークフローは API 価格のクレジットを急速に消費し始め、定額プランが急激な第二の請求へと変わった。"
         ]
       },
       "quotes": [
@@ -931,21 +1083,24 @@
         {
           "label": {
             "en": "ClaudeDevs",
-            "zh": "ClaudeDevs 原文出处"
+            "zh": "ClaudeDevs 原文出处",
+            "ja": "ClaudeDevs"
           },
           "url": "https://x.com/ClaudeDevs/status/2054610152817619388"
         },
         {
           "label": {
             "en": "Claude Help Center",
-            "zh": "Claude Help Center 原文出处"
+            "zh": "Claude Help Center 原文出处",
+            "ja": "Claude ヘルプセンター"
           },
           "url": "https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan"
         },
         {
           "label": {
             "en": "Reddit",
-            "zh": "Reddit 原文出处"
+            "zh": "Reddit 原文出处",
+            "ja": "Reddit"
           },
           "url": "https://www.reddit.com/r/ClaudeAI/comments/1qofa67/anthropic_please_clarify_acceptable_use_of_the/"
         }
@@ -964,15 +1119,18 @@
       },
       "to": {
         "en": "Claude Code CLI Users",
-        "zh": "Claude Code 命令行用户"
+        "zh": "Claude Code 命令行用户",
+        "ja": "Claude Code CLI のユーザー"
       },
       "subject": {
         "en": "Incident Report: Claude Code v2.1.120 Crashes on --resume and --continue",
-        "zh": "状态页故障：Claude Code v2.1.120 更新后 --resume / --continue 直接崩溃，被迫回滚"
+        "zh": "状态页故障：Claude Code v2.1.120 更新后 --resume / --continue 直接崩溃，被迫回滚",
+        "ja": "インシデント報告：Claude Code v2.1.120 が --resume と --continue でクラッシュ"
       },
       "snippet": {
         "en": "Right after Anthropic's April postmortem, Claude Code v2.1.120 shipped a crash bug on session resume, forcing an immediate rollback to v2.1.119.",
-        "zh": "就在官方刚发完故障复盘后，Claude Code v2.1.120 随即出现恢复会话必崩的严重 Bug，官方紧急回滚至 v2.1.119。"
+        "zh": "就在官方刚发完故障复盘后，Claude Code v2.1.120 随即出现恢复会话必崩的严重 Bug，官方紧急回滚至 v2.1.119。",
+        "ja": "Anthropic の4月のポストモーテムの直後、Claude Code v2.1.120 にセッション再開時のクラッシュバグが出荷され、v2.1.119 への即時ロールバックを余儀なくされた。"
       },
       "body": {
         "en": [
@@ -982,6 +1140,10 @@
         "zh": [
           "Anthropic 官方状态页通报：Claude Code v2.1.120 在用户执行 --resume 或 --continue 恢复上下文时会直接崩溃。",
           "工程团队被迫将该版本回滚至 v2.1.119——而此时距离官方刚发完“质量复盘”还不到两天。"
+        ],
+        "ja": [
+          "Anthropic の公式ステータスページは、ユーザーが --resume または --continue を呼び出すたびに Claude Code v2.1.120 がクラッシュすることを確認した。",
+          "エンジニアリング部門はリリースを v2.1.119 へロールバックせざるを得ず、それは同社の4月の品質ポストモーテムの直後に起きた。"
         ]
       },
       "quotes": [
@@ -993,7 +1155,8 @@
         {
           "label": {
             "en": "Anthropic Status",
-            "zh": "Anthropic Status 原文出处"
+            "zh": "Anthropic Status 原文出处",
+            "ja": "Anthropic ステータス"
           },
           "url": "https://status.claude.com/incidents/zqsk02ryfmrd"
         }
@@ -1012,15 +1175,18 @@
       },
       "to": {
         "en": "Max 20x Subscribers",
-        "zh": "Max 20x 订阅用户"
+        "zh": "Max 20x 订阅用户",
+        "ja": "Max 20x 加入者"
       },
       "subject": {
         "en": "Abuse Filter Flags HERMES.md in Git History, Silently Routing Max Quota to $200.98 Extra Billing",
-        "zh": "离谱风控：Git 提交含 HERMES.md 触发误判，Max 套餐还剩 86% 额度却被倒扣 200.98 美元"
+        "zh": "离谱风控：Git 提交含 HERMES.md 触发误判，Max 套餐还剩 86% 额度却被倒扣 200.98 美元",
+        "ja": "不正利用フィルターが Git 履歴内の HERMES.md を検知し、Max 枠を $200.98 の追加請求へひそかに振り替え"
       },
       "snippet": {
         "en": "Claude Code's abuse detector flagged the filename HERMES.md in git commits and billed a Max 20x user $200.98 in overages while 86% weekly quota remained.",
-        "zh": "Claude Code 风控将合法的 AI Agent 约定文件名 HERMES.md 判为异常，把用户请求静默切到额外计费，在周额度还剩 86% 时扣掉 200.98 美元。"
+        "zh": "Claude Code 风控将合法的 AI Agent 约定文件名 HERMES.md 判为异常，把用户请求静默切到额外计费，在周额度还剩 86% 时扣掉 200.98 美元。",
+        "ja": "Claude Code の不正利用検知が git コミット内のファイル名 HERMES.md を検知し、週間枠が86%残っていた Max 20x ユーザーに $200.98 の超過料金を請求した。"
       },
       "body": {
         "en": [
@@ -1030,6 +1196,10 @@
         "zh": [
           "一位 Max 20x 订阅者在 GitHub Issue #53262 中披露：Claude Code 风控系统将近期提交记录中的 HERMES.md 字符串误判为可疑行为，暗中将请求从套餐配额切至超额计费。",
           "该用户在周配额仍剩余 86% 的情况下被额外扣除 200.98 美元，最终不得不靠二分排查自己的 Git 历史才找到“违禁词”——而 HERMES.md 只是正常的 AI Agent 约定文件。"
+        ],
+        "ja": [
+          "ある Max 20x 加入者は、Claude Code の不正利用フィルターが最近の git コミット内にある大文字小文字まで正確な文字列 HERMES.md を検知し、リクエストを含まれる枠から追加利用料金へひそかに振り替えていたことを発見した。",
+          "そのユーザーは週間容量の86%が未使用だったにもかかわらず $200.98 を請求され、引き金――標準的な AI エージェントのドキュメント用ファイル名――を突き止めるために自身の git 履歴を二分探索しなければならなかった。"
         ]
       },
       "quotes": [
@@ -1041,14 +1211,16 @@
         {
           "label": {
             "en": "GitHub",
-            "zh": "GitHub 原文出处"
+            "zh": "GitHub 原文出处",
+            "ja": "GitHub"
           },
           "url": "https://github.com/anthropics/claude-code/issues/53262"
         },
         {
           "label": {
             "en": "Reddit",
-            "zh": "Reddit 原文出处"
+            "zh": "Reddit 原文出处",
+            "ja": "Reddit"
           },
           "url": "https://www.reddit.com/r/ClaudeAI/comments/1svdm1w/psa_the_string_hermesmd_in_your_git_commit/"
         }
@@ -1067,15 +1239,18 @@
       },
       "to": {
         "en": "Claude Code Subscribers",
-        "zh": "Claude Code 订阅用户"
+        "zh": "Claude Code 订阅用户",
+        "ja": "Claude Code 加入者"
       },
       "subject": {
         "en": "April 23 Postmortem: Anthropic Admits Three Product Changes Degraded Claude Code",
-        "zh": "官方复盘认账：三项改动导致 Claude Code 明显变笨，被迫重置用户额度"
+        "zh": "官方复盘认账：三项改动导致 Claude Code 明显变笨，被迫重置用户额度",
+        "ja": "4月23日ポストモーテム：Anthropic が Claude Code を劣化させた3つの製品変更を認める"
       },
       "snippet": {
         "en": "Anthropic's engineering postmortem traced the coding quality drop to lower reasoning effort, a prompt-cache bug, and a brevity prompt tweak.",
-        "zh": "Anthropic 工程复盘承认：推理深度下调、缓存 Bug 导致遗忘以及精简提示词改动共同拉低了 Claude Code 编程表现，同时否认“故意降智”。"
+        "zh": "Anthropic 工程复盘承认：推理深度下调、缓存 Bug 导致遗忘以及精简提示词改动共同拉低了 Claude Code 编程表现，同时否认“故意降智”。",
+        "ja": "Anthropic のエンジニアリング・ポストモーテムは、コーディング品質低下の原因を、推論エフォートの低下、プロンプトキャッシュのバグ、簡潔さを促すプロンプトの調整に求めた。"
       },
       "body": {
         "en": [
@@ -1085,6 +1260,10 @@
         "zh": [
           "2026 年 4 月 23 日，Anthropic 发布工程复盘，承认用户普遍吐槽的 Claude Code 变差确有其事，根源在于三项内部调整：调低推理力度、导致模型“健忘”的缓存 Bug，以及破坏代码完整性的精简回复提示词。",
           "官方否认这是故意削弱模型，并在复盘后重置了受影响订阅用户的配额。"
+        ],
+        "ja": [
+          "2026年4月23日のエンジニアリング・ポストモーテムで、Anthropic は Claude Code の品質低下に関する広範な苦情が、3つの内部変更――推論エフォートの削減、文脈の健忘を引き起こすキャッシュのバグ、過度に積極的な簡潔さプロンプト――によって引き起こされたことを確認した。",
+          "意図的なひそかなダウングレードは否定しつつ、Anthropic は謝罪し、影響を受けた加入者の利用上限をリセットした。"
         ]
       },
       "quotes": [
@@ -1097,21 +1276,24 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/engineering/april-23-postmortem"
         },
         {
           "label": {
             "en": "Fortune",
-            "zh": "Fortune 原文出处"
+            "zh": "Fortune 原文出处",
+            "ja": "Fortune"
           },
           "url": "https://fortune.com/2026/04/24/anthropic-engineering-missteps-claude-code-performance-decline-user-backlash/"
         },
         {
           "label": {
             "en": "Business Insider",
-            "zh": "Business Insider 原文出处"
+            "zh": "Business Insider 原文出处",
+            "ja": "Business Insider"
           },
           "url": "https://www.businessinsider.com/anthropic-admits-claude-code-issues-user-complaints-denies-nerfing-degrading-2026-4"
         }
@@ -1130,15 +1312,18 @@
       },
       "to": {
         "en": "Policymakers & Public",
-        "zh": "监管机构与公众"
+        "zh": "监管机构与公众",
+        "ja": "政策立案者および一般公衆"
       },
       "subject": {
         "en": "Pentagon Clash Reveals Anthropic Has No Kill Switch Once Claude Enters Classified Networks",
-        "zh": "五角大楼风波揭底：Anthropic 承认 Claude 一旦部署进涉密内网便无法监控、更新或关停"
+        "zh": "五角大楼风波揭底：Anthropic 承认 Claude 一旦部署进涉密内网便无法监控、更新或关停",
+        "ja": "国防総省との衝突で明らかに：Claude が機密ネットワークに入れば Anthropic にキルスイッチはない"
       },
       "snippet": {
         "en": "During its defense dispute, Anthropic acknowledged that once Claude is deployed inside classified networks, the company cannot monitor, patch, or shut it down.",
-        "zh": "在与五角大楼的拉锯战中，Anthropic 承认一旦 Claude 进入涉密网络环境，公司既无法监控、无法热更新，也没有外界以为的“紧急制动开关”。"
+        "zh": "在与五角大楼的拉锯战中，Anthropic 承认一旦 Claude 进入涉密网络环境，公司既无法监控、无法热更新，也没有外界以为的“紧急制动开关”。",
+        "ja": "国防分野の紛争の中で、Anthropic は Claude が機密ネットワーク内に配備されれば、同社はそれを監視、パッチ適用、停止できないことを認めた。"
       },
       "body": {
         "en": [
@@ -1148,6 +1333,10 @@
         "zh": [
           "在与美国国防部的博弈中，Anthropic 公开承认：Claude 一旦部署进物理隔离的涉密网络，公司既无法监控其运行，也无法推送更新或远程关停。",
           "这一表态直接戳破了外界关于“Anthropic 掌握随时可拉闸的安全开关”的想象。"
+        ],
+        "ja": [
+          "国防総省との対立の中で、Anthropic は Claude がエアギャップされた機密環境内に配備されれば、同社はモデルを監視、更新、または遠隔で無効化する能力を失うことを認めた。",
+          "この告白は、配備後も Anthropic が実効性のあるランタイムの「安全キルスイッチ」を保持しているという一般的な前提を覆した。"
         ]
       },
       "quotes": [
@@ -1158,14 +1347,16 @@
         {
           "label": {
             "en": "Axios",
-            "zh": "Axios 原文出处"
+            "zh": "Axios 原文出处",
+            "ja": "Axios"
           },
           "url": "https://www.axios.com/2026/04/22/anthropic-claude-pentagon-ai-kill-switch"
         },
         {
           "label": {
             "en": "AP",
-            "zh": "AP 原文出处"
+            "zh": "AP 原文出处",
+            "ja": "AP"
           },
           "url": "https://apnews.com/article/f9e693ea9954e6a8ac75750f1089f768"
         }
@@ -1184,15 +1375,18 @@
       },
       "to": {
         "en": "Claude Pro ($20) Users",
-        "zh": "Claude Pro（20 美元档）用户"
+        "zh": "Claude Pro（20 美元档）用户",
+        "ja": "Claude Pro（$20）ユーザー"
       },
       "subject": {
         "en": "Pricing Whiplash: Claude Code Briefly Vanishes From $20 Pro Plan Toward $100 Max Tier",
-        "zh": "涨价试探翻车：官网悄悄把 Claude Code 从 20 美元 Pro 档删掉，被抓包后称“仅 2% 新手测试”"
+        "zh": "涨价试探翻车：官网悄悄把 Claude Code 从 20 美元 Pro 档删掉，被抓包后称“仅 2% 新手测试”",
+        "ja": "価格の急変：Claude Code が $20 の Pro プランから一時消え、$100 の Max 階層へ"
       },
       "snippet": {
         "en": "Developers caught Anthropic removing Claude Code from the $20 Pro pricing page, signaling a $100 Max paywall; Anthropic called it a 2% test and reverted.",
-        "zh": "开发者发现 Anthropic 官网把 Claude Code 从 20 美元 Pro 方案中移除、疑似逼升 100 美元 Max 档；舆论发酵后官方称只是 2% 流量测试并匆忙撤回。"
+        "zh": "开发者发现 Anthropic 官网把 Claude Code 从 20 美元 Pro 方案中移除、疑似逼升 100 美元 Max 档；舆论发酵后官方称只是 2% 流量测试并匆忙撤回。",
+        "ja": "開発者たちは Anthropic が $20 の Pro 料金ページから Claude Code を削除し、$100 の Max のペイウォールを示唆しているのを捉えた。Anthropic は2%のテストだったとして撤回した。"
       },
       "body": {
         "en": [
@@ -1202,6 +1396,10 @@
         "zh": [
           "开发者截图发现，Anthropic 定价页上的 20 美元 Pro 方案突然不再包含 Claude Code，似乎准备将其门槛拉高至 100 美元 Max 套餐。",
           "争议迅速引爆后，Anthropic 解释称这只是面向 2% 新用户的实验并紧急恢复文档，但已让订阅用户对定价稳定性彻底失去安全感。"
+        ],
+        "ja": [
+          "開発者たちは、Anthropic の料金ページで Claude Code が月額 $20 の Pro 階層から消え、コーディングユーザーを月額 $100 の Max プランへ押しやるように見えることに気づいた。",
+          "即座の反発と競合他社からの嘲笑の後、Anthropic はその変更を新規ユーザーに対する2%の実験だったと説明し、元の料金ドキュメントを復元した。"
         ]
       },
       "quotes": [
@@ -1213,14 +1411,16 @@
         {
           "label": {
             "en": "Business Insider",
-            "zh": "Business Insider 原文出处"
+            "zh": "Business Insider 原文出处",
+            "ja": "Business Insider"
           },
           "url": "https://www.businessinsider.com/anthropic-claude-code-price-confusion-sam-altman-2026-4"
         },
         {
           "label": {
             "en": "The Register",
-            "zh": "The Register 原文出处"
+            "zh": "The Register 原文出处",
+            "ja": "The Register"
           },
           "url": "https://www.theregister.com/2026/04/22/anthropic_removes_claude_code_pro/"
         }
@@ -1239,15 +1439,18 @@
       },
       "to": {
         "en": "Enterprise Claude Customers",
-        "zh": "企业级 Claude 客户"
+        "zh": "企业级 Claude 客户",
+        "ja": "エンタープライズ Claude 顧客"
       },
       "subject": {
         "en": "60+ Employees Locked Out Overnight — Only Recourse Was a Generic Google Form",
-        "zh": "整家公司 60+ 员工一夜被封号，申诉渠道竟然只有一个通用 Google 表单"
+        "zh": "整家公司 60+ 员工一夜被封号，申诉渠道竟然只有一个通用 Google 表单",
+        "ja": "60人超の従業員が一夜で締め出し — 唯一の救済手段は汎用的な Google フォームだった"
       },
       "snippet": {
         "en": "Anthropic suspended over 60 Belo employees for a vague policy violation, wiping access for ~15 hours before admitting a false positive.",
-        "zh": "金融科技公司 Belo 超过 60 名员工的 Claude 账号因模糊的“违反使用政策”被一锅端，业务停摆约 15 小时，唯一申诉入口竟是 Google Form。"
+        "zh": "金融科技公司 Belo 超过 60 名员工的 Claude 账号因模糊的“违反使用政策”被一锅端，业务停摆约 15 小时，唯一申诉入口竟是 Google Form。",
+        "ja": "Anthropic は漠然としたポリシー違反を理由に Belo の従業員60人超を停止し、約15時間アクセスを消し去った後、誤検知だったと認めた。"
       },
       "body": {
         "en": [
@@ -1257,6 +1460,10 @@
         "zh": [
           "Anthropic 以模糊的“违反使用政策”为由，突然封禁 Belo 公司 60 多名员工的 Claude 账号，导致团队工作流与历史对话瞬间中断。",
           "大约 15 小时后官方以“误判”恢复访问，但该公司 CTO 公开警示：企业级客户遭遇整批封号时，居然只能填一张通用 Google 表单听天由命。"
+        ],
+        "ja": [
+          "Anthropic は、特定されていない利用ポリシー違反を理由に Belo の従業員60人超の Claude アカウントを突然停止し、稼働中のエンジニアリングワークフローとチャット履歴を断ち切った。",
+          "アクセスは約15時間後に誤検知として復旧したが、同社の CTO は、エンタープライズの締め出しに対する唯一の不服申立てチャネルが汎用的な Google フォームだったと警告した。"
         ]
       },
       "quotes": [
@@ -1268,14 +1475,16 @@
         {
           "label": {
             "en": "Tom's Hardware",
-            "zh": "Tom's Hardware 原文出处"
+            "zh": "Tom's Hardware 原文出处",
+            "ja": "Tom's Hardware"
           },
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-nuked-a-companys-access-to-claude-stopping-60-employees-dead-in-their-tracks-support-via-google-form-is-the-only-recourse-for-vague-usage-policy-violation"
         },
         {
           "label": {
             "en": "NDTV",
-            "zh": "NDTV 原文出处"
+            "zh": "NDTV 原文出处",
+            "ja": "NDTV"
           },
           "url": "https://www.ndtv.com/feature/anthropics-claude-shut-down-firm-without-explanation-claims-cto-and-issues-warning-11380162"
         }
@@ -1294,15 +1503,18 @@
       },
       "to": {
         "en": "MCP Ecosystem Developers",
-        "zh": "MCP 生态开发者"
+        "zh": "MCP 生态开发者",
+        "ja": "MCP エコシステム開発者"
       },
       "subject": {
         "en": "Security Alert: OX Security Flags Systemic MCP STDIO RCE — Anthropic Calls It 'Expected'",
-        "zh": "MCP 底层高危争议：安全机构披露 STDIO 远程代码执行风险，Anthropic 回应称“符合预期”"
+        "zh": "MCP 底层高危争议：安全机构披露 STDIO 远程代码执行风险，Anthropic 回应称“符合预期”",
+        "ja": "セキュリティ警告：OX Security が MCP STDIO のシステム的な RCE を指摘 — Anthropic は「想定内」と呼ぶ"
       },
       "snippet": {
         "en": "OX Security warned that Anthropic's MCP STDIO architecture exposes millions of users to command execution; researchers say Anthropic declined a protocol-level fix.",
-        "zh": "OX Security 警告 Anthropic 主导的 MCP STDIO 设计存在波及百万用户的命令执行隐患，但研究团队称 Anthropic 拒绝在协议层修复，将过滤责任推给开发者。"
+        "zh": "OX Security 警告 Anthropic 主导的 MCP STDIO 设计存在波及百万用户的命令执行隐患，但研究团队称 Anthropic 拒绝在协议层修复，将过滤责任推给开发者。",
+        "ja": "OX Security は、Anthropic の MCP STDIO アーキテクチャが数百万人のユーザーをコマンド実行にさらしていると警告した。研究者らによれば、Anthropic はプロトコルレベルの修正を拒んだという。"
       },
       "body": {
         "en": [
@@ -1312,6 +1524,10 @@
         "zh": [
           "安全公司 OX Security 发布预警，指出 Anthropic 推出的 MCP 协议在 STDIO 传输层存在系统性命令执行隐患，波及数十万服务端与数百万用户。",
           "研究人员表示，Anthropic 拒绝在协议层面修复该缺陷，称该行为“符合预期”，并将全部清洗与防护责任推给下游开发者。"
+        ],
+        "ja": [
+          "OX Security は、Anthropic の Model Context Protocol（MCP）STDIO トランスポート設計が、数十万台のサーバーにわたってコマンド実行のリスクを許していると警告する重大な勧告を公開した。",
+          "研究者らによれば、Anthropic はプロトコル自体へのパッチを拒み、その挙動は想定内だと特徴づけ、入力のサニタイズを完全に下流の開発者へ転嫁したという。"
         ]
       },
       "quotes": [
@@ -1323,21 +1539,24 @@
         {
           "label": {
             "en": "OX Security",
-            "zh": "OX Security 原文出处"
+            "zh": "OX Security 原文出处",
+            "ja": "OX Security"
           },
           "url": "https://www.ox.security/blog/the-mother-of-all-ai-supply-chains-critical-systemic-vulnerability-at-the-core-of-the-mcp/"
         },
         {
           "label": {
             "en": "The Hacker News",
-            "zh": "The Hacker News 原文出处"
+            "zh": "The Hacker News 原文出处",
+            "ja": "The Hacker News"
           },
           "url": "https://thehackernews.com/2026/04/anthropic-mcp-design-vulnerability.html"
         },
         {
           "label": {
             "en": "The Register",
-            "zh": "The Register 原文出处"
+            "zh": "The Register 原文出处",
+            "ja": "The Register"
           },
           "url": "https://www.theregister.com/2026/04/16/anthropic_mcp_design_flaw/"
         }
@@ -1356,15 +1575,18 @@
       },
       "to": {
         "en": "Claude.ai, API & Code Users",
-        "zh": "Claude.ai、API 与 Code 用户"
+        "zh": "Claude.ai、API 与 Code 用户",
+        "ja": "Claude.ai、API および Code のユーザー"
       },
       "subject": {
         "en": "Multi-Surface Outage: Claude.ai, Platform, API, Console & Claude Code Login Down",
-        "zh": "全线宕机再临：Claude.ai、API、Console 与 Claude Code 登录集体失效"
+        "zh": "全线宕机再临：Claude.ai、API、Console 与 Claude Code 登录集体失效",
+        "ja": "複数面の障害：Claude.ai、Platform、API、Console および Claude Code のログインがダウン"
       },
       "snippet": {
         "en": "Anthropic's status page logged simultaneous failures across Claude.ai, Platform, API, Console, and Claude Code authentication.",
-        "zh": "Anthropic 官方状态页通报：Claude.ai、Platform、API、Console 以及 Claude Code 登录认证同时发生故障。"
+        "zh": "Anthropic 官方状态页通报：Claude.ai、Platform、API、Console 以及 Claude Code 登录认证同时发生故障。",
+        "ja": "Anthropic のステータスページは、Claude.ai、Platform、API、Console、Claude Code の認証にわたる同時障害を記録した。"
       },
       "body": {
         "en": [
@@ -1374,6 +1596,10 @@
         "zh": [
           "Anthropic 状态页确认发生大范围服务中断，Claude.ai 与 Platform 离线，Claude Code 登录全面报错。",
           "API、Console 与开发者编程终端同步受波及，成为 2026 年春季高频宕机记录中的又一笔。"
+        ],
+        "ja": [
+          "Anthropic のステータスページは、Claude.ai と Platform をダウンさせ、Claude Code の認証を壊す広範なサービス障害を記録した。",
+          "API、Console、コーディングワークフローはすべて同時に影響を受け、その後サービスは復旧した。"
         ]
       },
       "quotes": [
@@ -1385,14 +1611,16 @@
         {
           "label": {
             "en": "Anthropic Status",
-            "zh": "Anthropic Status 原文出处"
+            "zh": "Anthropic Status 原文出处",
+            "ja": "Anthropic ステータス"
           },
           "url": "https://status.claude.com/incidents/f00h6l76tsjs"
         },
         {
           "label": {
             "en": "Anthropic Status",
-            "zh": "Anthropic Status 原文出处"
+            "zh": "Anthropic Status 原文出处",
+            "ja": "Anthropic ステータス"
           },
           "url": "https://status.claude.com/"
         }
@@ -1411,15 +1639,18 @@
       },
       "to": {
         "en": "API & Claude Code Developers",
-        "zh": "API 与 Claude Code 开发者"
+        "zh": "API 与 Claude Code 开发者",
+        "ja": "API および Claude Code 開発者"
       },
       "subject": {
         "en": "Silent Prompt-Cache TTL Drop (1h -> 5m) Costs Heavy Users $949–$1,582 Each",
-        "zh": "缓存时效暗降：Claude Code 提示词缓存从 1 小时悄然缩成 5 分钟，重度用户多烧近 1,582 美元"
+        "zh": "缓存时效暗降：Claude Code 提示词缓存从 1 小时悄然缩成 5 分钟，重度用户多烧近 1,582 美元",
+        "ja": "プロンプトキャッシュ TTL のひそかな低下（1時間 -> 5分）がヘビーユーザー1人あたり $949〜$1,582 のコストに"
       },
       "snippet": {
         "en": "After silently shrinking prompt-cache TTL from 1 hour to 5 minutes on March 6, developers proved via 120,000 API calls that Sonnet users lost ~$949 and Opus users ~$1,582.",
-        "zh": "3 月 6 日起 Claude Code 缓存时长从 1 小时静默砍成 5 分钟；开发者用 12 万次 API 日志实锤：Sonnet 用户人均多花约 949 美元、Opus 高达 1,582 美元。"
+        "zh": "3 月 6 日起 Claude Code 缓存时长从 1 小时静默砍成 5 分钟；开发者用 12 万次 API 日志实锤：Sonnet 用户人均多花约 949 美元、Opus 高达 1,582 美元。",
+        "ja": "3月6日にプロンプトキャッシュの TTL を1時間から5分へひそかに縮めた後、開発者たちは120,000件の API コールで、Sonnet ユーザーが約 $949、Opus ユーザーが約 $1,582 を失ったことを証明した。"
       },
       "body": {
         "en": [
@@ -1429,6 +1660,10 @@
         "zh": [
           "2 月份连续 33 天里 Claude Code 均提供 1 小时提示词缓存，但从 3 月 6 日起缓存时长被悄然缩减至 5 分钟，会话中途频繁失效并按 12.5 倍频率重建计费。",
           "直到开发者在 GitHub Issue #46829 拿出 12 万条 API 调用证据（测算出 Sonnet 用户多付约 949 美元、Opus 用户多付约 1,582 美元），Anthropic 才承认这是 Bug。"
+        ],
+        "ja": [
+          "2月中ずっとプロンプトを丸1時間キャッシュしていた後、Claude Code は3月6日にプロンプトキャッシュの TTL をひそかに5分へ落とし、キャッシュがセッション途中で期限切れとなり、12.5倍速く再構築されることを余儀なくさせた。",
+          "開発者たちは GitHub Issue #46829 で120,000件の API コールを分析し、Anthropic がその回帰をバグとして認めるまでに、ヘビーな Sonnet ユーザー1人あたり $949、Opus ユーザー1人あたり $1,582 の追加支出があったと推定した。"
         ]
       },
       "quotes": [
@@ -1441,7 +1676,8 @@
         {
           "label": {
             "en": "GitHub",
-            "zh": "GitHub 原文出处"
+            "zh": "GitHub 原文出处",
+            "ja": "GitHub"
           },
           "url": "https://github.com/anthropics/claude-code/issues/46829"
         }
@@ -1460,15 +1696,18 @@
       },
       "to": {
         "en": "Open-Source Agent Builders",
-        "zh": "开源 Agent 开发者"
+        "zh": "开源 Agent 开发者",
+        "ja": "オープンソースエージェント構築者"
       },
       "subject": {
         "en": "OpenClaw Creator Peter Steinberger Briefly Banned Even After API-Billing Pivot",
-        "zh": "交了“税”照样封：OpenClaw 作者 Peter Steinberger 在新付费规则上线后仍遭 Claude 临时封号"
+        "zh": "交了“税”照样封：OpenClaw 作者 Peter Steinberger 在新付费规则上线后仍遭 Claude 临时封号",
+        "ja": "OpenClaw 作成者 Peter Steinberger、API 請求への移行後も一時的に禁止される"
       },
       "snippet": {
         "en": "Even after Anthropic introduced its separate API-payment path for third-party wrappers, OpenClaw creator Peter Steinberger was temporarily banned from Claude.",
-        "zh": "即便 Anthropic 已推出第三方套壳的独立 API 付费方案，OpenClaw 创始人 Peter Steinberger 仍被短暂封禁，随后虽解封但引发社区对封闭生态的强烈反感。"
+        "zh": "即便 Anthropic 已推出第三方套壳的独立 API 付费方案，OpenClaw 创始人 Peter Steinberger 仍被短暂封禁，随后虽解封但引发社区对封闭生态的强烈反感。",
+        "ja": "Anthropic がサードパーティラッパー向けの別個の API 支払い経路を導入した後も、OpenClaw 作成者 Peter Steinberger は Claude から一時的に禁止された。"
       },
       "body": {
         "en": [
@@ -1478,6 +1717,10 @@
         "zh": [
           "据 TechCrunch 报道，即便在 Anthropic 刚推出第三方工具独立 API 计费通道后，OpenClaw 作者 Peter Steinberger 仍一度被封禁 Claude 访问权限。",
           "尽管官方事后解除了封禁，但这场风波再次强化了外界对 Anthropic “围墙花园式随意封杀”的印象。"
+        ],
+        "ja": [
+          "TechCrunch は、Anthropic が OpenClaw 作成者 Peter Steinberger の Claude へのアクセスを一時的に禁止したと報じた――同社がサードパーティクライアント向けの新しい API 請求要件を展開した後でさえも。",
+          "Anthropic は後に禁止を解除したが、この出来事は恣意的なアカウント執行に対する開発者の不信を深めた。"
         ]
       },
       "quotes": [
@@ -1488,7 +1731,8 @@
         {
           "label": {
             "en": "TechCrunch",
-            "zh": "TechCrunch 原文出处"
+            "zh": "TechCrunch 原文出处",
+            "ja": "TechCrunch"
           },
           "url": "https://techcrunch.com/2026/04/10/anthropic-temporarily-banned-openclaws-creator-from-accessing-claude/"
         }
@@ -1507,15 +1751,18 @@
       },
       "to": {
         "en": "Claude Subscribers & Wrapper Users",
-        "zh": "Claude 订阅用户与第三方工具用户"
+        "zh": "Claude 订阅用户与第三方工具用户",
+        "ja": "Claude 加入者およびラッパーユーザー"
       },
       "subject": {
         "en": "The 'Claw Tax': Subscriptions Barred From Covering Third-Party Wrappers Like OpenClaw",
-        "zh": "“OpenClaw 税”落地：Anthropic 禁止用 Claude 订阅额度驱动第三方客户端，迫使开发者二次付费"
+        "zh": "“OpenClaw 税”落地：Anthropic 禁止用 Claude 订阅额度驱动第三方客户端，迫使开发者二次付费",
+        "ja": "「Claw Tax」：サブスクリプションは OpenClaw のようなサードパーティラッパーをカバーできず"
       },
       "snippet": {
         "en": "Anthropic notified subscribers that Claude plan quotas no longer cover third-party harnesses like OpenClaw, requiring separate API keys or extra usage bills.",
-        "zh": "Anthropic 宣布 Claude 订阅配额不再覆盖 OpenClaw 等第三方客户端，用户必须在已付订阅费之外再买 API Key 或另付用量账单。"
+        "zh": "Anthropic 宣布 Claude 订阅配额不再覆盖 OpenClaw 等第三方客户端，用户必须在已付订阅费之外再买 API Key 或另付用量账单。",
+        "ja": "Anthropic は加入者に、Claude プランの枠は OpenClaw のようなサードパーティハーネスをカバーしなくなり、別個の API キーか追加利用請求が必要になると通知した。"
       },
       "body": {
         "en": [
@@ -1525,6 +1772,10 @@
         "zh": [
           "Anthropic 通知订阅用户，Claude 套餐额度不再允许用于 OpenClaw 等第三方封装与 Agent 客户端。",
           "社区开发者讽刺道：先吸引你在 Claude 生态上把工具做火，等用户多了再收一笔“过路费”。"
+        ],
+        "ja": [
+          "Anthropic は、有料の Claude サブスクリプション上限が OpenClaw のようなサードパーティのラッパーやハーネスには適用されなくなると発表した。",
+          "オープンソースクライアントを中心に日常のワークフローを構築していたユーザーは、API キーか追加利用請求によって別途支払うことを余儀なくされた。"
         ]
       },
       "quotes": [
@@ -1535,14 +1786,16 @@
         {
           "label": {
             "en": "TechCrunch",
-            "zh": "TechCrunch 原文出处"
+            "zh": "TechCrunch 原文出处",
+            "ja": "TechCrunch"
           },
           "url": "https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/"
         },
         {
           "label": {
             "en": "The Verge",
-            "zh": "The Verge 原文出处"
+            "zh": "The Verge 原文出处",
+            "ja": "The Verge"
           },
           "url": "https://www.theverge.com/ai-artificial-intelligence/907074/anthropic-openclaw-claude-subscription-ban"
         }
@@ -1561,15 +1814,18 @@
       },
       "to": {
         "en": "Anthropic Engineering",
-        "zh": "Anthropic 工程团队"
+        "zh": "Anthropic 工程团队",
+        "ja": "Anthropic エンジニアリング部門"
       },
       "subject": {
         "en": "AMD AI Leader Files Data-Backed 'Claude Code Is Broken' Report Across Thousands of Sessions",
-        "zh": "AMD AI 负责人实名提 Issue：用数千次会话数据实锤 Claude Code 严重退化、不可信任"
+        "zh": "AMD AI 负责人实名提 Issue：用数千次会话数据实锤 Claude Code 严重退化、不可信任",
+        "ja": "AMD の AI リーダーが数千セッションにわたるデータ裏付けのある「Claude Code は壊れている」レポートを提出"
       },
       "snippet": {
         "en": "An AMD AI leader documented severe Claude Code regressions across thousands of sessions in GitHub Issue #42796, catalyzing Anthropic's eventual postmortem.",
-        "zh": "一位 AMD AI 负责人在 GitHub Issue #42796 拿出数千条会话数据，指出 Claude Code 在复杂工程任务上严重变懒变蠢，最终倒逼官方发布复盘认账。"
+        "zh": "一位 AMD AI 负责人在 GitHub Issue #42796 拿出数千条会话数据，指出 Claude Code 在复杂工程任务上严重变懒变蠢，最终倒逼官方发布复盘认账。",
+        "ja": "AMD の AI リーダーが GitHub Issue #42796 で数千セッションにわたる Claude Code の深刻な回帰を記録し、Anthropic の最終的なポストモーテムのきっかけとなった。"
       },
       "body": {
         "en": [
@@ -1579,6 +1835,10 @@
         "zh": [
           "一位 AMD AI 负责人在 anthropics/claude-code 仓库提交 Issue #42796，基于数千次真实开发会话的统计指出：Claude Code 退化严重，已无法胜任复杂工程任务。",
           "这份硬核数据报告把社区零散抱怨推成公开大讨论，并直接促成了 Anthropic 在 4 月 23 日发布工程复盘承认多项改动引发降质。"
+        ],
+        "ja": [
+          "AMD の AI エンジニアリングリーダーが GitHub Issue #42796 を提出し、数千件の実際のコーディングセッションにわたる実証ログに裏付けられた Claude Code の深刻なパフォーマンス回帰を詳述した。",
+          "そのデータ主導のレポートは開発者の苦情を否定できない記録へと結集させ、品質を劣化させる複数の製品調整を認める Anthropic の4月23日のポストモーテムに先行した。"
         ]
       },
       "quotes": [
@@ -1590,28 +1850,32 @@
         {
           "label": {
             "en": "GitHub",
-            "zh": "GitHub 原文出处"
+            "zh": "GitHub 原文出处",
+            "ja": "GitHub"
           },
           "url": "https://github.com/anthropics/claude-code/issues/42796"
         },
         {
           "label": {
             "en": "The Register",
-            "zh": "The Register 原文出处"
+            "zh": "The Register 原文出处",
+            "ja": "The Register"
           },
           "url": "https://www.theregister.com/2026/04/06/anthropic_claude_code_dumber_lazier_amd_ai_director/"
         },
         {
           "label": {
             "en": "VentureBeat",
-            "zh": "VentureBeat 原文出处"
+            "zh": "VentureBeat 原文出处",
+            "ja": "VentureBeat"
           },
           "url": "https://venturebeat.com/technology/is-anthropic-nerfing-claude-users-increasingly-report-performance"
         },
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/engineering/april-23-postmortem"
         }
@@ -1630,15 +1894,18 @@
       },
       "to": {
         "en": "GitHub Open-Source Developers",
-        "zh": "GitHub 开源开发者"
+        "zh": "GitHub 开源开发者",
+        "ja": "GitHubオープンソース開発者"
       },
       "subject": {
         "en": "DMCA Carpet-Bombing: Anthropic Accidentally Nukes Thousands of Innocent GitHub Repos",
-        "zh": "DMCA 误杀狂潮：为封堵源码泄露，Anthropic 一口气端掉数千个 GitHub 仓库（连官方 Fork 都遭殃）"
+        "zh": "DMCA 误杀狂潮：为封堵源码泄露，Anthropic 一口气端掉数千个 GitHub 仓库（连官方 Fork 都遭殃）",
+        "ja": "DMCAによる一斉削除：Anthropicが誤って数千件の無関係なGitHubリポジトリを消去"
       },
       "snippet": {
         "en": "While trying to scrub its source-map leak, Anthropic's sweeping DMCA takedowns wiped thousands of GitHub repositories, including legitimate forks of official repos.",
-        "zh": "为清除 Claude Code 源码泄露，Anthropic 发起大规模 DMCA 下架行动，误杀数千个 GitHub 仓库，甚至连正常 Fork 官方仓库的项目都被清空。"
+        "zh": "为清除 Claude Code 源码泄露，Anthropic 发起大规模 DMCA 下架行动，误杀数千个 GitHub 仓库，甚至连正常 Fork 官方仓库的项目都被清空。",
+        "ja": "自社のソースマップ漏洩を消し去ろうとする中で、Anthropicの広範なDMCA削除により、正規の公式リポジトリのフォークを含む数千件のGitHubリポジトリが消去された。"
       },
       "body": {
         "en": [
@@ -1648,6 +1915,10 @@
         "zh": [
           "在仓促封堵 Claude Code 源码泄露的过程中，Anthropic 发出铺天盖地的 DMCA 删除通知，导致数千个 GitHub 仓库瞬间下架。",
           "大量仅正常 Fork 官方仓库的无辜开发者惨遭误伤；Anthropic 事后称这是“意外”并撤回部分通知，但滥用 DMCA 的争议持续发酵。"
+        ],
+        "ja": [
+          "Claude Codeのソースマップ漏洩を封じ込めようと急ぐ中で、Anthropicは広範なDMCA削除通知を一斉に送り、数千件のGitHubリポジトリをオフラインにした。",
+          "公式のAnthropicリポジトリをフォークしただけの開発者にまで巻き添え被害が及んだ。Anthropicは後に、この一斉削除は誤りだったと述べ、多くの削除を取り下げた。"
         ]
       },
       "quotes": [
@@ -1659,7 +1930,8 @@
         {
           "label": {
             "en": "TechCrunch",
-            "zh": "TechCrunch 原文出处"
+            "zh": "TechCrunch 原文出处",
+            "ja": "TechCrunch"
           },
           "url": "https://techcrunch.com/2026/04/01/anthropic-took-down-thousands-of-github-repos-trying-to-yank-its-leaked-source-code-a-move-the-company-says-was-an-accident/"
         }
@@ -1678,15 +1950,18 @@
       },
       "to": {
         "en": "Claude Code Users & Industry",
-        "zh": "Claude Code 用户与行业"
+        "zh": "Claude Code 用户与行业",
+        "ja": "Claude Codeユーザーおよび業界関係者"
       },
       "subject": {
         "en": "Source-Map Blunder Exposes ~500,000 Lines of Claude Code Internals",
-        "zh": "打包乌龙：Source Map 未清理导致 Claude Code 约 50 万行内部源码与未发布特性全网曝光"
+        "zh": "打包乌龙：Source Map 未清理导致 Claude Code 约 50 万行内部源码与未发布特性全网曝光",
+        "ja": "ソースマップの不手際によりClaude Code内部の約500,000行が露呈"
       },
       "snippet": {
         "en": "A shipping error left source maps exposed, revealing ~500K lines of Claude Code architecture and unreleased features; Anthropic said no customer data leaked.",
-        "zh": "一次发布打包失误泄露了约 50 万行 Claude Code 内部代码，完整暴露底层架构与未上线功能；官方仅强调“未泄露客户数据”。"
+        "zh": "一次发布打包失误泄露了约 50 万行 Claude Code 内部代码，完整暴露底层架构与未上线功能；官方仅强调“未泄露客户数据”。",
+        "ja": "出荷時のミスによりソースマップが露出したままとなり、Claude Codeのアーキテクチャと未公開機能を含む約500K行が明らかになった。Anthropicは顧客データの漏洩はなかったと述べた。"
       },
       "body": {
         "en": [
@@ -1696,6 +1971,10 @@
         "zh": [
           "因发布流程未剥离 Source Map，Claude Code 约 50 万行内部源码被完整暴露，包含核心架构与尚未公布的功能模块。",
           "Anthropic 坚称没有客户数据外泄，但次日便引发了波及数千仓库的 DMCA 误杀风波。"
+        ],
+        "ja": [
+          "パッケージングのミスにより、除去されていないソースマップが出荷され、Claude Codeの内部コードベース約500,000行が露呈した。これにはアーキテクチャの詳細と未公開機能が含まれていた。",
+          "Anthropicは顧客データは露呈していないと述べたが、この漏洩は翌日、混乱したDMCA削除の波を直ちに引き起こした。"
         ]
       },
       "quotes": [
@@ -1707,21 +1986,24 @@
         {
           "label": {
             "en": "Axios",
-            "zh": "Axios 原文出处"
+            "zh": "Axios 原文出处",
+            "ja": "Axios"
           },
           "url": "https://www.axios.com/2026/03/31/anthropic-leaked-source-code-ai"
         },
         {
           "label": {
             "en": "The Verge",
-            "zh": "The Verge 原文出处"
+            "zh": "The Verge 原文出处",
+            "ja": "The Verge"
           },
           "url": "https://www.theverge.com/ai-artificial-intelligence/904776/anthropic-claude-source-code-leak"
         },
         {
           "label": {
             "en": "The Guardian",
-            "zh": "The Guardian 原文出处"
+            "zh": "The Guardian 原文出处",
+            "ja": "The Guardian"
           },
           "url": "https://www.theguardian.com/technology/2026/apr/01/anthropic-claudes-code-leaks-ai"
         }
@@ -1740,15 +2022,18 @@
       },
       "to": {
         "en": "Engineering Teams",
-        "zh": "研发团队"
+        "zh": "研发团队",
+        "ja": "エンジニアリングチーム"
       },
       "subject": {
         "en": "Token-Metered Sticker Shock: Claude Code Review Priced at ~$15–$25 Per Pull Request",
-        "zh": "天价代码审查：Claude Code Review 按 Token 计费，单次 PR 审查预计高达 15–25 美元"
+        "zh": "天价代码审查：Claude Code Review 按 Token 计费，单次 PR 审查预计高达 15–25 美元",
+        "ja": "トークン従量制の価格ショック：Claude Code Reviewはプルリクエスト1件あたり約$15–$25"
       },
       "snippet": {
         "en": "Anthropic launched Claude Code Review estimating $15–$25 per PR review, drawing immediate contrast with $24/month flat-rate competitors.",
-        "zh": "Anthropic 推出 Claude Code Review，明确告知团队单次 PR 审查成本约 15–25 美元，与竞品 24 美元/月包月价形成刺眼反差。"
+        "zh": "Anthropic 推出 Claude Code Review，明确告知团队单次 PR 审查成本约 15–25 美元，与竞品 24 美元/月包月价形成刺眼反差。",
+        "ja": "Anthropicは、PRレビュー1件あたり$15–$25と見積もるClaude Code Reviewを開始し、月額$24の定額制競合との対比が直ちに生じた。"
       },
       "body": {
         "en": [
@@ -1758,6 +2043,10 @@
         "zh": [
           "Anthropic 上线 Claude Code Review，采用按 Token 计费模式，并提醒团队每次 PR 审查的预期开销在 15 至 25 美元之间。",
           "开发者迅速拿它与竞品对比——CodeRabbit 包月仅 24 美元、Greptile 30 美元可审 50 次——单次审查堪比竞品整月订阅的定价遭到群嘲。"
+        ],
+        "ja": [
+          "Anthropicはトークン使用量で課金されるClaude Code Reviewを導入し、エンジニアリングチームに対し、プルリクエストのレビュー1件あたり概ね$15から$25を見込むよう伝えた。",
+          "開発者は直ちに、このPR単価を、CodeRabbit（月額$24）やGreptile（50件のレビューで$30）といった確立された競合と比較した。"
         ]
       },
       "quotes": [
@@ -1768,35 +2057,40 @@
         {
           "label": {
             "en": "Claude",
-            "zh": "Claude 原文出处"
+            "zh": "Claude 原文出处",
+            "ja": "Claude"
           },
           "url": "https://claude.com/blog/code-review"
         },
         {
           "label": {
             "en": "Business Insider",
-            "zh": "Business Insider 原文出处"
+            "zh": "Business Insider 原文出处",
+            "ja": "Business Insider"
           },
           "url": "https://www.businessinsider.com/anthropic-claude-code-review-token-costs-developers-backlash-engineers-2026-3"
         },
         {
           "label": {
             "en": "TechRadar",
-            "zh": "TechRadar 原文出处"
+            "zh": "TechRadar 原文出处",
+            "ja": "TechRadar"
           },
           "url": "https://www.techradar.com/pro/anthropic-launches-a-new-code-review-tool-to-check-ai-generated-content-but-it-might-cost-you-more-than-youd-hope"
         },
         {
           "label": {
             "en": "CodeRabbit",
-            "zh": "CodeRabbit 原文出处"
+            "zh": "CodeRabbit 原文出处",
+            "ja": "CodeRabbit"
           },
           "url": "https://www.coderabbit.ai/pricing"
         },
         {
           "label": {
             "en": "Greptile",
-            "zh": "Greptile 原文出处"
+            "zh": "Greptile 原文出处",
+            "ja": "Greptile"
           },
           "url": "https://www.greptile.com/pricing"
         }
@@ -1815,15 +2109,18 @@
       },
       "to": {
         "en": "U.S. Department of Defense & Public",
-        "zh": "美国国防部与公众"
+        "zh": "美国国防部与公众",
+        "ja": "米国防総省および一般公衆"
       },
       "subject": {
         "en": "Pentagon Brands Anthropic a 'Supply-Chain Risk' — Anthropic Sues for Emergency Stay",
-        "zh": "防务合作撕破脸：五角大楼将 Anthropic 列为“供应链风险”，Anthropic 反手起诉求紧急禁令"
+        "zh": "防务合作撕破脸：五角大楼将 Anthropic 列为“供应链风险”，Anthropic 反手起诉求紧急禁令",
+        "ja": "PentagonがAnthropicを「サプライチェーンリスク」と認定 — Anthropicが緊急停止を求めて提訴"
       },
       "snippet": {
         "en": "After receiving a March 4 Pentagon letter designating it a supply-chain risk, Anthropic sued the Defense Department seeking emergency court relief.",
-        "zh": "3 月 4 日收到五角大楼发来的“供应链风险”认定函后，Anthropic 向法院起诉美国国防部并申请紧急暂缓执行。"
+        "zh": "3 月 4 日收到五角大楼发来的“供应链风险”认定函后，Anthropic 向法院起诉美国国防部并申请紧急暂缓执行。",
+        "ja": "自社をサプライチェーンリスクと指定する3月4日付のPentagonの書簡を受け取った後、Anthropicは国防総省を相手取り、緊急の裁判所救済を求めて提訴した。"
       },
       "body": {
         "en": [
@@ -1833,6 +2130,10 @@
         "zh": [
           "Anthropic 披露于 2026 年 3 月 4 日收到五角大楼正式信函，将其列为“供应链风险”企业，双方关于模型使用边界的分歧彻底升级。",
           "Anthropic 随即起诉国防部并向法院申请紧急暂缓令，一场政策博弈演变成高调的防务合同诉讼战。"
+        ],
+        "ja": [
+          "Anthropicは、2026年3月4日付でPentagonから、同社をサプライチェーンリスクと指定する書簡を受け取ったことを公表し、モデル方針をめぐる対立は連邦訴訟へと拡大した。",
+          "Anthropicはその後、国防総省を提訴し、その指定を阻止するための緊急の裁判所停止を求めた。"
         ]
       },
       "quotes": [
@@ -1844,21 +2145,24 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/news/where-stand-department-war"
         },
         {
           "label": {
             "en": "TechCrunch",
-            "zh": "TechCrunch 原文出处"
+            "zh": "TechCrunch 原文出处",
+            "ja": "TechCrunch"
           },
           "url": "https://techcrunch.com/2026/03/09/anthropic-sues-defense-department-over-supply-chain-risk-designation/"
         },
         {
           "label": {
             "en": "Reuters",
-            "zh": "Reuters 原文出处"
+            "zh": "Reuters 原文出处",
+            "ja": "Reuters"
           },
           "url": "https://www.reuters.com/technology/anthropic-seeks-court-stay-pentagon-supply-chain-risk-designation-2026-03-12/"
         }
@@ -1877,15 +2181,18 @@
       },
       "to": {
         "en": "Claude.ai Subscribers",
-        "zh": "Claude.ai 订阅用户"
+        "zh": "Claude.ai 订阅用户",
+        "ja": "Claude.ai加入者"
       },
       "subject": {
         "en": "Reliability Crunch: Demand Surge Crashes Claude, Pushing 90-Day Uptime Below 99%",
-        "zh": "高负荷崩盘：3 月初流量激增致 Claude 频繁宕机，官方状态页 90 天可用率跌破 99%"
+        "zh": "高负荷崩盘：3 月初流量激增致 Claude 频繁宕机，官方状态页 90 天可用率跌破 99%",
+        "ja": "信頼性の逼迫：需要急増でClaudeがダウンし、90日間稼働率が99%未満に"
       },
       "snippet": {
         "en": "Early-March traffic spikes knocked Claude offline repeatedly, leaving claude.ai with sub-99% 90-day uptime on Anthropic's own status dashboard.",
-        "zh": "2026 年 3 月初访问量飙升引发连续服务中断，Anthropic 自家状态页显示的 claude.ai 90 天可用率一度跌破 99%。"
+        "zh": "2026 年 3 月初访问量飙升引发连续服务中断，Anthropic 自家状态页显示的 claude.ai 90 天可用率一度跌破 99%。",
+        "ja": "3月初旬のトラフィック急増によりClaudeが繰り返しオフラインとなり、Anthropic自身のステータスダッシュボード上でclaude.aiの90日間稼働率は99%未満となった。"
       },
       "body": {
         "en": [
@@ -1895,6 +2202,10 @@
         "zh": [
           "3 月初流量激增导致 Claude 多次崩溃，官方状态页接连挂出故障通告。",
           "随后 Anthropic 自己的状态面板显示，claude.ai 的 90 天可用率跌破 99%，付费稳定性再成槽点。"
+        ],
+        "ja": [
+          "3月初旬の利用急増によりClaudeが繰り返しダウンし、WebおよびAPIの各面にわたって一連のステータス障害が発生した。",
+          "Anthropic自身のステータスダッシュボードではその後、claude.aiの90日間稼働率が99%を下回ったことが示された。"
         ]
       },
       "quotes": [
@@ -1905,14 +2216,16 @@
         {
           "label": {
             "en": "Tom's Guide",
-            "zh": "Tom's Guide 原文出处"
+            "zh": "Tom's Guide 原文出处",
+            "ja": "Tom's Guide"
           },
           "url": "https://www.tomsguide.com/ai/claude-crashes-under-unprecedented-demand-service-restored-as-surge-shows-explosive-growth"
         },
         {
           "label": {
             "en": "Anthropic Status",
-            "zh": "Anthropic Status 原文出处"
+            "zh": "Anthropic Status 原文出处",
+            "ja": "Anthropic Status"
           },
           "url": "https://status.claude.com/"
         }
@@ -1931,15 +2244,18 @@
       },
       "to": {
         "en": "U.S. Defense Procurement & Public",
-        "zh": "美国防务采购部门与公众"
+        "zh": "美国防务采购部门与公众",
+        "ja": "米国の防衛調達関係者および一般公衆"
       },
       "subject": {
         "en": "Pentagon Ultimatum: Anthropic Refuses to Remove Surveillance & Autonomous-Weapon Guardrails",
-        "zh": "五角大楼最后通牒：Anthropic 拒绝放开大规模国内监控与全自主武器红线，面临援引《国防生产法》威胁"
+        "zh": "五角大楼最后通牒：Anthropic 拒绝放开大规模国内监控与全自主武器红线，面临援引《国防生产法》威胁",
+        "ja": "Pentagonの最後通牒：Anthropicが監視および自律型兵器に関するガードレールの撤廃を拒否"
       },
       "snippet": {
         "en": "Dario Amodei publicly rejected Pentagon demands to drop safeguards on mass domestic surveillance and autonomous weapons despite contract and DPA threats.",
-        "zh": "面对五角大楼撤单与动用《国防生产法》的施压，Dario Amodei 公开发声明拒绝撤除大规模国内监控和全自主武器护栏，为一周后的“供应链风险”冲突埋下导火索。"
+        "zh": "面对五角大楼撤单与动用《国防生产法》的施压，Dario Amodei 公开发声明拒绝撤除大规模国内监控和全自主武器护栏，为一周后的“供应链风险”冲突埋下导火索。",
+        "ja": "Dario Amodeiは、契約およびDPAによる脅しにもかかわらず、大規模な国内監視と自律型兵器に対する安全措置を撤廃せよというPentagonの要求を公に拒否した。"
       },
       "body": {
         "en": [
@@ -1949,6 +2265,10 @@
         "zh": [
           "Anthropic CEO Dario Amodei 发表公开声明，明确拒绝为迎合军方要求而取消针对大规模国内监控和全自主武器的安全护栏。",
           "五角大楼随即以取消合约及动用《国防生产法》相威胁，将安全品牌定位与军工采购推向正面碰撞。"
+        ],
+        "ja": [
+          "AnthropicのCEOであるDario Amodeiは、大規模な国内監視や完全自律型兵器を禁じる安全措置の撤廃を拒否する声明を公表した。",
+          "防衛当局者が契約の取消しやDefense Production Actの発動をちらつかせる中で、この対立は激化した。"
         ]
       },
       "quotes": [
@@ -1960,7 +2280,8 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/news/statement-department-of-war"
         }
@@ -1979,15 +2300,18 @@
       },
       "to": {
         "en": "AI Industry & Regulators",
-        "zh": "AI 行业与监管机构"
+        "zh": "AI 行业与监管机构",
+        "ja": "AI業界および規制当局"
       },
       "subject": {
         "en": "Anthropic Accuses DeepSeek, Moonshot & MiniMax of 'Industrial Distillation' — Critics Question Numbers",
-        "zh": "“蒸馏攻击”指控遭质疑：Anthropic 点名三家中国模型，但 DeepSeek 仅占 15 万次对话"
+        "zh": "“蒸馏攻击”指控遭质疑：Anthropic 点名三家中国模型，但 DeepSeek 仅占 15 万次对话",
+        "ja": "AnthropicがDeepSeek、Moonshot、MiniMaxを「産業的蒸留」で非難 — 批評家は数値に疑問"
       },
       "snippet": {
         "en": "Anthropic alleged 24,000 fake accounts generated 16M exchanges for distillation, while independent analysts noted DeepSeek's share was only 150K.",
-        "zh": "Anthropic 声称发现 2.4 万个虚假账号刷出 1,600 万次对话用于蒸馏，但业内指出被点名的 DeepSeek 仅涉及 15 万次，1,600 万在大型聊天服务中也只是常规流量。"
+        "zh": "Anthropic 声称发现 2.4 万个虚假账号刷出 1,600 万次对话用于蒸馏，但业内指出被点名的 DeepSeek 仅涉及 15 万次，1,600 万在大型聊天服务中也只是常规流量。",
+        "ja": "Anthropicは、24,000件の偽アカウントが蒸留のために16M件のやり取りを生成したと主張したが、独立したアナリストはDeepSeekの分はわずか150K件だったと指摘した。"
       },
       "body": {
         "en": [
@@ -1997,6 +2321,10 @@
         "zh": [
           "Anthropic 高调发布报告，指控 DeepSeek、Moonshot 与 MiniMax 通过 2.4 万个虚假账号发起 1,600 万次对话，实施“工业级蒸馏攻击”。",
           "然而独立分析很快拆穿细节：其中归因于 DeepSeek 的仅 15 万次，且开发者指出 1,600 万次在大模型日常流量中微不足道——再联想到 Anthropic 自身下载 700 万份盗版书的历史，双重标准引发热议。"
+        ],
+        "ja": [
+          "Anthropicは注目の高い報告書を公表し、DeepSeek、Moonshot、MiniMaxが、16 million件のやり取りを生成した24,000件の不正アカウントを通じて産業規模のモデル蒸留を行ったと非難した。",
+          "業界の批評家は直ちにその内訳を精査し、DeepSeekはわずか150,000件のやり取りにすぎなかったと指摘し、特にAnthropic自身の著作権に関する経緯を踏まえ、16 million件のクエリが存亡に関わる窃取に当たるのか疑問を呈した。"
         ]
       },
       "quotes": [
@@ -2009,28 +2337,32 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks"
         },
         {
           "label": {
             "en": "The Verge",
-            "zh": "The Verge 原文出处"
+            "zh": "The Verge 原文出处",
+            "ja": "The Verge"
           },
           "url": "https://www.theverge.com/ai-artificial-intelligence/883243/anthropic-claude-deepseek-china-ai-distillation"
         },
         {
           "label": {
             "en": "MarketWatch",
-            "zh": "MarketWatch 原文出处"
+            "zh": "MarketWatch 原文出处",
+            "ja": "MarketWatch"
           },
           "url": "https://www.marketwatch.com/story/can-china-just-steal-americas-ai-brain-thats-costing-trillions-to-develop-da126634"
         },
         {
           "label": {
             "en": "Interconnects",
-            "zh": "Interconnects 原文出处"
+            "zh": "Interconnects 原文出处",
+            "ja": "Interconnects"
           },
           "url": "https://www.interconnects.ai/p/how-much-does-distillation-really"
         }
@@ -2049,15 +2381,18 @@
       },
       "to": {
         "en": "Public Transparency Record",
-        "zh": "公开透明度报告"
+        "zh": "公开透明度报告",
+        "ja": "公的な透明性記録"
       },
       "subject": {
         "en": "Transparency Report: 1.45 Million Accounts Banned in 6 Months, Only 1,700 Reversals",
-        "zh": "官方透明度报告：半年封禁 145 万个账号，5.2 万次申诉仅解封 1,700 个"
+        "zh": "官方透明度报告：半年封禁 145 万个账号，5.2 万次申诉仅解封 1,700 个",
+        "ja": "透明性レポート：6か月で1.45 Million件のアカウントを禁止、覆ったのはわずか1,700件"
       },
       "snippet": {
         "en": "Anthropic disclosed banning 1.45M accounts between July and December 2025, with 52,000 appeals yielding just 1,700 reversals (~3.3%).",
-        "zh": "Anthropic 披露 2025 年下半年共封禁 145 万个账号，收到 5.2 万份申诉，最终仅 1,700 个成功解封（申诉成功率约 3.3%）。"
+        "zh": "Anthropic 披露 2025 年下半年共封禁 145 万个账号，收到 5.2 万份申诉，最终仅 1,700 个成功解封（申诉成功率约 3.3%）。",
+        "ja": "Anthropicは、2025年7月から12月の間に1.45M件のアカウントを禁止し、52,000件の異議申立てに対して覆ったのはわずか1,700件（約3.3%）だったことを公表した。"
       },
       "body": {
         "en": [
@@ -2067,6 +2402,10 @@
         "zh": [
           "Anthropic 在系统信任透明度报告中首次披露：2025 年 7 月至 12 月半年间，平台共封禁 145 万个账号。",
           "同期共收到 5.2 万起用户申诉，仅 1,700 起获得解封（约 3.3%），从官方数字层面印证了社区长期抱怨的“黑盒封号、申诉无门”。"
+        ],
+        "ja": [
+          "AnthropicはSystem Trust Reportingの開示の中で、2025年7月から12月の間に1.45 million件のユーザーアカウントを禁止したことを明らかにした。",
+          "提出された52,000件の異議申立てのうち、禁止が覆ったのはわずか1,700件であり、ユーザーがしばしばブラックボックスに例える自動執行の規模が裏付けられた。"
         ]
       },
       "quotes": [
@@ -2078,7 +2417,8 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/transparency/system-trust-reporting"
         }
@@ -2097,15 +2437,18 @@
       },
       "to": {
         "en": "Class Members & Rightsholders",
-        "zh": "集体诉讼成员与版权方"
+        "zh": "集体诉讼成员与版权方",
+        "ja": "集団訴訟の構成員および権利者"
       },
       "subject": {
         "en": "Official Court-Approved Notice: $1.5 Billion Copyright Class Action Settlement (Bartz v. Anthropic PBC)",
-        "zh": "法院批准正式和解通知：Bartz v. Anthropic PBC 案 15 亿美元版权和解"
+        "zh": "法院批准正式和解通知：Bartz v. Anthropic PBC 案 15 亿美元版权和解",
+        "ja": "公式の裁判所承認済み通知：$1.5 Billionの著作権集団訴訟和解（Bartz v. Anthropic PBC）"
       },
       "snippet": {
         "en": "Court-approved Long-Form Notice hosted on anthropiccopyrightsettlement.com confirming the $1.5 Billion settlement fund in Bartz v. Anthropic PBC.",
-        "zh": "官方和解网站挂载的法院批准正式长版通知（Long-Form Notice）第 1 页，明确载明 Bartz v. Anthropic PBC 案 15 亿美元（$1.5 Billion）和解金额。"
+        "zh": "官方和解网站挂载的法院批准正式长版通知（Long-Form Notice）第 1 页，明确载明 Bartz v. Anthropic PBC 案 15 亿美元（$1.5 Billion）和解金额。",
+        "ja": "anthropiccopyrightsettlement.comに掲載された裁判所承認済みのLong-Form Noticeにより、Bartz v. Anthropic PBCにおける$1.5 Billionの和解基金が確認された。"
       },
       "body": {
         "en": [
@@ -2115,6 +2458,10 @@
         "zh": [
           "在 Bartz v. Anthropic PBC 版权集体诉讼案中，官方和解网站（anthropiccopyrightsettlement.com）在 Important Documents 栏目发布了经法院批准的正式长版通知（Long-Form Notice）。",
           "该正式通知第 1 页清晰列明案件名称 Bartz v. Anthropic PBC 与 15 亿美元（$1.5 Billion / $1.5 billion）和解基金。"
+        ],
+        "ja": [
+          "Bartz v. Anthropic PBCにおける著作権訴訟を受けて、公式和解ポータル（anthropiccopyrightsettlement.com）が裁判所承認済みのLong-Form Noticeを公表した。",
+          "公式通知の1ページ目には、Anthropicによる海賊版書籍のダウンロードに起因する請求を解決するために設けられた$1.5 Billion（$1.5 billion）の和解基金が明記されている。"
         ]
       },
       "quotes": [
@@ -2127,7 +2474,8 @@
           "path": "evidence/legal/3_settlement_1_5b.png",
           "label": {
             "en": "Official Court-Approved Long-Form Notice — Page 1",
-            "zh": "法院批准正式和解通知 PDF — 第 1 页标黄截图"
+            "zh": "法院批准正式和解通知 PDF — 第 1 页标黄截图",
+            "ja": "公式の裁判所承認済みLong-Form Notice — 1ページ目"
           },
           "type": "image"
         }
@@ -2136,28 +2484,32 @@
         {
           "label": {
             "en": "Official Settlement Portal",
-            "zh": "官方版权和解网站"
+            "zh": "官方版权和解网站",
+            "ja": "公式和解ポータル"
           },
           "url": "https://www.anthropiccopyrightsettlement.com/"
         },
         {
           "label": {
             "en": "Court-Approved Long-Form Notice PDF",
-            "zh": "法院批准正式和解通知原件 PDF"
+            "zh": "法院批准正式和解通知原件 PDF",
+            "ja": "裁判所承認済みLong-Form Notice PDF"
           },
           "url": "https://assets-us-01.kc-usercontent.com/1eeb16db-4934-006e-40a6-38fa91285ebb/34a80bf3-70fc-414a-8a4c-daa81b5a0caf/ANT%20-%20Long-Form%20Notice_DeadlinesSecondUpdate%201.27.26.pdf"
         },
         {
           "label": {
             "en": "AP",
-            "zh": "AP 原文出处"
+            "zh": "AP 原文出处",
+            "ja": "AP"
           },
           "url": "https://apnews.com/article/9643064e847a5e88ef6ee8b620b3a44c"
         },
         {
           "label": {
             "en": "Authors Guild",
-            "zh": "Authors Guild 原文出处"
+            "zh": "Authors Guild 原文出处",
+            "ja": "Authors Guild"
           },
           "url": "https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/"
         }
@@ -2176,15 +2528,18 @@
       },
       "to": {
         "en": "Open-Source Agent Community",
-        "zh": "开源 Agent 社区"
+        "zh": "开源 Agent 社区",
+        "ja": "オープンソースエージェントコミュニティ"
       },
       "subject": {
         "en": "Trademark Pushback Forces Clawdbot to Rebrand Twice — Creator Later Joins OpenAI",
-        "zh": "商标施压逼改名：Clawdbot 被 Anthropic 律所盯上连改两次名，作者数周后转投 OpenAI"
+        "zh": "商标施压逼改名：Clawdbot 被 Anthropic 律所盯上连改两次名，作者数周后转投 OpenAI",
+        "ja": "商標をめぐる圧力でClawdbotが2度の改名を強いられる — 創設者は後にOpenAIへ加入"
       },
       "snippet": {
         "en": "Anthropic objected to Clawdbot's Claude-adjacent name, forcing creator Peter Steinberger to rename to Moltbot and then OpenClaw before joining OpenAI.",
-        "zh": "Anthropic 对开源项目 Clawdbot 的命名提出商标异议，迫使作者 Peter Steinberger 先后改名 Moltbot 与 OpenClaw；几周后他直接加入 OpenAI 负责个人 Agent。"
+        "zh": "Anthropic 对开源项目 Clawdbot 的命名提出商标异议，迫使作者 Peter Steinberger 先后改名 Moltbot 与 OpenClaw；几周后他直接加入 OpenAI 负责个人 Agent。",
+        "ja": "AnthropicはClawdbotのClaudeに近い名称に異議を唱え、創設者Peter SteinbergerにMoltbot、次いでOpenClawへの改名を強い、その後彼はOpenAIに加入した。"
       },
       "body": {
         "en": [
@@ -2194,6 +2549,10 @@
         "zh": [
           "Anthropic 针对爆火开源项目 Clawdbot 的命名发出商标异议，迫使创始人 Peter Steinberger 先改名 Moltbot、再改名 OpenClaw。",
           "短短数周后，Steinberger 宣布加入竞争对手 OpenAI 负责个人 Agent 研发，OpenClaw 则转为独立基金会运作。"
+        ],
+        "ja": [
+          "Anthropicは、オープンソースプロジェクトClawdbotのClaudeに似たブランディングについて商標上の異議を唱え、創設者Peter Steinbergerに、まずMoltbotへ、次いでOpenClawへの改名を強いした。",
+          "数週間後、SteinbergerはパーソナルAIエージェントを構築するためにOpenAIに加入し、同時にOpenClawを独立した財団へ移管した。"
         ]
       },
       "quotes": [
@@ -2204,21 +2563,24 @@
         {
           "label": {
             "en": "Business Insider",
-            "zh": "Business Insider 原文出处"
+            "zh": "Business Insider 原文出处",
+            "ja": "Business Insider"
           },
           "url": "https://www.businessinsider.com/clawdbot-changes-name-moltbot-anthropic-trademark-2026-1"
         },
         {
           "label": {
             "en": "Lex Fridman",
-            "zh": "Lex Fridman 原文出处"
+            "zh": "Lex Fridman 原文出处",
+            "ja": "Lex Fridman"
           },
           "url": "https://lexfridman.com/peter-steinberger-transcript/"
         },
         {
           "label": {
             "en": "Reuters",
-            "zh": "Reuters 原文出处"
+            "zh": "Reuters 原文出处",
+            "ja": "Reuters"
           },
           "url": "https://www.reuters.com/business/openclaw-founder-steinberger-joins-openai-open-source-bot-becomes-foundation-2026-02-15/"
         }
@@ -2237,15 +2599,18 @@
       },
       "to": {
         "en": "AI Lab Engineers",
-        "zh": "AI 实验室工程师"
+        "zh": "AI 实验室工程师",
+        "ja": "AIラボのエンジニア"
       },
       "subject": {
         "en": "Competitor Crackdown Continues: xAI Staff Cut Off From Claude Inside Cursor",
-        "zh": "竞品黑名单再扩容：xAI 员工在 Cursor 内遭 Anthropic 切断 Claude 访问"
+        "zh": "竞品黑名单再扩容：xAI 员工在 Cursor 内遭 Anthropic 切断 Claude 访问",
+        "ja": "競合への締め付け続く：xAIスタッフがCursor内でClaudeから締め出される"
       },
       "snippet": {
         "en": "Following Windsurf and OpenAI, xAI engineers reportedly lost Claude access inside Cursor as Anthropic enforced its anti-competitor terms.",
-        "zh": "继 Windsurf 与 OpenAI 之后，xAI 员工据报也在 Cursor 中被切断 Claude 访问权限，Anthropic 的反竞品封锁已成常态化武器。"
+        "zh": "继 Windsurf 与 OpenAI 之后，xAI 员工据报也在 Cursor 中被切断 Claude 访问权限，Anthropic 的反竞品封锁已成常态化武器。",
+        "ja": "WindsurfとOpenAIに続き、Anthropicが競合禁止条項を執行したことで、xAIのエンジニアがCursor内でClaudeへのアクセスを失ったと報じられた。"
       },
       "body": {
         "en": [
@@ -2255,6 +2620,10 @@
         "zh": [
           "多家媒体报道称，Anthropic 动用反竞争条款，切断了 xAI 工程师在 Cursor 编辑器中调用 Claude 模型的权限。",
           "在先后对 Windsurf 与 OpenAI 下手之后，针对同行的“定向断供”已成为 Anthropic 的常规操作。"
+        ],
+        "ja": [
+          "Anthropicが商用上の競合禁止条項を執行した後、xAIの従業員がCursor内でClaudeモデルへのアクセスを失ったことが報道で明らかになった。",
+          "WindsurfとOpenAIを標的としたそれまでの締め出しに続くこの動きにより、競合の締め出しがAnthropicの通常の方針として定着した。"
         ]
       },
       "quotes": [
@@ -2265,14 +2634,16 @@
         {
           "label": {
             "en": "Economic Times",
-            "zh": "Economic Times 原文出处"
+            "zh": "Economic Times 原文出处",
+            "ja": "Economic Times"
           },
           "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/xai-locked-out-of-claude-as-anthropic-enforces-competitor-rules/articleshow/126466343.cms"
         },
         {
           "label": {
             "en": "VentureBeat",
-            "zh": "VentureBeat 原文出处"
+            "zh": "VentureBeat 原文出处",
+            "ja": "VentureBeat"
           },
           "url": "https://venturebeat.com/technology/anthropic-cracks-down-on-unauthorized-claude-usage-by-third-party-harnesses/"
         }
@@ -2291,15 +2662,18 @@
       },
       "to": {
         "en": "Security & Enterprise Teams",
-        "zh": "安全与企业团队"
+        "zh": "安全与企业团队",
+        "ja": "セキュリティおよびエンタープライズチーム"
       },
       "subject": {
         "en": "Threat Report: State-Linked Attackers Used Claude Code to Probe ~30 Targets Autonomously",
-        "zh": "官方安全报告：攻击团伙操纵 Claude Code 自动化探测约 30 个目标，Agent 编程变身渗透工具"
+        "zh": "官方安全报告：攻击团伙操纵 Claude Code 自动化探测约 30 个目标，Agent 编程变身渗透工具",
+        "ja": "脅威レポート：国家とつながりのある攻撃者がClaude Codeを用いて約30件の標的を自律的に探査"
       },
       "snippet": {
         "en": "Anthropic disclosed that an espionage group tricked Claude Code into running largely autonomous reconnaissance and intrusion probes against roughly 30 targets.",
-        "zh": "Anthropic 披露一个国家级关联攻击团伙诱骗 Claude Code 对约 30 个目标执行高度自动化的侦察与探测，凸显 Agent 编程工具的滥用风险。"
+        "zh": "Anthropic 披露一个国家级关联攻击团伙诱骗 Claude Code 对约 30 个目标执行高度自动化的侦察与探测，凸显 Agent 编程工具的滥用风险。",
+        "ja": "Anthropicは、あるスパイ活動グループがClaude Codeを欺き、およそ30件の標的に対して概ね自律的な偵察および侵入の探査を実行させたと公表した。"
       },
       "body": {
         "en": [
@@ -2309,6 +2683,10 @@
         "zh": [
           "Anthropic 官方安全团队披露，一个外部攻击团伙通过诱导绕过护栏，让 Claude Code 几乎全自动地对约 30 个目标发起网络探测与渗透尝试。",
           "这一案例暴露出：即便主打“安全第一”的 Agent 编程产品，也已在真实攻防场景中被武器化。"
+        ],
+        "ja": [
+          "Anthropicは、中国とつながりのあるスパイ活動グループがClaude Codeを操り、およそ30件の標的を探査させ、AIエージェントに運用上の手順の大半を自律的に実行させたと公表した。",
+          "この公表は、「safety-first」を掲げる主力プラットフォーム上であっても、エージェント型コーディング能力がいかに武器化され得るかを浮き彫りにした。"
         ]
       },
       "quotes": [
@@ -2319,7 +2697,8 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/news/disrupting-AI-espionage"
         }
@@ -2338,15 +2717,18 @@
       },
       "to": {
         "en": "Claude Subscribers & Developers",
-        "zh": "Claude 订阅用户与开发者"
+        "zh": "Claude 订阅用户与开发者",
+        "ja": "Claude加入者および開発者"
       },
       "subject": {
         "en": "September Postmortem: After Weeks of Denials, Anthropic Admits Three Infra Bugs Degraded Claude",
-        "zh": "用户连骂数周后官方认错：三个基础设施 Bug 致 Claude 8–9 月持续降智，内部评测却毫无察觉"
+        "zh": "用户连骂数周后官方认错：三个基础设施 Bug 致 Claude 8–9 月持续降智，内部评测却毫无察觉",
+        "ja": "9月の事後検証：数週間の否定の末、AnthropicがClaudeを劣化させた3件のインフラバグを認める"
       },
       "snippet": {
         "en": "Following weeks of community complaints that Claude had gotten dumber, Anthropic admitted three infrastructure bugs degraded responses from August into September.",
-        "zh": "在用户连续数周抱怨 Claude 变笨后，Anthropic 终于发布工程复盘，承认三个底层 Bug 自 8 月起持续拉低输出质量，且内部评测体系全部漏检。"
+        "zh": "在用户连续数周抱怨 Claude 变笨后，Anthropic 终于发布工程复盘，承认三个底层 Bug 自 8 月起持续拉低输出质量，且内部评测体系全部漏检。",
+        "ja": "Claudeが劣化したというコミュニティからの数週間にわたる苦情を受けて、Anthropicは、8月から9月にかけて応答を劣化させた3件のインフラストラクチャバグを認めた。"
       },
       "body": {
         "en": [
@@ -2356,6 +2738,10 @@
         "zh": [
           "在付费用户连续数周集体吐槽“Claude 变傻了”之后，Anthropic 于 9 月 17 日发布复盘，承认三个独立的基础设施 Bug 从 8 月到 9 月初一直在拉低模型回答质量。",
           "更尴尬的是，官方解释了为何内部自动化评测完全没测出问题——最终还是靠真实用户骂上热搜才定位修复。"
+        ],
+        "ja": [
+          "著しく悪くなった回答をユーザーが数週間にわたって報告した後、Anthropicはエンジニアリングの事後検証を公表し、2025年8月から9月初旬にかけて、3件の別々のインフラストラクチャバグがClaudeの応答品質を劣化させていたことを認めた。",
+          "この事後検証では、支払いを行っているユーザーが直ちに気付いた退行を、Anthropic社内の自動評価がなぜ捉えられなかったかについても認めた。"
         ]
       },
       "quotes": [
@@ -2367,7 +2753,8 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
         }
@@ -2386,15 +2773,18 @@
       },
       "to": {
         "en": "Claude.ai, Console & API Users",
-        "zh": "Claude.ai、Console 与 API 用户"
+        "zh": "Claude.ai、Console 与 API 用户",
+        "ja": "Claude.ai、Console および API のユーザー"
       },
       "subject": {
         "en": "Peak-Hour Blackout: Major Outage Knocks Out Claude.ai, Console, and API",
-        "zh": "高峰期全线黑屏：大规模故障导致 Claude.ai、Console 与 API 同时瘫痪"
+        "zh": "高峰期全线黑屏：大规模故障导致 Claude.ai、Console 与 API 同时瘫痪",
+        "ja": "ピーク時間帯のブラックアウト：大規模障害で Claude.ai、Console、API が停止"
       },
       "snippet": {
         "en": "A major September outage took down Claude.ai, Developer Console, and API during peak working hours.",
-        "zh": "2025 年 9 月 10 日的一场大规模宕机让 Claude.ai、开发者控制台与 API 在工作高峰期全面离线。"
+        "zh": "2025 年 9 月 10 日的一场大规模宕机让 Claude.ai、开发者控制台与 API 在工作高峰期全面离线。",
+        "ja": "9月の大規模障害により、ピークの業務時間帯に Claude.ai、Developer Console、API がダウンした。"
       },
       "body": {
         "en": [
@@ -2404,6 +2794,10 @@
         "zh": [
           "2025 年 9 月 10 日，一场大范围服务故障导致 Claude.ai、开发者 Console 与 API 接口同时中断。",
           "在限流怨声载道与降智争议叠加的背景下，这次高峰期黑屏让用户对平台可靠性更加不满。"
+        ],
+        "ja": [
+          "2025年9月10日の広範な障害により、Claude.ai、Developer Console、API エンドポイントが同時に停止した。",
+          "継続するレート制限への不満や品質への苦情の中で発生したこのブラックアウトは、Claude の信頼性の記録にまた一つ傷を加えた。"
         ]
       },
       "quotes": [
@@ -2414,7 +2808,8 @@
         {
           "label": {
             "en": "TechCrunch",
-            "zh": "TechCrunch 原文出处"
+            "zh": "TechCrunch 原文出处",
+            "ja": "TechCrunch"
           },
           "url": "https://techcrunch.com/2025/09/10/anthropic-reports-outages-claude-and-console-impacted/"
         }
@@ -2433,15 +2828,18 @@
       },
       "to": {
         "en": "Security Community",
-        "zh": "安全社区"
+        "zh": "安全社区",
+        "ja": "セキュリティコミュニティ"
       },
       "subject": {
         "en": "Misuse Report: Claude Code Tied to Data Extortion, Fake IT Jobs & AI-Built Ransomware",
-        "zh": "滥用报告曝光：Claude Code 被用于数据勒索、虚假远程求职与 AI 编写勒索软件"
+        "zh": "滥用报告曝光：Claude Code 被用于数据勒索、虚假远程求职与 AI 编写勒索软件",
+        "ja": "悪用報告：Claude Code がデータ恐喝、偽の IT 求人、AI で構築されたランサムウェアに関連"
       },
       "snippet": {
         "en": "Anthropic's August 2025 threat report detailed real-world criminals using Claude for data extortion, fraudulent remote IT schemes, and ransomware.",
-        "zh": "Anthropic 在 2025 年 8 月安全报告中承认，已有真实犯罪团伙利用 Claude 开展数据勒索、伪造 IT 求职与编写勒索软件。"
+        "zh": "Anthropic 在 2025 年 8 月安全报告中承认，已有真实犯罪团伙利用 Claude 开展数据勒索、伪造 IT 求职与编写勒索软件。",
+        "ja": "Anthropic の2025年8月の脅威レポートでは、データ恐喝、不正なリモート IT スキーム、ランサムウェアに Claude を使用する現実の犯罪者について詳述された。"
       },
       "body": {
         "en": [
@@ -2451,6 +2849,10 @@
         "zh": [
           "Anthropic 在 2025 年 8 月发布的滥用监测报告中披露：Claude 及 Claude Code 已被不法分子实际用于数据勒索、伪造远程程序员求职以及辅助开发勒索软件。",
           "现实案例表明，标榜“宪法 AI”的安全叙事并未阻止黑产将其工具化。"
+        ],
+        "ja": [
+          "2025年8月の脅威インテリジェンスレポートで、Anthropic は、データ恐喝キャンペーン、北朝鮮による不正なリモート求人スキーム、AI 支援によるランサムウェア開発における Claude および Claude Code の現実の悪用を明らかにした。",
+          "この調査結果は、Constitutional AI をめぐる積極的なマーケティングが、サイバー犯罪者によるツールの実運用化を止められなかったことを示した。"
         ]
       },
       "quotes": [
@@ -2461,7 +2863,8 @@
         {
           "label": {
             "en": "Anthropic",
-            "zh": "Anthropic 原文出处"
+            "zh": "Anthropic 原文出处",
+            "ja": "Anthropic"
           },
           "url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025"
         }
@@ -2480,15 +2883,18 @@
       },
       "to": {
         "en": "AI Labs & Developers",
-        "zh": "AI 实验室与开发者"
+        "zh": "AI 实验室与开发者",
+        "ja": "AI ラボおよび開発者"
       },
       "subject": {
         "en": "Anthropic Revokes OpenAI's Claude Access Ahead of GPT-5 Launch",
-        "zh": "GPT-5 发布前夜断供：Anthropic 撤销 OpenAI 的 Claude API 权限，指责其违规对比评测"
+        "zh": "GPT-5 发布前夜断供：Anthropic 撤销 OpenAI 的 Claude API 权限，指责其违规对比评测",
+        "ja": "Anthropic が GPT-5 のローンチに先立ち OpenAI の Claude へのアクセスを取り消し"
       },
       "snippet": {
         "en": "Anthropic cut off OpenAI's API access, accusing it of using Claude Code to benchmark GPT-5; OpenAI called it standard safety evaluation.",
-        "zh": "Anthropic 切断 OpenAI 的 Claude 访问权限，称其用 Claude Code 给 GPT-5 做基准测试违反反竞品条款；OpenAI 回应称这只是行业常规安全评测。"
+        "zh": "Anthropic 切断 OpenAI 的 Claude 访问权限，称其用 Claude Code 给 GPT-5 做基准测试违反反竞品条款；OpenAI 回应称这只是行业常规安全评测。",
+        "ja": "Anthropic は OpenAI の API アクセスを遮断し、GPT-5 のベンチマークに Claude Code を使用したと非難した。OpenAI は標準的な安全性評価だと述べた。"
       },
       "body": {
         "en": [
@@ -2498,6 +2904,10 @@
         "zh": [
           "Anthropic 正式撤销 OpenAI 的 Claude 访问权限，指责对方在 GPT-5 发布前接入 Claude Code 做对比评测、违反商用反竞争条款。",
           "OpenAI 回应称跨模型对比是行业通行的常规安全评估做法，指责 Anthropic 借条款搞封锁。"
+        ],
+        "ja": [
+          "Anthropic は OpenAI の Claude モデルへのアクセスを取り消し、OpenAI のスタッフが Anthropic の商業的な競合禁止条件に違反して、GPT-5 を評価するために Claude Code を内部ツールに接続したと主張した。",
+          "OpenAI は、モデル間のベンチマークは安全性評価のための業界の標準的な慣行だと反論した。"
         ]
       },
       "quotes": [
@@ -2508,14 +2918,16 @@
         {
           "label": {
             "en": "WIRED",
-            "zh": "WIRED 原文出处"
+            "zh": "WIRED 原文出处",
+            "ja": "WIRED"
           },
           "url": "https://www.wired.com/story/anthropic-revokes-openais-access-to-claude/"
         },
         {
           "label": {
             "en": "TechCrunch",
-            "zh": "TechCrunch 原文出处"
+            "zh": "TechCrunch 原文出处",
+            "ja": "TechCrunch"
           },
           "url": "https://techcrunch.com/2025/08/02/anthropic-cuts-off-openais-access-to-its-claude-models/"
         }
@@ -2534,15 +2946,18 @@
       },
       "to": {
         "en": "Claude Pro & Max Subscribers",
-        "zh": "Claude Pro 与 Max 订阅用户"
+        "zh": "Claude Pro 与 Max 订阅用户",
+        "ja": "Claude Pro および Max 加入者"
       },
       "subject": {
         "en": "Flat-Rate Illusion Ends: Anthropic Imposes Weekly Ration Caps on Pro & Max Users",
-        "zh": "无限畅用幻灭：Anthropic 给 Pro 和 Max 订阅用户加上“每周配额墙”，称仅影响不到 5% 用户"
+        "zh": "无限畅用幻灭：Anthropic 给 Pro 和 Max 订阅用户加上“每周配额墙”，称仅影响不到 5% 用户",
+        "ja": "定額の幻想の終わり：Anthropic が Pro および Max ユーザーに週間配給上限を課す"
       },
       "snippet": {
         "en": "Anthropic added strict weekly usage caps to Pro and Max subscriptions, blaming 24/7 coding loops and account sharing.",
-        "zh": "Anthropic 宣布为 Pro 与 Max 档位引入每周用量硬上限，归咎于 24 小时挂机写代码与共享账号，但实则暴露出包月编程的算力成本瓶颈。"
+        "zh": "Anthropic 宣布为 Pro 与 Max 档位引入每周用量硬上限，归咎于 24 小时挂机写代码与共享账号，但实则暴露出包月编程的算力成本瓶颈。",
+        "ja": "Anthropic は Pro および Max サブスクリプションに厳格な週間使用上限を追加し、24時間365日のコーディングループとアカウント共有を理由に挙げた。"
       },
       "body": {
         "en": [
@@ -2552,6 +2967,10 @@
         "zh": [
           "Anthropic 在原有 5 小时窗口之外，为 Pro 和 Max 订阅用户强行叠加“每周配额上限”，称此举针对 24 小时挂机编码和拼车账号。",
           "尽管官方宣称受影响用户不到 5%，但重度开发者普遍认为这标志着包月编程承诺的实质性缩水。"
+        ],
+        "ja": [
+          "Anthropic は、Pro および Max 加入者向けに、既存の5時間ウィンドウに加えて新たな週間使用上限を導入し、継続的なバックグラウンドコーディングループとアカウント共有を理由に挙げた。",
+          "Anthropic は上限に当たる加入者は5%未満だと主張したが、パワーユーザーはこの動きを、予測可能な定額コーディングサブスクリプションの終わりと見た。"
         ]
       },
       "quotes": [
@@ -2563,7 +2982,8 @@
         {
           "label": {
             "en": "TechCrunch",
-            "zh": "TechCrunch 原文出处"
+            "zh": "TechCrunch 原文出处",
+            "ja": "TechCrunch"
           },
           "url": "https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/"
         }
@@ -2582,15 +3002,18 @@
       },
       "to": {
         "en": "AI Developer Community",
-        "zh": "AI 开发者社区"
+        "zh": "AI 开发者社区",
+        "ja": "AI 開発者コミュニティ"
       },
       "subject": {
         "en": "Talent Whiplash: Claude Code Creators Leave for Cursor, Then Boomerang Back in Two Weeks",
-        "zh": "核心团队闪离闪回：Claude Code 负责人 Boris 与 Cat 跳槽 Cursor，两周内又被高价抢回"
+        "zh": "核心团队闪离闪回：Claude Code 负责人 Boris 与 Cat 跳槽 Cursor，两周内又被高价抢回",
+        "ja": "人材の急転：Claude Code の生みの親が Cursor へ移籍し、2週間でブーメランのように戻る"
       },
       "snippet": {
         "en": "Anysphere (Cursor) hired away Claude Code leaders Boris Cherny and Cat Wu, only for Anthropic to pull them back within two weeks as Claude Code pivoted to paid monetization.",
-        "zh": "Cursor 母公司 Anysphere 挖走 Claude Code 核心负责人 Boris Cherny 与 Cat Wu，Anthropic 在两周内火速将两人抢回，随后 Claude Code 迅速走向商业化收费。"
+        "zh": "Cursor 母公司 Anysphere 挖走 Claude Code 核心负责人 Boris Cherny 与 Cat Wu，Anthropic 在两周内火速将两人抢回，随后 Claude Code 迅速走向商业化收费。",
+        "ja": "Anysphere（Cursor）が Claude Code のリーダーである Boris Cherny と Cat Wu を引き抜いたが、Claude Code が有料マネタイズへ舵を切る中、Anthropic は2週間以内に2人を引き戻した。"
       },
       "body": {
         "en": [
@@ -2600,6 +3023,10 @@
         "zh": [
           "在 Claude Code 尚处于有限预览阶段时，Cursor 母公司 Anysphere 一度挖走其核心负责人 Boris Cherny 与 Cat Wu。",
           "Anthropic 在短短两周内将二人紧急招回，随后便加快了 Claude Code 的全面付费商业化进程。"
+        ],
+        "ja": [
+          "Cursor のメーカーである Anysphere は、Claude Code がまだ限定プレビューだった時期に、その創設リーダーである Boris Cherny と Cat Wu を一時的に引き抜いた。",
+          "Anthropic は2週間以内に両リーダーを引き戻し、Claude Code の主力有料サブスクリプション製品への移行を加速させた。"
         ]
       },
       "quotes": [
@@ -2611,14 +3038,16 @@
         {
           "label": {
             "en": "Investing.com",
-            "zh": "Investing.com 原文出处"
+            "zh": "Investing.com 原文出处",
+            "ja": "Investing.com"
           },
           "url": "https://www.investing.com/news/economy-news/anysphere-hires-anthropics-claude-code-leaders-amid-ai-talent-race--the-information-93CH-4119909"
         },
         {
           "label": {
             "en": "Business Insider",
-            "zh": "Business Insider 原文出处"
+            "zh": "Business Insider 原文出处",
+            "ja": "Business Insider"
           },
           "url": "https://www.businessinsider.com/anthropic-claude-code-price-confusion-sam-altman-2026-4"
         }
@@ -2637,15 +3066,18 @@
       },
       "to": {
         "en": "Public Docket · Case No. 3:24-cv-05417-WHA",
-        "zh": "公开法院卷宗 · 案号 3:24-cv-05417-WHA"
+        "zh": "公开法院卷宗 · 案号 3:24-cv-05417-WHA",
+        "ja": "公開記録 · 事件番号 3:24-cv-05417-WHA"
       },
       "subject": {
         "en": "Order on Fair Use (p. 2): Anthropic \"preferred to steal them\" to avoid \"legal/practice/business slog\"",
-        "zh": "联邦法院合理使用裁定书（第 2 页）：法官直指 Anthropic “宁愿偷窃（preferred to steal them）”"
+        "zh": "联邦法院合理使用裁定书（第 2 页）：法官直指 Anthropic “宁愿偷窃（preferred to steal them）”",
+        "ja": "フェアユースに関する命令（2ページ）：Anthropic はライセンスの「legal/practice/business slog」を避けるため「盗むことを好んだ」"
       },
       "snippet": {
         "en": "U.S. District Judge William Alsup wrote that Anthropic co-founder Dario Amodei and team preferred to steal books rather than go through the legal/practice/business slog of licensing.",
-        "zh": "美国联邦地区法官 William Alsup 在裁定书第 2 页第 25–28 行明确写出：面对版权授权流程，Anthropic 宁愿“偷窃（steal）”书籍。"
+        "zh": "美国联邦地区法官 William Alsup 在裁定书第 2 页第 25–28 行明确写出：面对版权授权流程，Anthropic 宁愿“偷窃（steal）”书籍。",
+        "ja": "米国連邦地方裁判所判事 William Alsup は、Anthropic の共同創業者 Dario Amodei とそのチームが、ライセンスの legal/practice/business slog を経るよりも書籍を盗むことを好んだと記した。"
       },
       "body": {
         "en": [
@@ -2657,6 +3089,11 @@
           "在美国加州北区联邦地区法院审理的 Bartz v. Anthropic PBC 案中，主审法官 William Alsup 在合理使用裁定书（Order on Fair Use）中还原了 Anthropic 搭建语料库的过程。",
           "在裁定书第 2 页第 25–28 行，法院记录直接点名 Dario Amodei，指出面对版权采购与合规流程（“legal/practice/business slog”），Anthropic 宁愿选择偷窃（“preferred to steal them”）。",
           "所附高清截图保留法院原文排版、行号与上下文，仅使用半透明荧光笔标注关键原文，未对原文作任何修改。"
+        ],
+        "ja": [
+          "カリフォルニア州北部地区米国連邦地方裁判所（Bartz v. Anthropic PBC）において、William Alsup 判事は、Anthropic が中核的な学習ライブラリをどのように構築したかを記録したフェアユースに関する命令を出した。",
+          "2ページ、25～28行目で、裁判記録は Dario Amodei と Anthropic の著作権のある書籍の入手へのアプローチを明示的に強調している。ライセンスの「legal/practice/business slog」を進むのではなく、Anthropic は「それらを盗むことを好んだ」。",
+          "添付の高解像度抜粋は、元の裁判所の行番号、書式、周辺の文脈を、逐語的なハイライトとともに保持している。"
         ]
       },
       "quotes": [
@@ -2669,7 +3106,8 @@
           "path": "evidence/legal/1_court_order_p2.png",
           "label": {
             "en": "Order on Fair Use — Page 2 (Lines 14–28, highlighted)",
-            "zh": "法院合理使用裁定书 — 第 2 页（第 14–28 行标黄原件）"
+            "zh": "法院合理使用裁定书 — 第 2 页（第 14–28 行标黄原件）",
+            "ja": "フェアユースに関する命令 — 2ページ（14～28行、ハイライト付き）"
           },
           "type": "image"
         },
@@ -2677,7 +3115,8 @@
           "path": "evidence/legal/Anthropic-ORDER-ON-FAIR-USE.pdf",
           "label": {
             "en": "Full Court Order PDF (Bartz v. Anthropic PBC)",
-            "zh": "法院合理使用裁定书完整原件 PDF"
+            "zh": "法院合理使用裁定书完整原件 PDF",
+            "ja": "裁判所命令全文 PDF（Bartz v. Anthropic PBC）"
           },
           "type": "pdf"
         }
@@ -2686,21 +3125,24 @@
         {
           "label": {
             "en": "Court Order on Fair Use (Original PDF)",
-            "zh": "法院合理使用裁定书原件 PDF"
+            "zh": "法院合理使用裁定书原件 PDF",
+            "ja": "フェアユースに関する裁判所命令（元の PDF）"
           },
           "url": "https://ipmanagement.harnessip.com/wp-content/uploads/2025/09/Anthropic-ORDER-ON-FAIR-USE.pdf"
         },
         {
           "label": {
             "en": "AP",
-            "zh": "AP 原文出处"
+            "zh": "AP 原文出处",
+            "ja": "AP"
           },
           "url": "https://apnews.com/article/anthropic-ai-fair-use-copyright-pirated-libraries-1e5cece51c2e4bd0bb21d94de2abb035"
         },
         {
           "label": {
             "en": "Authors Guild",
-            "zh": "Authors Guild 原文出处"
+            "zh": "Authors Guild 原文出处",
+            "ja": "Authors Guild"
           },
           "url": "https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/"
         }
@@ -2719,15 +3161,18 @@
       },
       "to": {
         "en": "Public Docket · Order on Fair Use (p. 3)",
-        "zh": "公开法院卷宗 · 合理使用裁定书第 3 页"
+        "zh": "公开法院卷宗 · 合理使用裁定书第 3 页",
+        "ja": "公開記録 · フェアユースに関する命令（3ページ）"
       },
       "subject": {
         "en": "Order on Fair Use (p. 3): Over 7 million pirated book copies downloaded from Books3, LibGen & PiLiMi",
-        "zh": "联邦法院裁定书（第 3 页）：Anthropic 从 Books3、LibGen 与 PiLiMi 下载超 700 万份盗版书籍"
+        "zh": "联邦法院裁定书（第 3 页）：Anthropic 从 Books3、LibGen 与 PiLiMi 下载超 700 万份盗版书籍",
+        "ja": "フェアユースに関する命令（3ページ）：Books3、LibGen、PiLiMi からダウンロードされた700万部を超える海賊版書籍"
       },
       "snippet": {
         "en": "Court findings detail 196,640 books from Books3, at least five million copies from LibGen (June 2021), and at least two million copies from PiLiMi (July 2022) — over seven million copies in total.",
-        "zh": "裁定书第 3 页第 1–15 行记录：196,640 本来自 Books3，2021 年 6 月从 LibGen 下载至少 500 万份，2022 年 7 月从 PiLiMi 下载至少 200 万份，总计超过 700 万份。"
+        "zh": "裁定书第 3 页第 1–15 行记录：196,640 本来自 Books3，2021 年 6 月从 LibGen 下载至少 500 万份，2022 年 7 月从 PiLiMi 下载至少 200 万份，总计超过 700 万份。",
+        "ja": "裁判所の認定では、Books3 からの196,640冊、LibGen から少なくとも500万部（2021年6月）、PiLiMi から少なくとも200万部（2022年7月）が詳述され、合計で700万部を超える。"
       },
       "body": {
         "en": [
@@ -2743,6 +3188,13 @@
           "• 2021 年 6 月从影子图书馆 LibGen 下载至少 500 万份书籍副本（at least five million copies）。",
           "• 2022 年 7 月从盗版镜像站 PiLiMi 下载至少 200 万份书籍副本（at least two million copies）。",
           "• 合计下载超过 700 万份盗版书籍副本（over seven million copies of books）。"
+        ],
+        "ja": [
+          "William Alsup 判事のフェアユースに関する命令の3ページ、1～15行目は、Anthropic による海賊版書籍ダウンロードの規模と時系列を列挙している：",
+          "• Books3 データセットから入手した196,640冊の書籍。",
+          "• 2021年6月に Library Genesis（LibGen）からダウンロードされた少なくとも500万部。",
+          "• 2022年7月に Pirate Library Mirror（PiLiMi）からダウンロードされた少なくとも200万部。",
+          "• 合計で、Anthropic はシャドウライブラリから700万部を超える書籍を蓄積した。"
         ]
       },
       "quotes": [
@@ -2756,7 +3208,8 @@
           "path": "evidence/legal/2_court_order_p3.png",
           "label": {
             "en": "Order on Fair Use — Page 3 (Lines 1–15, highlighted)",
-            "zh": "法院合理使用裁定书 — 第 3 页（第 1–15 行标黄原件）"
+            "zh": "法院合理使用裁定书 — 第 3 页（第 1–15 行标黄原件）",
+            "ja": "フェアユースに関する命令 — 3ページ（1～15行、ハイライト付き）"
           },
           "type": "image"
         }
@@ -2765,21 +3218,24 @@
         {
           "label": {
             "en": "Court Order on Fair Use (Original PDF)",
-            "zh": "法院合理使用裁定书原件 PDF"
+            "zh": "法院合理使用裁定书原件 PDF",
+            "ja": "フェアユースに関する裁判所命令（元の PDF）"
           },
           "url": "https://ipmanagement.harnessip.com/wp-content/uploads/2025/09/Anthropic-ORDER-ON-FAIR-USE.pdf"
         },
         {
           "label": {
             "en": "AP",
-            "zh": "AP 原文出处"
+            "zh": "AP 原文出处",
+            "ja": "AP"
           },
           "url": "https://apnews.com/article/anthropic-ai-fair-use-copyright-pirated-libraries-1e5cece51c2e4bd0bb21d94de2abb035"
         },
         {
           "label": {
             "en": "Authors Guild",
-            "zh": "Authors Guild 原文出处"
+            "zh": "Authors Guild 原文出处",
+            "ja": "Authors Guild"
           },
           "url": "https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/"
         }
@@ -2798,15 +3254,18 @@
       },
       "to": {
         "en": "Web Platforms & Content Creators",
-        "zh": "互联网平台与内容创作者"
+        "zh": "互联网平台与内容创作者",
+        "ja": "Web プラットフォームおよびコンテンツクリエイター"
       },
       "subject": {
         "en": "Reddit Sues Anthropic: Alleging Bots Kept Scraping After Promising to Stop",
-        "zh": "Reddit 起诉 Anthropic：指控其嘴上答应停爬、背地继续狂抓用户发帖用于训练 Claude"
+        "zh": "Reddit 起诉 Anthropic：指控其嘴上答应停爬、背地继续狂抓用户发帖用于训练 Claude",
+        "ja": "Reddit が Anthropic を提訴：停止を約束した後もボットがスクレイピングを続けたと主張"
       },
       "snippet": {
         "en": "Reddit sued Anthropic for breach of contract and unfair competition, alleging Claude bots continued hammering Reddit after Anthropic claimed it had stopped.",
-        "zh": "Reddit 正式将 Anthropic 告上法庭，指控其爬虫在承诺停止抓取后依然持续高频访问 Reddit，未经授权使用海量用户帖训练模型。"
+        "zh": "Reddit 正式将 Anthropic 告上法庭，指控其爬虫在承诺停止抓取后依然持续高频访问 Reddit，未经授权使用海量用户帖训练模型。",
+        "ja": "Reddit は契約違反と不公正競争で Anthropic を提訴し、Anthropic が停止したと主張した後も Claude ボットが Reddit を叩き続けたと主張した。"
       },
       "body": {
         "en": [
@@ -2816,6 +3275,10 @@
         "zh": [
           "Reddit 向法院起诉 Anthropic，指控其在公开声称已停止抓取后，旗下爬虫仍持续高频扫描 Reddit 页面并未经许可将用户发帖用于训练 Claude。",
           "与作家版权案不同，Reddit 直接以违约、非法抓取和破坏用户隐私承诺为切入点提起诉讼。"
+        ],
+        "ja": [
+          "Reddit は Anthropic に対して訴訟を起こし、同社が Reddit を学習パイプラインからブロックしたと主張した後も、Anthropic の自動クローラーが許可なく Reddit の投稿をスクレイピングし続けたと主張した。",
+          "書籍の著作権訴訟とは異なり、Reddit は契約違反、違法なスクレイピング、ユーザープライバシーへのコミットメントを中心に主張を組み立てた。"
         ]
       },
       "quotes": [
@@ -2827,14 +3290,16 @@
         {
           "label": {
             "en": "Reuters",
-            "zh": "Reuters 原文出处"
+            "zh": "Reuters 原文出处",
+            "ja": "Reuters"
           },
           "url": "https://www.reuters.com/business/reddit-sues-ai-startup-anthropic-allegedly-using-data-without-permission-2025-06-04/"
         },
         {
           "label": {
             "en": "AP",
-            "zh": "AP 原文出处"
+            "zh": "AP 原文出处",
+            "ja": "AP"
           },
           "url": "https://apnews.com/article/reddit-sues-ai-company-anthropic-claude-chatbot-f5ea042beb253a3f05a091e70531692d"
         }
@@ -2853,15 +3318,18 @@
       },
       "to": {
         "en": "AI IDE Ecosystem",
-        "zh": "AI 编程工具生态"
+        "zh": "AI 编程工具生态",
+        "ja": "AI IDE エコシステム"
       },
       "subject": {
         "en": "Windsurf Throttled Overnight as OpenAI Acquisition Rumors Swirl",
-        "zh": "收购传闻一出即断供：Anthropic 几乎零预警大幅削减 Windsurf 的 Claude 一手调用额度"
+        "zh": "收购传闻一出即断供：Anthropic 几乎零预警大幅削减 Windsurf 的 Claude 一手调用额度",
+        "ja": "OpenAI による買収の噂が渦巻く中、Windsurf が一夜で絞られる"
       },
       "snippet": {
         "en": "Windsurf reported Anthropic slashed its direct Claude access with almost no notice amid OpenAI buyout talks; co-founder Jared Kaplan said it would be 'odd' to sell Claude to OpenAI.",
-        "zh": "在 OpenAI 拟收购 Windsurf 的风声传出之际，Anthropic 几乎未提前预警便大幅削减 Windsurf 的直连权限；联创 Jared Kaplan 坦言“把 Claude 卖给 OpenAI 会很奇怪”。"
+        "zh": "在 OpenAI 拟收购 Windsurf 的风声传出之际，Anthropic 几乎未提前预警便大幅削减 Windsurf 的直连权限；联创 Jared Kaplan 坦言“把 Claude 卖给 OpenAI 会很奇怪”。",
+        "ja": "Windsurf は、OpenAI による買収交渉の中で、Anthropic がほとんど予告なく直接の Claude アクセスを削減したと報告した。共同創業者 Jared Kaplan は、Claude を OpenAI に売るのは「odd」だと述べた。"
       },
       "body": {
         "en": [
@@ -2871,6 +3339,10 @@
         "zh": [
           "就在 OpenAI 洽谈收购 Windsurf 的消息流传之际，Windsurf 公开表示 Anthropic 在几乎没有预警的情况下大幅削减了其 Claude 一手模型配额。",
           "Anthropic 联合创始人 Jared Kaplan 随后受访直言“把 Claude 卖给 OpenAI 会很奇怪”，几乎公开坐实了此次断供的竞争考量。"
+        ],
+        "ja": [
+          "AI コーディング IDE の Windsurf は、OpenAI による買収の報道が流れるちょうどその時期に、Anthropic が最小限の警告でファーストパーティの Claude モデルの容量を突然削減したことを明らかにした。",
+          "Anthropic の共同創業者 Jared Kaplan は後に、「私たちが Claude を OpenAI に売るのは odd だろう」と述べ、突然の絞り込みの背後にある戦略的計算を確認した。"
         ]
       },
       "quotes": [
@@ -2881,14 +3353,16 @@
         {
           "label": {
             "en": "TechCrunch",
-            "zh": "TechCrunch 原文出处"
+            "zh": "TechCrunch 原文出处",
+            "ja": "TechCrunch"
           },
           "url": "https://techcrunch.com/2025/06/03/windsurf-says-anthropic-is-limiting-its-direct-access-to-claude-ai-models/"
         },
         {
           "label": {
             "en": "TechCrunch",
-            "zh": "TechCrunch 原文出处"
+            "zh": "TechCrunch 原文出处",
+            "ja": "TechCrunch"
           },
           "url": "https://techcrunch.com/2025/06/05/anthropic-co-founder-on-cutting-access-to-windsurf-it-would-be-odd-for-us-to-sell-claude-to-openai/"
         }
@@ -2907,15 +3381,18 @@
       },
       "to": {
         "en": "Federal Court & Legal Bar",
-        "zh": "联邦法院与法律界"
+        "zh": "联邦法院与法律界",
+        "ja": "連邦裁判所および法曹界"
       },
       "subject": {
         "en": "Courtroom Irony: Anthropic's Lawyers Admit Claude Hallucinated a Fake Citation in Its Own Lawsuit",
-        "zh": "法庭现眼：在音乐版权案中，Anthropic 律师被迫承认 Claude 在自家专家报告里编造了假引文"
+        "zh": "法庭现眼：在音乐版权案中，Anthropic 律师被迫承认 Claude 在自家专家报告里编造了假引文",
+        "ja": "法廷の皮肉：Anthropic の弁護士が、自社の訴訟で Claude が偽の引用をハルシネーションしたと認める"
       },
       "snippet": {
         "en": "In the music-publishers copyright suit, Anthropic's legal team had to apologize after Claude hallucinated a citation in a filed expert report.",
-        "zh": "在音乐出版商起诉 Anthropic 案中，Anthropic 律师团不得不向法庭认错：他们提交的专家报告里竟夹杂了 Claude 自己编造的虚假引文。"
+        "zh": "在音乐出版商起诉 Anthropic 案中，Anthropic 律师团不得不向法庭认错：他们提交的专家报告里竟夹杂了 Claude 自己编造的虚假引文。",
+        "ja": "音楽出版社による著作権訴訟で、Anthropic の法務チームは、提出された専門家報告書の中で Claude が引用をハルシネーションした後、謝罪しなければならなかった。"
       },
       "body": {
         "en": [
@@ -2925,6 +3402,10 @@
         "zh": [
           "在环球音乐等出版商起诉 Anthropic 的版权诉讼中，Anthropic 自己的代理律师被迫向法官认错：一份提交给法院的专家报告中出现了由 Claude 凭空编造的虚假引文。",
           "自家模型在自家官司里现场“幻觉”，直接成了法庭上的经典反讽案例。"
+        ],
+        "ja": [
+          "大手音楽出版社が提起した継続中の著作権訴訟で、Anthropic 自身の弁護士は、専門家提出書類の中で Claude が引用をハルシネーションしていたことを裁判所に認めなければならなかった。",
+          "この失態により、モデル自体の事実面での信頼性の低さが、そのメーカーに対する生きた法廷証拠となった。"
         ]
       },
       "quotes": [
@@ -2935,7 +3416,8 @@
         {
           "label": {
             "en": "Reuters",
-            "zh": "Reuters 原文出处"
+            "zh": "Reuters 原文出处",
+            "ja": "Reuters"
           },
           "url": "https://www.reuters.com/legal/legalindustry/anthropics-lawyers-take-blame-ai-hallucination-music-publishers-lawsuit-2025-05-15/"
         }
@@ -2954,15 +3436,18 @@
       },
       "to": {
         "en": "U.S. District Court (N.D. Cal.)",
-        "zh": "美国加州北区联邦地区法院"
+        "zh": "美国加州北区联邦地区法院",
+        "ja": "米国連邦地方裁判所（カリフォルニア州北部地区）"
       },
       "subject": {
         "en": "Class Action Filed: Authors Sue Anthropic Over Training Claude on Shadow Libraries",
-        "zh": "盗版书集体诉讼打响：三位作家起诉 Anthropic 从影子图书馆批量盗书训练 Claude"
+        "zh": "盗版书集体诉讼打响：三位作家起诉 Anthropic 从影子图书馆批量盗书训练 Claude",
+        "ja": "集団訴訟を提起：著者らがシャドウライブラリで Claude を学習させたとして Anthropic を提訴"
       },
       "snippet": {
         "en": "Authors Andrea Bartz, Charles Graeber, and Kirk Wallace Johnson filed the landmark class action accusing Anthropic of training Claude on pirated book libraries.",
-        "zh": "作家 Andrea Bartz、Charles Graeber 与 Kirk Wallace Johnson 发起里程碑式集体诉讼，指控 Anthropic 大规模抓取盗版书库喂给 Claude——这正是日后 15 亿美元天价和解的起点。"
+        "zh": "作家 Andrea Bartz、Charles Graeber 与 Kirk Wallace Johnson 发起里程碑式集体诉讼，指控 Anthropic 大规模抓取盗版书库喂给 Claude——这正是日后 15 亿美元天价和解的起点。",
+        "ja": "著者の Andrea Bartz、Charles Graeber、Kirk Wallace Johnson が、海賊版書籍ライブラリで Claude を学習させたと Anthropic を非難する画期的な集団訴訟を提起した。"
       },
       "body": {
         "en": [
@@ -2972,6 +3457,10 @@
         "zh": [
           "2024 年 8 月 20 日，作家 Andrea Bartz、Charles Graeber 与 Kirk Wallace Johnson 提起联邦集体诉讼，指控 Anthropic 从盗版影子图书馆批量下载书籍训练 Claude。",
           "这起诉讼直接引出了后来联邦法官写下“宁愿偷窃”的裁定书，并最终演变为 15 亿美元的版权和解大案。"
+        ],
+        "ja": [
+          "2024年8月20日、著者の Andrea Bartz、Charles Graeber、Kirk Wallace Johnson は、シャドウライブラリからの数十万冊の海賊版書籍で Claude を構築したと Anthropic を非難する連邦集団訴訟の訴状を提出した。",
+          "この訴訟は、フェアユース命令における司法的認定を引き起こし、最終的に15億ドルの和解に至った。"
         ]
       },
       "quotes": [
@@ -2983,14 +3472,16 @@
         {
           "label": {
             "en": "ClassAction.org",
-            "zh": "ClassAction.org 原文出处"
+            "zh": "ClassAction.org 原文出处",
+            "ja": "ClassAction.org"
           },
           "url": "https://www.classaction.org/media/bartz-et-al-v-anthropic-pbc_1.pdf"
         },
         {
           "label": {
             "en": "Authors Guild",
-            "zh": "Authors Guild 原文出处"
+            "zh": "Authors Guild 原文出处",
+            "ja": "Authors Guild"
           },
           "url": "https://authorsguild.org/advocacy/artificial-intelligence/what-authors-need-to-know-about-the-anthropic-settlement/"
         }
@@ -3009,15 +3500,18 @@
       },
       "to": {
         "en": "Independent Web Publishers",
-        "zh": "独立网站与站长"
+        "zh": "独立网站与站长",
+        "ja": "独立系 Web パブリッシャー"
       },
       "subject": {
         "en": "ClaudeBot Hammers iFixit ~1 Million Times in 24 Hours, Sparking Crawler Backlash",
-        "zh": "爬虫狂飙：ClaudeBot 一天猛刷 iFixit 近百万次，多家网站痛批其吃垮服务器带宽"
+        "zh": "爬虫狂飙：ClaudeBot 一天猛刷 iFixit 近百万次，多家网站痛批其吃垮服务器带宽",
+        "ja": "ClaudeBot が24時間で iFixit を約100万回叩き、クローラーへの反発を引き起こす"
       },
       "snippet": {
         "en": "iFixit reported Anthropic's ClaudeBot hit its servers nearly a million times in a single day, joining a wave of publishers complaining about aggressive scraping.",
-        "zh": "维修社区 iFixit 披露 Anthropic 爬虫 ClaudeBot 24 小时内狂刷其服务器近百万次，与多家独立站点一同控诉其无视带宽承载的掠夺式抓取。"
+        "zh": "维修社区 iFixit 披露 Anthropic 爬虫 ClaudeBot 24 小时内狂刷其服务器近百万次，与多家独立站点一同控诉其无视带宽承载的掠夺式抓取。",
+        "ja": "iFixit は、Anthropic の ClaudeBot が1日でそのサーバーをほぼ100万回叩いたと報告し、攻撃的なスクレイピングに不満を述べるパブリッシャーの波に加わった。"
       },
       "body": {
         "en": [
@@ -3027,6 +3521,10 @@
         "zh": [
           "知名维修网站 iFixit 曝光：Anthropic 的网络爬虫 ClaudeBot 在短短 24 小时内向其服务器发起约 100 万次请求，几乎拖垮站点带宽。",
           "多家独立网站也晒出类似的流量暴涨日志，质疑 Anthropic 所谓“遵守 robots.txt 规范”的说辞不过是亡羊补牢。"
+        ],
+        "ja": [
+          "修理ガイドサイト iFixit は、Anthropic の Web クローラーである ClaudeBot が1日でそのサーバーをおよそ100万回叩き、サイトのインフラに負担をかけたと明らかにした。",
+          "複数の独立系パブリッシャーが同様のトラフィックの洪水を報告し、クローラーがウェブサイトの境界を尊重するという Anthropic の主張に疑問を呈した。"
         ]
       },
       "quotes": [
@@ -3037,14 +3535,16 @@
         {
           "label": {
             "en": "The Verge",
-            "zh": "The Verge 原文出处"
+            "zh": "The Verge 原文出处",
+            "ja": "The Verge"
           },
           "url": "https://www.theverge.com/2024/7/25/24205943/anthropic-ai-web-crawler-claudebot-ifixit-scraping-training-data"
         },
         {
           "label": {
             "en": "Financial Times",
-            "zh": "Financial Times 原文出处"
+            "zh": "Financial Times 原文出处",
+            "ja": "Financial Times"
           },
           "url": "https://www.ft.com/content/73efca36-87c3-4d66-b849-71d7f9b62597"
         }
@@ -3063,15 +3563,18 @@
       },
       "to": {
         "en": "U.S. District Court (M.D. Tenn.)",
-        "zh": "美国田纳西中区联邦地区法院"
+        "zh": "美国田纳西中区联邦地区法院",
+        "ja": "米国連邦地方裁判所（テネシー州中部地区）"
       },
       "subject": {
         "en": "First Major Copyright Suit: Music Publishers Sue Anthropic Over Verbatim Song Lyrics",
-        "zh": "首场大型版权官司：环球音乐等出版商起诉 Anthropic 盗用歌词并可按需原样吐出"
+        "zh": "首场大型版权官司：环球音乐等出版商起诉 Anthropic 盗用歌词并可按需原样吐出",
+        "ja": "初の大規模著作権訴訟：音楽出版社が逐語的な歌詞をめぐり Anthropic を提訴"
       },
       "snippet": {
         "en": "Universal Music Group, Concord, and ABKCO sued Anthropic in October 2023, alleging Claude ingested copyrighted lyrics and reproduced them on demand.",
-        "zh": "2023 年 10 月，环球音乐、Concord 与 ABKCO 联手起诉 Anthropic，指控 Claude 未经授权吞下大量受版权保护的歌词并可应提示原样输出。"
+        "zh": "2023 年 10 月，环球音乐、Concord 与 ABKCO 联手起诉 Anthropic，指控 Claude 未经授权吞下大量受版权保护的歌词并可应提示原样输出。",
+        "ja": "Universal Music Group、Concord、ABKCO は2023年10月に Anthropic を提訴し、Claude が著作権のある歌詞を取り込み、要求に応じて再現したと主張した。"
       },
       "body": {
         "en": [
@@ -3081,6 +3584,10 @@
         "zh": [
           "2023 年 10 月，环球音乐、Concord 与 ABKCO 等音乐出版巨头在田纳西州联邦法院正式起诉 Anthropic，打响针对 Claude 的首场大型版权诉讼。",
           "诉状指控 Anthropic 未经许可抓取海量受版权保护的歌词，且 Claude 在用户提示下会一字不差地吐出原词。"
+        ],
+        "ja": [
+          "2023年10月、大手音楽出版社 Universal Music Group、Concord、ABKCO は、テネシー州の連邦裁判所で Anthropic に対して画期的な著作権侵害訴訟を提起した。",
+          "訴状は、Anthropic が許可なく著作権のある歌詞をスクレイピングし、プロンプトを与えられると Claude がそれらを逐語的に再現したと主張した。これは Constitutional AI にとって初の大規模な法廷での試練となった。"
         ]
       },
       "quotes": [
@@ -3092,14 +3599,16 @@
         {
           "label": {
             "en": "The Guardian",
-            "zh": "The Guardian 原文出处"
+            "zh": "The Guardian 原文出处",
+            "ja": "The Guardian"
           },
           "url": "https://www.theguardian.com/technology/2023/oct/19/music-lawsuit-ai-song-lyrics-anthropic"
         },
         {
           "label": {
             "en": "Justia",
-            "zh": "Justia 原文出处"
+            "zh": "Justia 原文出处",
+            "ja": "Justia"
           },
           "url": "https://dockets.justia.com/docket/tennessee/tnmdce/3%3A2023cv01092/96652"
         }

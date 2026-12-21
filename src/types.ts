@@ -1,10 +1,11 @@
-export type Locale = 'en' | 'zh'
+export type Locale = 'en' | 'zh' | 'ja'
 
 export type Topic = 'Policy' | 'Legal' | 'Reliability' | 'Quality' | 'Safety'
 
 export type Bilingual = {
   en: string
   zh: string
+  ja: string
 }
 
 export type Attachment = {
@@ -27,7 +28,7 @@ export type Thread = {
   to: Bilingual
   subject: Bilingual
   snippet: Bilingual
-  body: { en: string[]; zh: string[] }
+  body: { en: string[]; zh: string[]; ja: string[] }
   quotes: string[]
   attachments: Attachment[]
   sourceUrls: Array<{ label: Bilingual; url: string }>

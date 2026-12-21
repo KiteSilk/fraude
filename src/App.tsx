@@ -33,12 +33,12 @@ import type { Dataset, Locale, Thread } from './types'
 
 const data = dataset as Dataset
 const TOPIC_ORDER = ['Policy', 'Legal', 'Reliability', 'Quality', 'Safety'] as const
-const TOPIC_LABELS: Record<string, { en: string; zh: string }> = {
-  Policy: { en: 'Policy', zh: '政策与收费' },
-  Legal: { en: 'Legal', zh: '法律与版权' },
-  Reliability: { en: 'Reliability', zh: '宕机与稳定' },
-  Quality: { en: 'Quality', zh: '降智与质量' },
-  Safety: { en: 'Safety', zh: '安全与护栏' },
+const TOPIC_LABELS: Record<string, { en: string; zh: string; ja: string }> = {
+  Policy: { en: 'Policy', zh: '政策与收费', ja: 'ポリシーと料金' },
+  Legal: { en: 'Legal', zh: '法律与版权', ja: '法律と著作権' },
+  Reliability: { en: 'Reliability', zh: '宕机与稳定', ja: '障害と安定性' },
+  Quality: { en: 'Quality', zh: '降智与质量', ja: '品質の低下' },
+  Safety: { en: 'Safety', zh: '安全与护栏', ja: '安全とガードレール' },
 }
 const topicLabel = (name: string, lang: Locale) => TOPIC_LABELS[name]?.[lang] ?? name
 
@@ -82,6 +82,23 @@ const copy = {
     noAttachments: '该展品没有附件。', report: '报告更正或补充后续信息',
     switchToDark: '切换到黑夜模式', switchToLight: '切换到白天模式',
   },
+  ja: {
+    inbox: '受信箱', starred: '注目条目', primary: '一次資料', community: 'コミュニティ報告',
+    topics: 'トピック', people: '人物 / 送信者', submit: '証拠を提出', search: '証拠、送信者、引用を検索…',
+    allEvidence: '件の証拠', found: '件が該当', verified: '件のアーカイブ記録',
+    emptyTitle: '一致する証拠がありません', emptyBody: '別のビュー、トピック、送信者、または検索語をお試しください。',
+    back: '受信箱に戻る', from: '送信者', to: '宛先', date: '日付', quote: '英語原文の引用ハイライト',
+    narrative: '叙述', attachments: '添付ファイル', source: '出典', open: '原文を開く',
+    share: 'Xで共有', permalink: 'パーマリンクをコピー', copied: 'コピーしました', update: '更新を提出 / 問題を報告',
+    submitTitle: '受信箱に追加', submitBody: '構造化された GitHub Issue テンプレートを選択してください。マージされた Pull Request はこのアーカイブに自動的に同期されます。',
+    primaryOption: '一次証拠を提出', primaryHelp: '裁判所提出書類、公式通知、ポリシーページ、または一次資料。',
+    communityOption: 'コミュニティ報告を提出', communityHelp: '個人的な報告、アカウント停止、研究のブロック、開発者のフィードバック。',
+    close: '閉じる', menu: 'ナビゲーションを開く', lightbox: '証拠プレビュー', previous: '前の画像', next: '次の画像',
+    openGithub: 'GitHub を開く', addNew: '一次証拠または個人的な報告は、誰でも提出できます。',
+    addNewBody: '出典リンクまたは秘匿処理済みの資料を添えて、GitHub Issue を提出してください。レビューと PR のマージ後、サイトに自動的に同期されます。',
+    noAttachments: 'この展示資料には添付ファイルがありません。', report: '訂正を報告 / 続報を追加',
+    switchToDark: 'ダークモードに切り替える', switchToLight: 'ライトモードに切り替える',
+  },
 } as const
 
 type Copy = { [Key in keyof typeof copy.en]: string }
@@ -106,12 +123,15 @@ function getInitialThemePreference(): ThemePreference {
 
 function getInitialLocale(): Locale {
   const query = new URLSearchParams(window.location.search).get('lang')
-  if (query === 'zh' || query === 'en') return query
+  if (query === 'zh' || query === 'en' || query === 'ja') return query
   try {
     const stored = window.localStorage.getItem('fraude:lang')
-    if (stored === 'zh' || stored === 'en') return stored
+    if (stored === 'zh' || stored === 'en' || stored === 'ja') return stored
   } catch { /* Private browsing can disable storage. */ }
-  return navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en'
+  const navLang = navigator.language.toLowerCase()
+  if (navLang.startsWith('zh')) return 'zh'
+  if (navLang.startsWith('ja')) return 'ja'
+  return 'en'
 }
 
 function assetUrl(path: string) {
@@ -120,7 +140,7 @@ function assetUrl(path: string) {
 }
 
 function formatDate(date: string, locale: Locale) {
-  return new Intl.DateTimeFormat(locale === 'zh' ? 'zh-CN' : 'en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(`${date}T12:00:00`))
+  return new Intl.DateTimeFormat(locale === 'zh' ? 'zh-CN' : locale === 'ja' ? 'ja-JP' : 'en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(`${date}T12:00:00`))
 }
 
 function categoryClass(category: Thread['category']) {
@@ -163,7 +183,7 @@ function App() {
       const matchesView = view === 'inbox' || (view === 'starred' ? thread.starred : view === 'primary' ? thread.category === 'Primary Source' : thread.category === 'Community Report')
       const matchesTopic = topic === 'All' || thread.topic === topic
       const matchesSender = sender === 'All' || thread.from.handle === sender
-      const haystack = [thread.exhibitNumber, thread.from.name, thread.from.handle, thread.category, thread.topic, thread.subject.en, thread.subject.zh, thread.snippet.en, thread.snippet.zh, ...thread.body.en, ...thread.body.zh, ...thread.quotes].join(' ').toLowerCase()
+      const haystack = [thread.exhibitNumber, thread.from.name, thread.from.handle, thread.category, thread.topic, thread.subject.en, thread.subject.zh, thread.subject.ja, thread.snippet.en, thread.snippet.zh, thread.snippet.ja, ...thread.body.en, ...thread.body.zh, ...thread.body.ja, ...thread.quotes].join(' ').toLowerCase()
       return matchesView && matchesTopic && matchesSender && (!normalizedQuery || haystack.includes(normalizedQuery))
     })
   }, [query, sender, topic, view])
@@ -198,8 +218,8 @@ function App() {
     const url = new URL(window.location.href)
     url.searchParams.set('lang', locale)
     window.history.replaceState({}, '', url)
-    document.documentElement.lang = locale === 'zh' ? 'zh-CN' : 'en'
-    document.title = locale === 'zh' ? 'Fraude · Anthropic 耻辱柱' : 'Fraude · Anthropic Wall of Shame'
+    document.documentElement.lang = locale === 'zh' ? 'zh-CN' : locale === 'ja' ? 'ja' : 'en'
+    document.title = locale === 'zh' ? 'Fraude · Anthropic 耻辱柱' : locale === 'ja' ? 'Fraude · Anthropic 恥辱の柱' : 'Fraude · Anthropic Wall of Shame'
   }, [locale])
 
   useEffect(() => {
@@ -300,6 +320,7 @@ function App() {
             <div className="lang-switch" aria-label="Language selector">
               <button className={`lang-button tone-focus ${locale === 'en' ? 'active' : ''}`} onClick={() => chooseLocale('en')} aria-pressed={locale === 'en'}>EN</button>
               <button className={`lang-button tone-focus ${locale === 'zh' ? 'active' : ''}`} onClick={() => chooseLocale('zh')} aria-pressed={locale === 'zh'}>中文</button>
+              <button className={`lang-button tone-focus ${locale === 'ja' ? 'active' : ''}`} onClick={() => chooseLocale('ja')} aria-pressed={locale === 'ja'}>日本語</button>
             </div>
             <button
               type="button"
@@ -316,14 +337,14 @@ function App() {
         </div>
       </header>
 
-      <section className="stats-bar" aria-label={locale === 'zh' ? '归档统计' : 'Archive statistics'}>
+      <section className="stats-bar" aria-label={locale === 'zh' ? '归档统计' : locale === 'ja' ? 'アーカイブ統計' : 'Archive statistics'}>
         <div className="stats-bar-inner">
           <div className="stat-item">
-            <span className="stat-label">{locale === 'zh' ? '时间跨度' : 'Time span'}</span>
+            <span className="stat-label">{locale === 'zh' ? '时间跨度' : locale === 'ja' ? '対象期間' : 'Time span'}</span>
             <strong className="stat-value mono">{data.project.timeSpan || '2023.10 – 2026.12'}</strong>
           </div>
           <button className={'stat-item stat-button tone-focus ' + (view === 'inbox' && topic === 'All' ? 'active' : '')} onClick={() => chooseView('inbox')}>
-            <span className="stat-label">{locale === 'zh' ? '归档总数' : 'Total archived'}</span>
+            <span className="stat-label">{locale === 'zh' ? '归档总数' : locale === 'ja' ? 'アーカイブ総数' : 'Total archived'}</span>
             <strong className="stat-value mono">{data.threads.length}</strong>
           </button>
           <button className={'stat-item stat-button tone-focus ' + (view === 'primary' ? 'active' : '')} onClick={() => chooseView('primary')}>
@@ -350,7 +371,7 @@ function App() {
         <aside id="archive-sidebar" className={`sidebar ${mobileOpen ? 'open' : ''}`}>
           <button className="compose-button tone-focus" onClick={openSubmit}><MessageSquarePlus size={17} />{t.submit}</button>
           <nav className="sidebar-section" aria-label="Mailbox views">
-            <span className="sidebar-heading">{locale === 'zh' ? '视图' : 'Views'}</span>
+            <span className="sidebar-heading">{locale === 'zh' ? '视图' : locale === 'ja' ? 'ビュー' : 'Views'}</span>
             <NavButton icon={<Inbox size={16} />} label={t.inbox} count={data.threads.length} active={view === 'inbox'} onClick={() => chooseView('inbox')} />
             <NavButton icon={<Star size={16} />} label={t.starred} count={featuredCount} active={view === 'starred'} onClick={() => chooseView('starred')} />
             <NavButton icon={<BookOpen size={16} />} label={t.primary} count={primaryCount} active={view === 'primary'} onClick={() => chooseView('primary')} />
@@ -358,16 +379,16 @@ function App() {
           </nav>
           <nav className="sidebar-section" aria-label={t.topics}>
             <span className="sidebar-heading">{t.topics}</span>
-            {topics.map((item) => <NavButton key={item} icon={<Tag size={15} />} label={item === 'All' ? (locale === 'zh' ? '全部标签' : 'All labels') : topicLabel(item, locale)} count={item === 'All' ? data.threads.length : topicCounts[item]} active={topic === item} onClick={() => chooseTopic(item)} />)}
+            {topics.map((item) => <NavButton key={item} icon={<Tag size={15} />} label={item === 'All' ? (locale === 'zh' ? '全部标签' : locale === 'ja' ? 'すべてのラベル' : 'All labels') : topicLabel(item, locale)} count={item === 'All' ? data.threads.length : topicCounts[item]} active={topic === item} onClick={() => chooseTopic(item)} />)}
           </nav>
           <div className="sidebar-section">
             <span className="sidebar-heading">{t.people}</span>
             <div className="people-list">
-              <button className={`person-chip tone-focus ${sender === 'All' ? 'active' : ''}`} onClick={() => chooseSender('All')}>{locale === 'zh' ? '全部' : 'All'}</button>
+              <button className={`person-chip tone-focus ${sender === 'All' ? 'active' : ''}`} onClick={() => chooseSender('All')}>{locale === 'zh' ? '全部' : locale === 'ja' ? 'すべて' : 'All'}</button>
               {senders.map((person) => <button key={person.handle} className={`person-chip tone-focus ${sender === person.handle ? 'active' : ''}`} onClick={() => chooseSender(person.handle)}>{person.handle}</button>)}
             </div>
           </div>
-          <div className="sidebar-note"><strong><ShieldCheck size={14} style={{ verticalAlign: 'text-bottom', marginRight: 5 }} />{locale === 'zh' ? '档案说明' : 'About the archive'}</strong>{locale === 'zh' ? '星标由维护者标记。社区反馈仅代表当事人陈述。' : 'Stars are editorial picks. Community reports reflect their authors’ accounts.'}</div>
+          <div className="sidebar-note"><strong><ShieldCheck size={14} style={{ verticalAlign: 'text-bottom', marginRight: 5 }} />{locale === 'zh' ? '档案说明' : locale === 'ja' ? 'このアーカイブについて' : 'About the archive'}</strong>{locale === 'zh' ? '星标由维护者标记。社区反馈仅代表当事人陈述。' : locale === 'ja' ? 'スターはメンテナによる選定です。コミュニティ報告は投稿者本人の申述に基づきます。' : 'Stars are editorial picks. Community reports reflect their authors’ accounts.'}</div>
         </aside>
 
         <main className="main-panel">
@@ -420,18 +441,18 @@ function NavButton({ icon, label, count, active, onClick }: { icon: React.ReactN
 
 function InboxList({ threads, locale, t, selectedId, view, topic, onOpen }: { threads: Thread[]; locale: Locale; t: Copy; selectedId: string | null; view: View; topic: string; onOpen: (thread: Thread) => void }) {
   const viewLabel = view === 'starred' ? t.starred : view === 'primary' ? t.primary : view === 'community' ? t.community : topic !== 'All' ? topicLabel(topic, locale) : t.inbox
-  return <><div className="inbox-toolbar"><div className="toolbar-title"><h1>{viewLabel}</h1><span className="toolbar-count">{threads.length} {threads.length === 1 ? t.found : t.allEvidence}</span></div></div>{threads.length ? <div className="thread-list">{threads.map((thread) => <button key={thread.id} className={`thread-row tone-focus ${selectedId === thread.id ? 'selected' : ''}`} onClick={() => onOpen(thread)}><span className="featured-mark">{thread.starred && <Star size={18} fill="currentColor" role="img" aria-label={t.starred} />}</span><span className="sender-block"><span className="sender-name">{thread.from.name}</span><span className="sender-handle">{thread.from.handle}</span></span><span className="subject-block"><span className="row-badges"><span className="badge exhibit">{thread.exhibitNumber}</span><span className={`badge ${categoryClass(thread.category)}`}>{locale === 'zh' ? thread.category === 'Primary Source' ? '一手原件' : '社区反馈' : thread.category}</span><span className="badge">{topicLabel(thread.topic, locale)}</span></span><span className="subject-line">{thread.subject[locale]}</span><span className="snippet-line">{thread.snippet[locale]}</span>{thread.attachments.length > 0 && <span className="attachment-chip"><Archive size={11} />{thread.attachments.length} {locale === 'zh' ? '个附件' : thread.attachments.length === 1 ? 'attachment' : 'attachments'}</span>}</span><span className="date-block">{formatDate(thread.date, locale)}</span></button>)}</div> : <div className="empty-state"><CircleHelp size={34} /><div><h2>{t.emptyTitle}</h2><p>{t.emptyBody}</p></div></div>}</>
+  return <><div className="inbox-toolbar"><div className="toolbar-title"><h1>{viewLabel}</h1><span className="toolbar-count">{threads.length} {threads.length === 1 ? t.found : t.allEvidence}</span></div></div>{threads.length ? <div className="thread-list">{threads.map((thread) => <button key={thread.id} className={`thread-row tone-focus ${selectedId === thread.id ? 'selected' : ''}`} onClick={() => onOpen(thread)}><span className="featured-mark">{thread.starred && <Star size={18} fill="currentColor" role="img" aria-label={t.starred} />}</span><span className="sender-block"><span className="sender-name">{thread.from.name}</span><span className="sender-handle">{thread.from.handle}</span></span><span className="subject-block"><span className="row-badges"><span className="badge exhibit">{thread.exhibitNumber}</span><span className={`badge ${categoryClass(thread.category)}`}>{locale === 'zh' ? thread.category === 'Primary Source' ? '一手原件' : '社区反馈' : locale === 'ja' ? thread.category === 'Primary Source' ? '一次資料' : 'コミュニティ報告' : thread.category}</span><span className="badge">{topicLabel(thread.topic, locale)}</span></span><span className="subject-line">{thread.subject[locale]}</span><span className="snippet-line">{thread.snippet[locale]}</span>{thread.attachments.length > 0 && <span className="attachment-chip"><Archive size={11} />{thread.attachments.length} {locale === 'zh' ? '个附件' : locale === 'ja' ? '件の添付ファイル' : thread.attachments.length === 1 ? 'attachment' : 'attachments'}</span>}</span><span className="date-block">{formatDate(thread.date, locale)}</span></button>)}</div> : <div className="empty-state"><CircleHelp size={34} /><div><h2>{t.emptyTitle}</h2><p>{t.emptyBody}</p></div></div>}</>
 }
 
 function ThreadDetail({ thread, locale, t, onBack, onCopy, copied, onLightbox }: { thread: Thread; locale: Locale; t: Copy; onBack: () => void; onCopy: () => void; copied: boolean; onLightbox: (index: number) => void }) {
   const correctionUrl = `${communityIssueUrl}&title=${encodeURIComponent(`[Community report] ${thread.exhibitNumber} (${thread.id}) `)}`
   const imageAttachments = thread.attachments.filter((attachment) => attachment.type === 'image')
   const shareUrl = `https://x.com/intent/post?text=${encodeURIComponent(`${thread.exhibitNumber}: ${thread.subject[locale]}`)}&url=${encodeURIComponent(`${window.location.origin}${window.location.pathname}?lang=${locale}#${thread.id}`)}`
-  return <article className="detail-panel"><button className="back-link tone-focus" onClick={onBack}><ArrowLeft size={16} />{t.back}</button><div className="detail-header"><div><div className="detail-kicker">{thread.starred && <span className="badge featured"><Star size={13} fill="currentColor" aria-hidden="true" />{t.starred}</span>}<span className="badge exhibit">{thread.exhibitNumber}</span><span className={`badge ${categoryClass(thread.category)}`}>{locale === 'zh' ? thread.category === 'Primary Source' ? '一手原件' : '社区反馈' : thread.category}</span><span className="badge">{topicLabel(thread.topic, locale)}</span></div><h1 className="detail-title">{thread.subject[locale]}</h1></div><div className="detail-actions"><a className="detail-action tone-focus" href={shareUrl} target="_blank" rel="noreferrer"><Share2 size={15} />{t.share}</a><button className="detail-action tone-focus" onClick={onCopy}><Clipboard size={15} />{copied ? t.copied : t.permalink}</button></div></div><div className="detail-meta"><div><div className="meta-label">{t.from}</div><div className="meta-value">{thread.from.name}<br /><span className="meta-value subtle">{thread.from.handle}</span></div></div><div><div className="meta-label">{t.to}</div><div className="meta-value">{thread.to[locale]}</div></div><div><div className="meta-label">{t.date}</div><div className="meta-value subtle">{formatDate(thread.date, locale)}</div></div></div><section className="evidence-section"><h2 className="section-title"><Hash size={17} />{t.quote}</h2><div className="quote-box">{thread.quotes.map((quote) => <div className="quote-row" key={quote}>{quote}</div>)}</div></section><section className="evidence-section"><h2 className="section-title"><Mail size={17} />{t.narrative}</h2><div className="body-copy">{thread.body[locale].map((paragraph, index) => <p key={`${thread.id}-body-${index}`}>{paragraph}</p>)}</div></section><section className="evidence-section"><h2 className="section-title"><Archive size={17} />{t.attachments} <span className="toolbar-count">{thread.attachments.length}</span></h2>{thread.attachments.length ? <div className="gallery">{thread.attachments.map((attachment) => attachment.type === 'image' ? <div className="attachment-card" key={attachment.path}><button className="image-button tone-focus" onClick={() => onLightbox(imageAttachments.findIndex((item) => item.path === attachment.path))} aria-label={`${t.open}: ${attachment.label[locale]}`}><img className="attachment-image" src={assetUrl(attachment.path)} alt={attachment.label[locale]} /></button><div className="attachment-caption"><BookOpen size={14} />{attachment.label[locale]}</div></div> : <div className="attachment-card" key={attachment.path}><a className="pdf-attachment tone-focus" href={assetUrl(attachment.path)} target="_blank" rel="noreferrer"><span className="pdf-icon"><FileText size={20} /></span><span className="pdf-copy"><strong>{attachment.label[locale]}</strong><span>PDF · {t.open}</span></span><ExternalLink size={15} color="var(--tone-ink-muted)" /></a></div>)}</div> : <p className="meta-value subtle">{t.noAttachments}</p>}</section><section className="evidence-section"><h2 className="section-title"><Link2 size={17} />{t.source}</h2><div className="source-list">{thread.sourceUrls.map((source) => <a className="source-link tone-focus" href={source.url} target="_blank" rel="noreferrer" key={source.url}><ExternalLink size={14} /><span><span>{source.label[locale]}</span><span className="source-url">{source.url}</span></span></a>)}</div></section><div className="detail-footer"><span>{thread.exhibitNumber} · {topicLabel(thread.topic, locale)}</span><a href={correctionUrl} target="_blank" rel="noreferrer">{t.report} <ArrowRight size={13} style={{ verticalAlign: 'text-bottom' }} /></a></div></article>
+  return <article className="detail-panel"><button className="back-link tone-focus" onClick={onBack}><ArrowLeft size={16} />{t.back}</button><div className="detail-header"><div><div className="detail-kicker">{thread.starred && <span className="badge featured"><Star size={13} fill="currentColor" aria-hidden="true" />{t.starred}</span>}<span className="badge exhibit">{thread.exhibitNumber}</span><span className={`badge ${categoryClass(thread.category)}`}>{locale === 'zh' ? thread.category === 'Primary Source' ? '一手原件' : '社区反馈' : locale === 'ja' ? thread.category === 'Primary Source' ? '一次資料' : 'コミュニティ報告' : thread.category}</span><span className="badge">{topicLabel(thread.topic, locale)}</span></div><h1 className="detail-title">{thread.subject[locale]}</h1></div><div className="detail-actions"><a className="detail-action tone-focus" href={shareUrl} target="_blank" rel="noreferrer"><Share2 size={15} />{t.share}</a><button className="detail-action tone-focus" onClick={onCopy}><Clipboard size={15} />{copied ? t.copied : t.permalink}</button></div></div><div className="detail-meta"><div><div className="meta-label">{t.from}</div><div className="meta-value">{thread.from.name}<br /><span className="meta-value subtle">{thread.from.handle}</span></div></div><div><div className="meta-label">{t.to}</div><div className="meta-value">{thread.to[locale]}</div></div><div><div className="meta-label">{t.date}</div><div className="meta-value subtle">{formatDate(thread.date, locale)}</div></div></div><section className="evidence-section"><h2 className="section-title"><Hash size={17} />{t.quote}</h2><div className="quote-box">{thread.quotes.map((quote) => <div className="quote-row" key={quote}>{quote}</div>)}</div></section><section className="evidence-section"><h2 className="section-title"><Mail size={17} />{t.narrative}</h2><div className="body-copy">{thread.body[locale].map((paragraph, index) => <p key={`${thread.id}-body-${index}`}>{paragraph}</p>)}</div></section><section className="evidence-section"><h2 className="section-title"><Archive size={17} />{t.attachments} <span className="toolbar-count">{thread.attachments.length}</span></h2>{thread.attachments.length ? <div className="gallery">{thread.attachments.map((attachment) => attachment.type === 'image' ? <div className="attachment-card" key={attachment.path}><button className="image-button tone-focus" onClick={() => onLightbox(imageAttachments.findIndex((item) => item.path === attachment.path))} aria-label={`${t.open}: ${attachment.label[locale]}`}><img className="attachment-image" src={assetUrl(attachment.path)} alt={attachment.label[locale]} /></button><div className="attachment-caption"><BookOpen size={14} />{attachment.label[locale]}</div></div> : <div className="attachment-card" key={attachment.path}><a className="pdf-attachment tone-focus" href={assetUrl(attachment.path)} target="_blank" rel="noreferrer"><span className="pdf-icon"><FileText size={20} /></span><span className="pdf-copy"><strong>{attachment.label[locale]}</strong><span>PDF · {t.open}</span></span><ExternalLink size={15} color="var(--tone-ink-muted)" /></a></div>)}</div> : <p className="meta-value subtle">{t.noAttachments}</p>}</section><section className="evidence-section"><h2 className="section-title"><Link2 size={17} />{t.source}</h2><div className="source-list">{thread.sourceUrls.map((source) => <a className="source-link tone-focus" href={source.url} target="_blank" rel="noreferrer" key={source.url}><ExternalLink size={14} /><span><span>{source.label[locale]}</span><span className="source-url">{source.url}</span></span></a>)}</div></section><div className="detail-footer"><span>{thread.exhibitNumber} · {topicLabel(thread.topic, locale)}</span><a href={correctionUrl} target="_blank" rel="noreferrer">{t.report} <ArrowRight size={13} style={{ verticalAlign: 'text-bottom' }} /></a></div></article>
 }
 
 function SubmitModal({ locale, t, onClose }: { locale: Locale; t: Copy; onClose: () => void }) {
-  return <div className="modal-backdrop" role="presentation" onMouseDown={onClose}><div className="modal" role="dialog" aria-modal="true" aria-labelledby="submit-title" onMouseDown={(event) => event.stopPropagation()}><div className="modal-header"><div><h2 id="submit-title">{t.submitTitle}</h2><p>{t.submitBody}</p></div><button className="icon-button tone-focus" onClick={onClose} aria-label={t.close}><X size={18} /></button></div><div className="modal-options"><a className="modal-option tone-focus" href={primaryIssueUrl} target="_blank" rel="noreferrer"><ShieldCheck size={20} /><strong>{t.primaryOption}</strong><span>{t.primaryHelp}</span><span className="mono">GitHub Issue ↗</span></a><a className="modal-option tone-focus" href={communityIssueUrl} target="_blank" rel="noreferrer"><MessageSquarePlus size={20} /><strong>{t.communityOption}</strong><span>{t.communityHelp}</span><span className="mono">GitHub Issue ↗</span></a></div><p className="meta-value subtle" style={{ margin: '17px 0 0' }}>{locale === 'zh' ? '一手原件需附原始链接。个人反馈可附脱敏截图。Issue 及附件公开，请先去除隐私信息。' : 'Link primary sources. Personal reports may use redacted screenshots. Issues and attachments are public.'}</p></div></div>
+  return <div className="modal-backdrop" role="presentation" onMouseDown={onClose}><div className="modal" role="dialog" aria-modal="true" aria-labelledby="submit-title" onMouseDown={(event) => event.stopPropagation()}><div className="modal-header"><div><h2 id="submit-title">{t.submitTitle}</h2><p>{t.submitBody}</p></div><button className="icon-button tone-focus" onClick={onClose} aria-label={t.close}><X size={18} /></button></div><div className="modal-options"><a className="modal-option tone-focus" href={primaryIssueUrl} target="_blank" rel="noreferrer"><ShieldCheck size={20} /><strong>{t.primaryOption}</strong><span>{t.primaryHelp}</span><span className="mono">GitHub Issue ↗</span></a><a className="modal-option tone-focus" href={communityIssueUrl} target="_blank" rel="noreferrer"><MessageSquarePlus size={20} /><strong>{t.communityOption}</strong><span>{t.communityHelp}</span><span className="mono">GitHub Issue ↗</span></a></div><p className="meta-value subtle" style={{ margin: '17px 0 0' }}>{locale === 'zh' ? '一手原件需附原始链接。个人反馈可附脱敏截图。Issue 及附件公开，请先去除隐私信息。' : locale === 'ja' ? '一次資料には元のリンクを添付してください。個人的な報告には秘匿処理済みのスクリーンショットを使用できます。Issue と添付ファイルは公開されるため、事前に個人情報を取り除いてください。' : 'Link primary sources. Personal reports may use redacted screenshots. Issues and attachments are public.'}</p></div></div>
 }
 
 function Lightbox({ attachments, index, locale, t, onClose, onChange }: { attachments: Thread['attachments']; index: number; locale: Locale; t: Copy; onClose: () => void; onChange: (index: number) => void }) {
