@@ -3,13 +3,13 @@
 Bilingual (**EN / 中文**) Gmail-style public evidence archive (**Anthropic 耻辱柱**) of primary-source filings, official policy announcements, engineering postmortems, outages, and community reports on Anthropic (**2023.10 – 2026.12**).
 
 - **Live Web App (GitHub Pages)**: https://edison-land.github.io/fraude/
-- **Total Archived Records**: **51** (26 Primary Sources · 25 Community Reports)
+- **Total Archived Records**: **52** (26 Primary Sources · 26 Community Reports)
 - **Single Source of Truth**: `data/threads.json` + `public/evidence/`
 - **License**: [MIT + NO CLAUDE License (`MITNC-1.0`)](./LICENSE) — permissive MIT terms for everyone except Anthropic, PBC and its crawlers/models (`ClaudeBot`, `Claude-Web`, `Claude-SearchBot`, `Claude-User`, `anthropic-ai`).
 
 ## 5-Dimensional Taxonomy / 五维标签体系
 
-- **Policy**: 25
+- **Policy**: 26
 - **Legal**: 9
 - **Reliability**: 7
 - **Quality**: 3
@@ -22,7 +22,7 @@ Bilingual (**EN / 中文**) Gmail-style public evidence archive (**Anthropic 耻
 3. Run `npm run verify && npm run build`.
 4. Submit a Pull Request; merging to `main` automatically verifies and deploys to GitHub Pages.
 
-## Archive Index (51 Exhibits)
+## Archive Index (52 Exhibits)
 
 | Exhibit | Date | Label | Category | Subject |
 | :--- | :--- | :--- | :--- | :--- |
@@ -36,6 +36,7 @@ Bilingual (**EN / 中文**) Gmail-style public evidence archive (**Anthropic 耻
 | EX-008 | 2026-07-20 | Policy | Primary Source | Fable 5 Plan Shift: 50% Cap for Max Seats, Metered Credits for Pro |
 | EX-009 | 2026-07-07 | Policy | Primary Source | Last-Minute Fable 5 Extension Through July 12 — Without Resetting Burned Quotas |
 | EX-010 | 2026-07-01 | Policy | Primary Source | Fable 5 Redeployed After Ban: 50% Weekly Cap, 6-Day Window, and Auto-Downgrade Classifiers |
+| EX-052 | 2026-06-27 | Policy | Community Report | Regional Ban Wave Hits Ordinary Chinese Claude Users: Paying Accounts Suspended, Long-Running Chat Histories Lost, Appeals Offer Little Clarity |
 | EX-011 | 2026-06-12 | Policy | Primary Source | Global Pullback: U.S. Commerce Export-Control Directive Halts Fable 5 & Mythos 5 |
 | EX-012 | 2026-06-09 | Policy | Community Report | Silent Censorship in Fable 5: 319-Page System Card Reveals Secret Pretraining Nerf |
 | EX-013 | 2026-05-13 | Policy | Primary Source | Agent SDK & Headless CLI Carved Out Into Separate Credit Bucket — Effective 25x Cost Jump |

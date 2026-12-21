@@ -678,6 +678,80 @@
       ]
     },
     {
+      "id": "hist-2026-06-china-users-regional-ban-wave",
+      "exhibitNumber": "EX-052",
+      "category": "Community Report",
+      "topic": "Policy",
+      "starred": false,
+      "date": "2026-06-27",
+      "from": {
+        "name": "Chinese Claude Users & Community Reports",
+        "handle": "TMTPost / X community posts"
+      },
+      "to": {
+        "en": "Anthropic Account Enforcement",
+        "zh": "Anthropic 账号风控"
+      },
+      "subject": {
+        "en": "Regional Ban Wave Hits Ordinary Chinese Claude Users: Paying Accounts Suspended, Long-Running Chat Histories Lost, Appeals Offer Little Clarity",
+        "zh": "地区封控波及普通中国 Claude 用户：付费账号被封、长期聊天记录难以取回、申诉缺乏明确说明"
+      },
+      "snippet": {
+        "en": "On June 27, 2026, a wave of suspensions hit many Chinese Claude users. Later public posts describe paying users banned without refunds and newly registered accounts being banned again within weeks.",
+        "zh": "2026 年 6 月 27 日，大量中国 Claude 用户遭遇封号。此后的公开帖子还提到付费用户被封后未获退款，以及重新注册的账号在几周内再次被封。"
+      },
+      "body": {
+        "en": [
+          "A TMTPost feature published on July 31, 2026 reports that on the evening of June 27, 2026, large numbers of Chinese Claude users had their accounts suspended. Many lost access to long chat histories, and some users who bought accounts through third parties did not control the registration email, so they could not export their conversations. The article describes affected users repeatedly refreshing their inbox, filing appeals, and registering new accounts, some of which were banned again.",
+          "On September 23, 2026, @ScarletKc posted an open letter to Anthropic saying ordinary Chinese users had accounts banned after paying for subscriptions without receiving refunds, and asked the company to explain specific ban reasons and offer a real opportunity to appeal.",
+          "In November 2026, users described continued enforcement. @Raineday4028 wrote that a first account lasted from March into May, later accounts generally survived only about half a month, and one was banned in the middle of July exam revision. @almosthumanAIX, an unofficial fan account, wrote that since a new risk-control rollout on November 12, many banned accounts belonged to paying individual users, including Chinese users living abroad."
+        ],
+        "zh": [
+          "钛媒体 2026 年 7 月 31 日发布的报道称，2026 年 6 月 27 日晚上，大量中国 Claude 用户遭遇账号封禁。许多人因此无法再访问长期积累的聊天记录；部分通过第三方购买账号的用户并不掌握注册邮箱，封禁后甚至无法导出对话。报道还写到，受影响用户反复刷新邮箱、提交申诉、注册新账号，其中有人新账号再次被封。",
+          "2026 年 9 月 23 日，@ScarletKc 在 X 上发布致 Anthropic 的公开信，称普通中国用户在付费订阅后账号被封且未获退款，并请求官方说明具体封禁原因、提供真正的申诉机会。",
+          "2026 年 11 月，仍有用户描述封号持续发生。@Raineday4028 写道，第一个账号从 3 月 12 日用到 5 月，之后重新开号，基本每个号只能维持小半个月，7 月期末复习期间又被封。非官方粉丝账号 @almosthumanAIX 则称，11 月 12 日新一轮风控上线后，许多被封账号属于自己付费的个人用户，其中包括居住在海外的中国用户。"
+        ]
+      },
+      "quotes": [
+        "同一时间，大量中国Claude用户遭遇账号封禁。",
+        "Having accounts banned after paying for a subscription, without receiving a refund",
+        "could you explain the specific reason and offer a real opportunity to appeal?",
+        "基本上每个号都只有小半个月的生存期",
+        "Since the new risk-control rollout on Nov 12, most of the accounts getting banned ... belong to fans who pay for their own subscriptions"
+      ],
+      "attachments": [],
+      "sourceUrls": [
+        {
+          "label": {
+            "en": "TMTPost: After Claude bans, users try to recover their AI companions (Jul 31, 2026)",
+            "zh": "钛媒体：《Claude封号后，她们开始抢救爱情》（2026-07-31）"
+          },
+          "url": "https://www.tmtpost.com/8087219.html"
+        },
+        {
+          "label": {
+            "en": "@ScarletKc open letter to Anthropic on bans of ordinary Chinese users (Sep 23, 2026)",
+            "zh": "@ScarletKc 致 Anthropic 公开信：普通中国用户被封号问题（2026-09-23）"
+          },
+          "url": "https://x.com/ScarletKc/status/2102623638155595823"
+        },
+        {
+          "label": {
+            "en": "@Raineday4028 firsthand account of repeated account bans (Nov 13, 2026)",
+            "zh": "@Raineday4028 亲历：账号屡次被封（2026-11-13）"
+          },
+          "url": "https://x.com/Raineday4028/status/2121251462147678696"
+        },
+        {
+          "label": {
+            "en": "@almosthumanAIX (unofficial fan account): letter on bans after the Nov 12 risk-control rollout (Nov 17, 2026)",
+            "zh": "@almosthumanAIX（非官方粉丝账号）：关于 11 月 12 日风控后封号的公开信（2026-11-17）"
+          },
+          "url": "https://x.com/almosthumanAIX/status/2122479835293593709"
+        }
+      ]
+    },
+    {
       "id": "hist-2026-06-us-commerce-recalls-fable-mythos",
       "exhibitNumber": "EX-011",
       "category": "Primary Source",
